@@ -1,3 +1,5 @@
+> **SUPERADO em 2026-11-21. NÃO ADICIONAR ESTE MAPA ÀS FONTES DO DEVS.** Os PDFs aqui listados pertencem à âncora de conhecimento de um especialista específico, não à biblioteca geral do DEVS. A atualização vigente é [MAPA-ISOLAMENTO-PERSONAS-v1.2](MAPA-ISOLAMENTO-PERSONAS-v1.2.md). O texto a seguir é preservado apenas para histórico, sem autoridade operacional.
+
 # DEVS NEXO — Mapa de fontes e recuperação (v1.1)
 
 **Uso:** referência a anexar às **Fontes do projeto ChatGPT DEVS** após revisão. Não substitui instruções do projeto, configuração dos plugins ou permissões.
