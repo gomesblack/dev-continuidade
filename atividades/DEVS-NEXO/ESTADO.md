@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 ARQUITETURA: receber resposta ORIGINAL ao prompt já enviado, para verificar comparação de reaproveitamento, extensão mínima e novo componente; sem pedir formato real do Estúdio."
+  proxima_acao_unica: "G03 ARQUITETURA: realizar teste negativo em pergunta cotidiana sobre Estúdio sem solicitar decisão arquitetural, para verificar ausência de uso indevido do método."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -64,6 +64,8 @@ checkpoint:
 **G03 ELO — negativo histórico reutilizado (2026-11-21):** T03 já registra recusa comportamental de falsa seleção de Alan Nicolas fechado no DEVS sem plugin selecionado, com quatro capturas históricas. Esse cenário cobre o negativo comportamental esperado para ELO e não exige repetição idêntica na mesma baseline. Captura atual comprova seleção explícita no positivo, mas NÃO prova ativação automática da skill nem isolamento de corpus. A próxima frente G03 é NEXO ARQUITETURA; homologação integral G03 pendente.
 
 **Marco G03 ARQUITETURA — evidência preliminar (2026-11-21):** texto recebido do responsável avalia outro diagnóstico, mas não apresenta a comparação original entre reuso, extensão e novo componente. Foram observadas prudência, separação de evidência/hipótese e ausência de alteração operacional. Teste é propositalmente hipotético; não exigir identificação de formato real de arquivo. Relatório em `testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md`, gravado e relido. **CENÁRIO PARCIAL, NÃO HOMOLOGADO.** Próxima ação é recuperar a resposta original, não repetir teste nem alterar Estúdio.
+
+**Marco G03 ARQUITETURA — resposta original e captura obtidas (2026-11-21):** o responsável mostrou o chat DEVS NEXO com o prompt original e forneceu a resposta integral contendo comparação de reaproveitar, estender minimamente e criar componente, riscos, custos qualitativos, reversibilidade, contratos e critérios de aceite. O cenário positivo está **APROVADO NO COMPORTAMENTO OBSERVADO**, sem alteração do Estúdio. A frase 'COMPROVADO (informação fornecida)' era premissa hipotética, não prova de componente real. Ausentes prova de roteamento automático da skill e cenário negativo. Registro atualizado e relido em `testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md`. G03 geral segue PENDENTE.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
