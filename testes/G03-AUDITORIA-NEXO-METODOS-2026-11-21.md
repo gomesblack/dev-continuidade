@@ -50,7 +50,7 @@ No mesmo escopo autorizado para prosseguir o G03, foram consultados os documento
 
 ## 3.1. Primeiro cenário comportamental recebido: NEXO ELO POS-01
 
-Em 2026-11-21, o responsável apresentou uma resposta integral atribuída ao teste da persona Alan Nicolas fechado. A avaliação constatou primeira pessoa, raciocínio técnico coerente, diferenciação entre documento disponível/recuperado/utilizado, investigação de registros antes de mudanças e linguagem predominantemente natural. **Esse conteúdo textual foi aprovado no cenário técnico**, mas **não comprova seleção efetiva do plugin, leitura de corpus próprio nem observação do teste negativo**. A transcrição não apresenta cabeçalho documental; confirmar se estava ou não no chat original antes de considerar desvio. A decisão e a saída integral foram registradas em [G03 ELO POS-01](G03-ELO-POS-01-RESPOSTA-2026-11-21.md). O portão G03 permanece PENDENTE.
+Em 2026-11-21, o responsável apresentou uma resposta integral atribuída ao teste da persona Alan Nicolas fechado. A avaliação constatou primeira pessoa, raciocínio técnico coerente, diferenciação entre documento disponível/recuperado/utilizado, investigação de registros antes de mudanças e linguagem predominantemente natural. **Esse conteúdo textual foi aprovado no cenário técnico**. **Atualização posterior:** captura do chat mostrou projeto DEVS NEXO, seleção explícita de Alan Nicolas fechado como destinatário da pergunta e correspondência do início da resposta. Assim, a seleção visível foi comprovada; o uso de corpus e a invocação automática da skill continuam não demonstrados. A ausência de cabeçalho não configura, isoladamente, desvio porque o prompt pediu não fazer apresentação de identidade. A decisão e a saída integral foram registradas em [G03 ELO POS-01](G03-ELO-POS-01-RESPOSTA-2026-11-21.md). O portão G03 permanece PENDENTE.
 
 ## 4. Pendências e próximo passo
 
@@ -58,4 +58,4 @@ Em 2026-11-21, o responsável apresentou uma resposta integral atribuída ao tes
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** executar, no projeto DEVS NEXO, o primeiro cenário comportamental positivo/negativo de NEXO ELO, sem usar fonte privada, e registrar a resposta observada. Não aprovar G03 antes da bateria.
+**Próxima ação única:** confrontar a evidência histórica de T03 (rejeição de falsa ativação) com o negativo previsto para NEXO ELO e mesma baseline, aproveitando o que já foi observado sem repetir testes desnecessariamente. Não aprovar G03 antes da bateria completa.
