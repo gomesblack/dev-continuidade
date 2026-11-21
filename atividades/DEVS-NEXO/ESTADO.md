@@ -48,6 +48,15 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - NIST SP 800-228 disponível é versão retirada em 13/03/2026, substituída pela SP 800-228-upd1; consultar a atualizada em decisões sobre APIs.
 - Pacote v1.1 passou **32/32 verificações estáticas**. Não confundir com bateria de ativação real, pendente.
 
+## Retificação do corpus por especialista — 2026-11-21
+
+- O responsável esclareceu que os PDFs técnicos enviados são **âncoras de conhecimento de um especialista específico** vinculadas ao seu corpus, e **não compõem a biblioteca geral do DEVS nem devem ser atribuídos automaticamente ao Alan executor**.
+- Inventário `biblioteca/INDICE.md` desativado e mapa v1.1 marcado como SUPERADO; nenhum PDF binário havia sido gravado no GitHub DEVS. O histórico Git anterior foi preservado, mas não constitui catálogo ativo.
+- Mapa vigente criado: `configuracao/MAPA-ISOLAMENTO-PERSONAS-v1.2.md`. A área isolada titular, sua autorização, seu escopo real e eventual transferência de PDFs **NÃO FORAM VERIFICADOS**. Não mover nem apagar fontes originais.
+- Instruções do DEVS v3.6 PREPARADAS e verificadas com **7.669 caracteres / 7.954 bytes**, substituindo a proposta v3.5, que não deve ser aplicada.
+- Plugin privado DEVS NEXO atualizado para **v1.2.0** na mesma identidade `plugins_6b01289ba6888191b5bdea4b68b4f9bc`, com oito skills confirmadas. **Ainda não validado em invocação real.**
+- Não adicionar corpus ou PDFs de especialistas ao repositório `gomesblack/dev-continuidade`. Não associar automaticamente os documentos ao corpus operacional de Alan ou ao Estúdio.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -66,9 +75,11 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Próxima ação única
 
-**Revisar as instruções DEVS v3.2 propostas e submetê-las à aprovação do responsável, antes de qualquer instalação ou alteração das configurações.**
+**Aplicar e conferir as instruções corrigidas DEVS v3.6 nas Configurações do projeto, antes de fazer alterações nas Fontes ou avançar com testes reais.**
 
 ## Histórico
+
+- 2026-11-21 — Correção do operador: PDFs âncora pertencem à área isolada da persona específica; índice geral desativado, contrato v3.6 preparado e plugin NEXO v1.2 atualizado; nenhuma exclusão ou transferência de PDFs.
 
 - 2026-11-21 — Entrega DEVS NEXO v1.1 preparada, plugin privado criado e arquivos consultivos versionados; conexão ao projeto, arquivamento binário dos PDFs e testes reais permanecem pendentes.
 
