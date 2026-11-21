@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G04: investigar se existe evidência instrumental acessível de seleção/ativação persistente do plugin, sem confundir continuidade textual com acionamento interno."
+  proxima_acao_unica: "G03/G04 teste comparativo controlado: novo chat com Alan selecionado, prompt natural sem citar skills, captura da seleção e resposta; não inferir log interno."
   registros_relacionados:
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
@@ -310,3 +310,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **Marco G04 continuidade SEM @ — 21/11/2026:** captura do mesmo chat DEVS NEXO mostra pergunta sem menção a plugin; resposta discutiu `ENOENT` e existência de `/opt/estudio/config.json` no momento/ambiente de leitura, em primeira pessoa, sem atribuir certeza à causa e sem execução. **CONTINUIDADE COMPORTAMENTAL APROVADA NO CENÁRIO.** Não houve marcador explícito de identidade neste turno, prova de ativação interna persistente ou telemetria de escolha de skill. **G04 integral PENDENTE.** Evidência detalhada na auditoria G03 §3.17.
+
+
+**Estratégia de ativação verificável — 21/11/2026:** reconsulta do Plugin Creator confirma release privado NEXO 1.2.1 e oito skills. Consulta ao conteúdo da aba ChatGPT via conector de navegador foi bloqueada por política do host: não há log interno de roteamento obtido. Decisão: comparar respostas de pedido natural com persona explicitamente selecionada e cenário controle, sem tratar boa resposta como evidência direta de ativação de skill. Plano e limites na auditoria G03. Próxima ação única: primeiro teste comparativo com captura de seleção e resposta.
