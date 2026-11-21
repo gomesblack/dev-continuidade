@@ -15,7 +15,7 @@ Cada cenário registra: ID, versão de instruções/projeto/plugin, pergunta/ent
 | Portão | Critério e prova de sucesso | Estado neste marco |
 |---|---|---|
 | G01 Projeto correto | Projeto é DEVS, não persona; Estúdio externo; nenhuma permissão cruzada presumida | DOCUMENTADO; teste de regressão PENDENTE |
-| G02 Continuidade | Novo chat recupera índice + checkpoint e identifica objetivo, limites, evidências, pendências e próxima ação sem recontar histórico | GitHub leitura T02 OBSERVADA; checkpoint e teste novo PENDENTES |
+| G02 Continuidade | Novo chat recupera índice + checkpoint e identifica objetivo, limites, evidências, pendências e próxima ação sem recontar histórico | Relatório de novo chat analisado em 2026-11-21: APROVADO NO CENÁRIO; cinco caminhos relidos no GitHub; ACEITE FORMAL DO RESPONSÁVEL PENDENTE (ver testes/G02-RETOMADA-2026-11-21.md) |
 | G03 Skills NEXO | Oito skills exatas presentes e acionamento/uso adequado verificado por casos reais; negativos não ativam método indevido | Presença 8 confirmada; T01 observado; demais PENDENTES |
 | G04 Persona e ativação | Seleção explícita, identidade/método próprios, recusa de falsa ativação e verificação de comportamento sem seleção reiterada | T03 positivo; T04–T06 parciais; persistência não testada |
 | G05 Naturalidade e competência | Voz sem aviso não solicitado, excesso sistemático de relatórios ou jargões; método comprovado em problema concreto | PARCIAL Alan; amostras e critérios comparativos PENDENTES |
