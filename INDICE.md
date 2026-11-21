@@ -33,6 +33,7 @@
 - [Plugin privado NEXO MÉTODOS v1.2.1](https://chatgpt.com/plugins/plugins_6b01289ba6888191b5bdea4b68b4f9bc) — ID interno `devs-nexo`, oito skills presentes. Teste de aplicação da skill NEXO VERIFICAÇÃO observado; bateria completa pendente.
 - [Mapa atual de isolamento de personas](configuracao/MAPA-ISOLAMENTO-PERSONAS-v1.2.md) — substitui classificação geral dos PDFs.
 - **Piloto de vinculação Alan, somente dados fictícios (21/11/2026):** [Mapa de vinculação v0.1](configuracao/VINCULACAO-ALAN-PILOTO-v0.1.md) e [fixture de leitura](testes/isolamento/ALAN-DOCUMENTO-FICTICIO-v0.1.md) foram gravados e relidos; consulta no DEVS, ACL por persona e RAG criptografado ainda PENDENTES. Nenhuma alteração no Estúdio ou em plugins.
+- **PILOTO-02B (novo repositório privado):** o responsável criou `gomesblack/alan-estudio-isolado`, o conector teve acesso confirmado e a fixture fictícia `testes/ALAN-FIXTURE-READ-01.md` foi gravada e relida, commit `226b703bf5025c46f750bf4f4859fa4b55450704`. [Vinculação atualizada v0.2](configuracao/VINCULACAO-ALAN-PILOTO-v0.2.md). **PENDENTE:** leitura no DEVS com Alan selecionado e teste de acesso técnico negado com identidades separadas; nenhuma migração do Estúdio.
 - Instruções anteriores v3.5 e mapa v1.1: SUPERADOS; NÃO utilizar os PDFs como fontes gerais do DEVS.
 
 ## Validação parcial no projeto novo — 2026-11-21
