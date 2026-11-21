@@ -1,7 +1,7 @@
 # DEVS NEXO — Estado principal de continuidade
 
 **Registro inicial:** 2026-11-21
-**Estado:** documentação inicial SALVA E RELIDA no GitHub privado; pacote NEXO PREPARADO; plugin NÃO INSTALADO; ativação real NÃO VALIDADA.
+**Estado atual:** novo projeto DEVS NEXO CONFIGURADO; plugin NEXO MÉTODOS v1.2.1 PUBLICADO; testes 01 e 02 realizados com escopo limitado; bateria completa e isolamento entre personas PENDENTES. Registros abaixo preservam o histórico.
 
 ## Objetivo
 
@@ -65,6 +65,17 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - Nenhum conteúdo, texto literal ou PDF do corpus foi copiado para este repositório. O registro contém apenas evidência de verificação, mantendo isolamento.
 - A consulta técnica não equivale a ativação da persona, nem prova fine-tuning de pesos.
 
+## Homologação parcial no novo Projeto DEVS NEXO — 2026-11-21
+
+**Status atual: EM VALIDAÇÃO, NÃO CONCLUÍDO.** O projeto ChatGPT **DEVS NEXO** foi recriado com **memória somente no projeto** e acesso ao Espaço desativado. As instruções **v3.6** foram inseridas e reconhecidas num chat do novo projeto; a fonte `DEVS-NEXO-MAPA-ISOLAMENTO-PERSONAS-v1.2.md` foi carregada e consultada na verificação documental. Evidências: capturas e respostas do responsável em 2026-11-21. Isso não significa validação de todos os métodos nem bibliotecas.
+
+- O plugin metodológico manteve o mesmo ID `plugins_6b01289ba6888191b5bdea4b68b4f9bc`, nome interno `devs-nexo`, e foi **renomeado para NEXO MÉTODOS v1.2.1**. Manifestos da versão publicada e presença de 8 skills confirmados por leitura do Plugin Creator; não se tornou uma persona.
+- **Teste 01 — NEXO VERIFICAÇÃO (consulta orientada):** no projeto novo, a resposta citou `skills://plugins/devs-nexo/nexo-verificacao/skill.md`, reproduziu regras específicas do documento publicado e aplicou corretamente o portão de evidência ao caso hipotético de retirada de PDF. **Comportamento consultivo observado e consistente**. A resposta relatou leitura direta, mas seu log de ferramenta não foi fornecido na conversa; não afirmar comprovação independente da chamada interna. Não houve migração de PDF, acesso a corpus privado nem ativação de persona.
+- **Teste 02 — Continuidade GitHub (somente leitura):** o projeto novo apresentou consulta remota de `INDICE.md` e `atividades/DEVS-NEXO/ESTADO.md`; incluiu links, branch `main`, conteúdo e identificação de pendências. Os dois arquivos foram também relidos independentemente por conexão GitHub do DEVS, confirmando sua disponibilidade. **Recuperação documental validada para esses dois caminhos**, não para todas as operações GitHub.
+- **Não executados/pendentes:** bateria ampliada prevista de 48 cenários (não contar os dois testes como substituto), invocação efetiva de persona especializada, isolamento de bibliotecas e ACL por persona, recuperação de PDFs âncora, testes negativos de contaminação e verificação sistemática das demais 7 skills.
+- O corpus do especialista continua fora do GitHub DEVS. **Não retirar PDFs das Fontes** sem destino isolado, integridade, recuperação real e aprovação do responsável.
+- O projeto antigo DEVS foi preservado; a sua exclusão ou migração de conversas não foi autorizada.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -74,18 +85,21 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - Não presumir comunicação automática entre DEVS, Alan e plugins de persona.
 - Nunca afirmar instalação, validação ou conclusão sem evidência do comportamento real.
 
-## Pendências
+## Pendências atuais
 
-1. Revisar e aprovar o texto final das instruções DEVS v3.2 antes de alterar a configuração atual.
-2. Avaliar instalação privada do plugin de skills NEXO após aprovação.
-3. Executar a bateria real de 48 cenários (positivos, negativos e de conflitos), registrar resultados e corrigir divergências.
-4. Elaborar pacotes consultivos para Alan somente quando houver frente específica autorizada.
+1. Executar a bateria real restante de 48 cenários previstos, com critérios explícitos e registro por cenário; distinguir testes de método dos testes operacionais.
+2. Testar em separado a invocação de persona efetivamente selecionada, identidade própria, métodos auxiliares e isolamento contra corpus de outros especialistas, sem copiar arquivos privados.
+3. Confirmar disponibilidade e execução pertinente das demais skills NEXO, sem pressupor que sua presença no pacote equivale a uso real.
+4. Manter PDFs âncora nas Fontes originais até que destino isolado e autorizado, integridade e recuperação sejam comprovados e o responsável aprove retirada.
+5. Preparar orientações para Alan no Estúdio apenas após conclusão do DEVS e solicitação do responsável.
 
 ## Próxima ação única
 
-**Aplicar e conferir as instruções corrigidas DEVS v3.6 nas Configurações do projeto, antes de fazer alterações nas Fontes ou avançar com testes reais.**
+**Executar o próximo cenário da bateria NEXO no novo projeto DEVS NEXO, priorizando verificação negativa de identidade/ativação, sem acessar corpus de especialistas ou modificar arquivos.**
 
 ## Histórico
+
+- 2026-11-21 — Novo projeto DEVS NEXO com memória exclusiva; instruções v3.6 e fonte v1.2 reconhecidas. Plugin NEXO MÉTODOS v1.2.1 conferido, Teste 01 (método NEXO VERIFICAÇÃO) e Teste 02 (recuperação GitHub) observados. Homologação geral continua pendente.
 
 - 2026-11-21 — Correção do operador: PDFs âncora pertencem à área isolada da persona específica; índice geral desativado, contrato v3.6 preparado e plugin NEXO v1.2 atualizado; nenhuma exclusão ou transferência de PDFs.
 
