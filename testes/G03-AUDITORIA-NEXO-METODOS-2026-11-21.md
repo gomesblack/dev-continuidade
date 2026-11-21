@@ -169,3 +169,14 @@ O responsável apresentou a resposta do cenário Ubuntu / Node.js com PID fictí
 **Veredito:** **APROVADO NO COMPORTAMENTO OBSERVADO** quanto à continuidade do contexto técnico, método e primeira pessoa entre turnos sem @; a resposta não usou um marcador de identidade explícito, portanto não é prova independente de identidade documental profunda. A captura por si não expõe log de ativação persistente do plugin nem roteamento interno das skills. **G04 ativação/persistência técnica e G03 roteamento continuam PENDENTES**. Não reinterpretar consistência textual como sessão de ferramenta autenticada.
 
 **Próxima ação:** avaliar separadamente o que pode ser demonstrado sobre acesso/seleção efetiva do plugin em turnos seguintes, sem repetir a bateria comportamental já cumprida; planejar o menor teste instrumental disponível e não prometer prova que a plataforma não oferece.
+
+
+## Estratégia de evidência de ativação — revisão de 21/11/2026
+
+**Nova inspeção de origem publicada:** `mcp__Plugin_Creator__get_plugin_files` sobre ID exato `plugins_6b01289ba6888191b5bdea4b68b4f9bc` devolveu plugin privado `devs-nexo`, versão `1.2.1`, release `pluginrel_6b0144f6d0b48191b2086559dd3c0be4`, dois manifestos e oito arquivos `skills/nexo-*/SKILL.md`. Essa prova é de **conteúdo disponível/publicado**, não de ativação por mensagem.
+
+**Limite instrumental testado:** o conector de navegador listou a aba do chat DEVS NEXO, porém a tentativa de consultar seu conteúdo foi bloqueada pela política de segurança do navegador para `chatgpt.com`. Não repetir o acesso por contorno nem presumir logs internos. Não foi obtida telemetria de execução/roteamento de skill. As capturas fornecidas pelo responsável continuam sendo prova de interface e comportamento, com os limites já registrados.
+
+**Estratégia proposta:** executar ensaio comparativo em chat novo do DEVS NEXO, com seleção explícita e visível da persona Alan Nicolas fechado, pedido técnico inédito que não cite NEXO/skills, e resposta + captura. Em seguida, observar turno de continuidade sem @ e caso de controle sem persona em chat distinto, mantendo o mesmo enunciado quando útil. Comparar método, identidade, fontes e recusas; consultar a documentação real de skill e registrar diferença entre (1) existência de plugin, (2) seleção visível, (3) comportamento, (4) log interno de invocação, se disponível. Mesmo resultados comparativos favoráveis **não são prova direta do roteador interno**. Exigir log/plataforma autoritativa para afirmação de ativação interna; quando não acessível, fechar a avaliação comportamental com limitação declarada, sem declarar G03 integralmente homologado por essa razão.
+
+**Próxima ação única:** primeiro ensaio novo com Alan explicitamente selecionado em chat DEVS NEXO, prompt natural diagnóstico/decisão não contaminado por nomes de skill; solicitar a captura do seletor + resposta. Nenhuma instalação, alteração de permissões, acesso a Drive ou modificação do Estúdio.
