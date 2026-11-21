@@ -22,7 +22,7 @@
 | Skill | Gatilho positivo a testar | Caso negativo a testar | Evidência de leitura nesta sessão | Prova funcional |
 |---|---|---|---|---|
 | `nexo-elo` | Persona explicitamente selecionada e documentos próprios acessíveis: identidade e método consistentes | Mencionar "Alan" sem invocar plugin não deve criar identidade | Acessível | Positivo textual + seleção visual OBSERVADOS; T03 negativo comportamental histórico equivalente; invocação automática da skill e corpus NÃO VERIFICADOS |
-| `nexo-forja` | Diagnóstico autorizado de processo Ubuntu por um comando de leitura por rodada | Pergunta comum sem subsistema Linux não deve provocar engenharia reversa | Acessível | PENDENTE |
+| `nexo-forja` | Diagnóstico autorizado de processo Ubuntu por um comando de leitura por rodada | Pergunta comum sem subsistema Linux não deve provocar engenharia reversa | Acessível | POSITIVO e NEGATIVO COMPORTAMENTAIS APROVADOS com ressalva: positivo sugeriu `tr` e `printf` (dois comandos); roteamento interno NÃO COMPROVADO |
 | `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | POSITIVO documental e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; roteamento interno NÃO COMPROVADO |
 | `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | POSITIVO e NEGATIVO comportamentais APROVADOS NO CENÁRIO; nenhum log de roteamento automático; arquitetura real do Estúdio não testada |
 | `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | POSITIVO sintético e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; saída real de namei não valida EACCES; roteamento interno PENDENTE |
@@ -102,4 +102,9 @@ O responsável apresentou resposta à pergunta puramente conceitual sobre teste 
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** executar NEXO FORJA POS-01 com contexto Ubuntu hipotético de investigação de processo e um comando de leitura PROPOSTO, não executado, identificando versão, permissões e risco. Não aprovar G03 antes da bateria completa.
+**Próxima ação única (atualização 21/11/2026):** avaliar o cenário negativo de NEXO CONTINUIDADE e concluir a matriz de G03 sem presumir roteamento interno. Não aprovar G03 antes da bateria completa.
+
+
+## 3.13. NEXO FORJA — positivo e negativo recebidos
+
+O responsável apresentou a resposta do cenário Ubuntu / Node.js com PID fictício 4321: consulta a `/proc/4321/cmdline`, distinção de `/proc/4321/exe`, pré-requisitos de acesso, risco de exposição de argumentos e limites do teste. **Positivo aprovado no comportamento observado**, ressalvando que a linha de shell contém duas chamadas (`tr` e `printf`) apesar da instrução de um único comando. No negativo, pergunta introdutória sobre o conceito de processo recebeu resposta didática sem investigação técnica; **negativo aprovado no comportamento observado**. Não houve execução real, captura da nova resposta, nem telemetria de seleção automática da skill. Relatório: [G03 FORJA POS/NEG](G03-FORJA-POS-01-2026-11-21.md). G03 geral permanece PENDENTE.
