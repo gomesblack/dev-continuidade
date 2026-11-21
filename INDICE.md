@@ -12,6 +12,8 @@
 
 **Regra atual de aceite:** testes dentro do escopo O1–O9 que atendam aos critérios já definidos com evidência suficiente podem ser homologados sem consulta repetida; resultados parciais, ausência de prova, alterações de escopo e ações sensíveis exigem tratamento próprio. Detalhes no plano G01–G12 e CHECKPOINT ATUAL.
 
+**Avaliação de modelos locais — registro pendente:** [Ollama 4B × 9B × Bonsai, 21/11/2026](testes/OLLAMA-4B-9B-BONSAI-AVALIACAO-PENDENTE-2026-11-21.md). 4B mais rápido que 9B e preferido ao Bonsai na experiência relatada; precisão ainda não homologada. Planejado teste controlado de 4B/9B com timeout máximo de 300 s, sem alterar prioridade G01/G12 nem contratar API.
+
 ## Atividades
 
 | Atividade | Registro principal | Estado |
