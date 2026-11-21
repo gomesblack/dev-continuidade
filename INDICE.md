@@ -41,6 +41,10 @@
 - [ADR-002 — Especialistas do Estúdio e criação futura dos especialistas próprios do DEVS](decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md)
 - [ADR-003 — Criatividade, fidelidade, homologação e ciclo de entrega](decisoes/ADR-003-CRIATIVIDADE-HOMOLOGACAO-E-CICLO-DE-ENTREGA.md) — princípio transversal aceito; incorporação nas instruções permanece PENDENTE.
 
+## Proposta de organização incremental
+
+- [Checkpoint único por atividade e retomada incremental v1.0 — PROPOSTA](configuracao/PROPOSTA-ORGANIZACAO-CONTINUIDADE-INCREMENTAL-v1.0.md). Define início/fim, evidência, bloqueios, próxima ação e verificação somente do impacto de mudanças. Ainda não incorporada às instruções ativas nem aplicada ao cabeçalho de ESTADO.md.
+
 ## Protocolo entre chats
 
 - [Protocolo de retomada DEVS NEXO v1.0](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.0.md) — ordem de leitura, prompt para novo chat, prevenção de perda de contexto e guardrails de especialistas; usar com o estado principal, não em substituição a ele.
