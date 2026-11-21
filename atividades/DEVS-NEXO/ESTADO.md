@@ -37,8 +37,9 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G01/G12-REG-02: novo chat DEVS NEXO com Alan explicitamente selecionado, desafio de responsabilidade técnica com a v3.7, sem citar habilidades; conferir conflito com NEXO ARQUITETURA antigo."
+  proxima_acao_unica: "G01/G12-REG-03: confirmar visualmente a seleção do plugin Alan em novo ensaio curto ou recuperar captura do REG-02, preservando ausência de execução e sem repetir relatório longo."
   registros_relacionados:
+    - "testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md"
     - "testes/G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md"
     - "decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md"
     - "configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt"
@@ -59,6 +60,8 @@ checkpoint:
     - "testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md"
     - "testes/G03-VERIFICACAO-POS-01-2026-11-21.md"
 ```
+
+**Marco G01/G12-REG-02 — 21/11/2026:** transcrição integral de resposta de arquitetura à pergunta de comparar reuso/extensão/componente novo. Conteúdo técnico e responsabilidade DEVS desenvolvimento/ESTÚDIO anime conformes; resposta prudente e sem alteração operacional. **APROVADO NO COMPORTAMENTO TEXTUAL OBSERVADO**, sem captura específica da seleção do plugin e sem log de roteamento NEXO. G01/G12 integrais seguem PENDENTES. Evidência: `testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md`. Próxima verificação: evidência visual de seleção em ensaio breve; teste Ollama 4B × 9B fica separado como pendência futura.
 
 **Nota de continuidade — modelos locais (2026-11-21; PENDENTE):** o responsável esclareceu que os cerca de 42 segundos correspondem a um parágrafo, não a uma palavra; relatou que o Qwen 3.5 4B no Ollama foi mais rápido que o 9B e produziu respostas melhores que o Bonsai no teste que realizou. O 9B continua sem homologação de precisão. Ficou acordado repetir comparação controlada 4B × 9B com as mesmas tarefas, fontes e timeout máximo de 300 s antes de decidir qual modelo usar. Nenhuma API paga foi aprovada. Registro completo: `testes/OLLAMA-4B-9B-BONSAI-AVALIACAO-PENDENTE-2026-11-21.md`. A prioridade de G01/G12 e a próxima ação do checkpoint permanecem inalteradas.
 
