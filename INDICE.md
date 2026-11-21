@@ -68,6 +68,7 @@
 - [G03 ELO POS-01 — resposta, avaliação e captura](testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md) — captura recebida confirma seleção explícita de Alan Nicolas fechado na pergunta e resposta correspondente; execução interna e skill automática não verificadas.
 - [G03 ARQUITETURA — comparação original e evidências](testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md) — após a avaliação preliminar, resposta original e captura recebidas; positivo e negativo comportamentais aprovados no cenário, roteamento automático pendente.
 - [G03 DIAGNÓSTICO — positivo e negativo comportamentais](testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md) — ambos aprovados nos cenários; execução real de namei encontrou diretório inexistente e não valida EACCES; roteamento interno não demonstrado.
+- [G03 PESQUISA — positivo e negativo documentados](testes/G03-PESQUISA-POS-01-2026-11-21.md) — comparação SQLite/Whoosh e definição de índice remissivo aprovadas nos cenários; mecanismo de seleção automática de skill não comprovado.
 
 ## Procedimento de retomada
 
