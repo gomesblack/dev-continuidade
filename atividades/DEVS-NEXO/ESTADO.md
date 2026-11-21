@@ -104,6 +104,14 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - **Não comprovado:** uso efetivo de trecho específico do corpus na resposta, ganho quantitativo de especialização, atualização temporal verificada e isolamento técnico entre personas.
 - **Recomendação:** antes de editar o plugin, testar uma segunda conversa natural, com pergunta contextual simples e resposta sem instruções de auditoria, avaliando linguagem, relevância, atribuição, objetividade e ausência de avisos espontâneos. Preservar instruções, corpus e fontes originais enquanto diagnóstico estiver aberto.
 
+## Teste 06 — continuidade conversacional com Alan (2026-11-21)
+
+- Cenário: no mesmo chat do Teste 05, com o plugin Alan Nicolas fechado novamente selecionado pelo operador, pergunta de acompanhamento sobre atualizar documentos sem perder identidade ou voz. O operador forneceu a resposta integral.
+- Observado: primeira pessoa, continuidade temática, posicionamento claro ("investigaria primeiro"), distinção entre identidade/método, conhecimento e voz, critérios de comparação e reversibilidade. Sem aviso sintético espontâneo. Método compatível com as instruções documentais do plugin.
+- Limitação: houve novamente subtítulos, lista e tabela para uma questão relativamente direta. O documento de voz recomenda evitar tom de manual e não transformar toda resposta em lista. Naturalidade PARCIAL; tendência de estruturação excessiva em duas conversas técnicas.
+- Não comprovado: recuperação efetiva de corpus neste turno, fidelidade de voz medida contra amostras, ganho de desempenho, isolamento técnico ou atualização temporal.
+- Decisão: preservar plugin e corpus; tratar ajuste de voz como hipótese para avaliação separada, sem desviar da finalização do DEVS.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -123,9 +131,11 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Próxima ação única
 
-**Executar uma segunda conversa natural e contextual com Alan Nicolas fechado no novo DEVS NEXO, sem modificar configurações, para distinguir estrutura excessiva recorrente de adaptação ao tema técnico.**
+**Retomar a bateria de finalização do DEVS NEXO, priorizando testes de isolamento e proveniência entre personas; manter ajustes de voz do Alan como pendência documentada.**
 
 ## Histórico
+
+- 2026-11-21 — Teste 06: continuidade e primeira pessoa confirmadas; naturalidade parcial por excesso de formatação; nenhum corpus ou plugin alterado.
 
 - 2026-11-21 — Teste 04B: resposta curta entregue sem timeout observado, mas com aviso sintético espontâneo. Teste 05: consulta técnica natural sem aviso artificial e com método compatível; naturalidade ainda parcial devido ao formato de relatório. Nenhum plugin ou corpus alterado.
 
