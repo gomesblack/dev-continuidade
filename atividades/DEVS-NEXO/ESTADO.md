@@ -37,8 +37,9 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "Revisar conflitos textuais remanescentes entre NEXO ARQUITETURA, contrato de handoff histórico e atribuições DEVS v3.7; confirmar se exigem correção controlada, sem editar plugins ainda."
+  proxima_acao_unica: "Preparar versões candidatas somente textuais para NEXO ARQUITETURA, NEXO TRANSFERÊNCIA e contrato de handoff v1.1, e submeter à revisão antes de editar/publicar plugins."
   registros_relacionados:
+    - "testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md"
     - "testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md"
     - "testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md"
     - "testes/G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md"
@@ -61,6 +62,8 @@ checkpoint:
     - "testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md"
     - "testes/G03-VERIFICACAO-POS-01-2026-11-21.md"
 ```
+
+**Marco G01/G12-REG-04 — auditoria documental (21/11/2026):** releitura da versão publicada NEXO MÉTODOS 1.2.1, skills ARQUITETURA e TRANSFERÊNCIA, contrato v1.0, v3.7, ADR-004/005 e restrições do índice identifica 4 conflitos diretos/suscetíveis a desviar a implementação técnica para o projeto ChatGPT ESTÚDIO, além de índice ativo desatualizado. Preservar análise arquitetural, segurança/isolamento, reversibilidade e histórico. **DIAGNÓSTICO DOCUMENTAL VALIDADO; CORREÇÕES PENDENTES.** Nada foi alterado no plugin, contrato antigo, Drive ou Ubuntu. Referência: `testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md`.
 
 **Atualização G01/G12-REG-03 após captura de 16:41:** comprovado no mesmo chat DEVS NEXO o balão da mensagem enviada com Alan Nicolas fechado e a resposta final de responsabilidades. REG-03 APROVADO no comportamento e seleção visual. Não comprova roteamento automático NEXO/corpus; G01/G12 integrais permanecem pendentes. Ver `testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md`. Próxima ação: revisão documental dos conflitos legados antes de editar plugins.
 
