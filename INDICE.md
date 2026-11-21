@@ -112,3 +112,6 @@ O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da apl
 
 
 **Teste de seleção e arquitetura (21/11/2026):** captura no DEVS NEXO mostra Alan Nicolas fechado explicitamente selecionado em pergunta inédita sobre SQLite FTS5 vs biblioteca; resposta técnica aprovada no cenário. O autorrelato de leitura das instruções/corpus não é prova instrumental; NEXO automático permanece pendente. Próximo: mesma pergunta em controle sem persona. Ver [G03 auditoria §3.18](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
+
+
+**Controle A/B FTS5 sem persona (21/11/2026):** controle no DEVS NEXO respondeu corretamente sem assumir Alan e recomendou FTS5 provisoriamente, assim como o teste com Alan selecionado. **Controle comportamental aprovado**, mas não comprova ativação interna NEXO nem efeito exclusivo da persona. A resposta reproduz fronteira antiga DEVS consultivo/Estúdio executor, incompatível com a nova decisão do responsável; G01/G12 precisam de revisão controlada. Ver [auditoria G03 §3.19](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
