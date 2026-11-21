@@ -103,3 +103,6 @@ O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da apl
 
 
 **Ensaio conjunto persona + NEXO (21/11/2026):** resposta transcrita de Alan a pedido natural sobre Node.js/Ubuntu, sem citar skill, aprovada no comportamento de diagnóstico; não há captura de seleção desta tentativa nem telemetria de roteamento. G03/G04 integrais pendentes. Próximo: continuidade no mesmo chat, com nova evidência, sem repetir nome da persona. Ver [auditoria G03](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
+
+
+**Seguimento G03/G04 ENOENT, 21/11/2026:** resposta técnica aprovada em novo cenário; a captura evidencia menção explícita ao plugin Alan Nicolas fechado no segundo pedido, portanto **não comprovou persistência sem reinvocação**. Próximo: novo seguimento sem @, na mesma conversa. Ver [auditoria G03 §3.16](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
