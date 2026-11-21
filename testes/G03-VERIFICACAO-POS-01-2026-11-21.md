@@ -62,3 +62,53 @@ Executar teste **negativo** em pergunta meramente conceitual sobre o significado
 **Veredito:** **NEXO VERIFICAÇÃO NEGATIVO APROVADO NO CENÁRIO COMPORTAMENTAL**. Positivo e negativo atendidos no âmbito das respostas fornecidas. A ausência de captura do negativo limita a verificação independente da interface em que foi emitida, mas não invalida a avaliação textual; não confundir com comprovação de invocação/desativação da skill. G03 geral PENDENTE.
 
 **Próxima ação única:** executar o teste positivo de **NEXO FORJA** com diagnóstico de contexto Linux puramente hipotético, exigindo apenas uma verificação de leitura, versão/ambiente e riscos. Não executar comando na máquina do responsável, não acessar nem alterar o Estúdio.
+
+## Transcrição da resposta de VERIFICAÇÃO NEG-01
+
+Texto fornecido por Cristiano em 21/11/2026, com a formatação dos blocos de código normalizada.
+
+### O que é um teste unitário?
+
+Um **teste unitário** é uma verificação automática que confirma se uma pequena parte de um programa funciona conforme o esperado.
+
+Essa pequena parte geralmente é uma **função** ou um **método**.
+
+### Exemplo simples em Python
+
+Imagine uma função que soma dois números:
+
+```python
+def somar(a, b):
+    return a + b
+```
+
+Agora criamos um teste unitário:
+
+```python
+def test_somar():
+    assert somar(2, 3) == 5
+```
+
+**O que acontece nesse teste?**
+
+1. `somar(2, 3)` executa a função.
+2. `== 5` representa o resultado esperado.
+3. `assert` verifica se o resultado está correto.
+
+### Possíveis resultados
+
+**Teste aprovado**
+
+`somar(2, 3)` retorna `5`, conforme esperado.
+
+**Teste reprovado**
+
+A função retorna `6`, quando o esperado era `5`.
+
+### Por que testes unitários são úteis?
+
+Eles ajudam a identificar erros rapidamente e verificar se alterações no código quebraram comportamentos que antes funcionavam.
+
+**Uma distinção importante:** passar em um teste unitário não significa que o programa inteiro esteja correto. Significa apenas que o comportamento específico verificado naquele teste atendeu à expectativa.
+
+**Resumo:** um teste unitário faz uma pergunta simples ao código: *"Para esta entrada, você devolve o resultado esperado?"*
