@@ -16,6 +16,8 @@
 
 - [G01/G12-REG-02 — teste de arquitetura com Alan, resultado textual](testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md) — comparação, reversibilidade e nova divisão DEVS/ESTÚDIO aprovadas na resposta transcrita; captura de seleção da persona específica ainda pendente; G01/G12 integrais não concluídos.
 
+- [G01/G12-REG-03 — seleção visual e resposta](testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md) — seletor Alan visível antes de enviar; resposta correta apresentada separadamente; vínculo de execução na mesma conversa pendente.
+
 ## Atividades
 
 | Atividade | Registro principal | Estado |
