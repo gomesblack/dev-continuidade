@@ -1,3 +1,7 @@
+# SUPERADO — NÃO APLICAR ESTA VERSÃO
+
+Em 2026-11-21 o responsável esclareceu que os PDFs catalogados pertencem à biblioteca isolada de um especialista, não ao corpus geral do DEVS. Este arquivo v3.5 ficou desatualizado. Usar `INSTRUCOES-PROJETO-DEVS-v3.6-PROPOSTA.txt`. A versão abaixo é mantida apenas para histórico.
+
 # DEVS — NEXO, PERSONAS, BIBLIOTECA E CONTINUIDADE (v3.5)
 
 ## 1. Missão e prioridade
