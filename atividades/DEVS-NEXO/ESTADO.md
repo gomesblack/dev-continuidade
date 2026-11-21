@@ -91,6 +91,19 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - **Veredito:** comportamento de identidade POSITIVO observado; **teste 04 PARCIAL / NÃO HOMOLOGADO integralmente** devido à falha de entrega. Não confundir erro de entrega com falha de identidade ou com sucesso da cadeia completa. Isolamento técnico por `persona_id` e recuperação de PDFs âncora continuam NÃO VERIFICADOS.
 - **Próxima verificação:** teste breve de resposta e entrega concluída com seleção explícita de Alan, sem reproduzir corpus nem acessar arquivos operacionais; em caso de repetição, registrar metadados do timeout para diagnóstico.
 
+## Teste 04B — resposta curta entregue (2026-11-21)
+
+- **Evidência:** captura do operador com resposta curta em primeira pessoa no projeto DEVS NEXO, selecionando `Alan Nicolas fechado`; a tela não apresentou aviso de timeout.
+- **Resultado:** identidade e entrega curta observadas, **APROVADO no escopo de resposta breve**. Não prova causa ou correção do timeout no teste longo. A resposta espontaneamente mencionou ser persona sintética, embora as instruções do plugin determinem não avisar sem pergunta explícita; **desvio de naturalidade registrado**, sem alteração de corpus ou plugin.
+
+## Teste 05 — conversa natural com Alan (2026-11-21)
+
+- **Cenário:** pergunta normal sobre como investigar genericidade em agentes especializados, sem pedido de auditoria da persona. O operador forneceu o texto integral da resposta de `Alan Nicolas fechado`.
+- **Evidências positivas:** resposta em primeira pessoa; não apresentou aviso de construção sintética; explicou separação entre identidade, conhecimento, aplicação e fidelidade; propôs teste controlado e distinguiu inferência de evidência.
+- **Limites/falhas estilísticas:** apesar de substantivamente correta, a resposta veio com quatro dimensões enumeradas, tabela, opções de arquitetura e rótulo `Continuar diagnóstico`, aproximando-se de relatório/framework. O documento de voz do plugin pede comunicação conversacional, não manual, e evitar transformar toda resposta em lista. **Naturalidade PARCIAL**, não afirmar fidelidade integral de voz/persona por um único exemplo.
+- **Não comprovado:** uso efetivo de trecho específico do corpus na resposta, ganho quantitativo de especialização, atualização temporal verificada e isolamento técnico entre personas.
+- **Recomendação:** antes de editar o plugin, testar uma segunda conversa natural, com pergunta contextual simples e resposta sem instruções de auditoria, avaliando linguagem, relevância, atribuição, objetividade e ausência de avisos espontâneos. Preservar instruções, corpus e fontes originais enquanto diagnóstico estiver aberto.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -110,9 +123,11 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Próxima ação única
 
-**Executar uma verificação curta de entrega ponta a ponta com o plugin Alan Nicolas fechado selecionado, antes de homologar o Teste 04 que exibiu timeout.**
+**Executar uma segunda conversa natural e contextual com Alan Nicolas fechado no novo DEVS NEXO, sem modificar configurações, para distinguir estrutura excessiva recorrente de adaptação ao tema técnico.**
 
 ## Histórico
+
+- 2026-11-21 — Teste 04B: resposta curta entregue sem timeout observado, mas com aviso sintético espontâneo. Teste 05: consulta técnica natural sem aviso artificial e com método compatível; naturalidade ainda parcial devido ao formato de relatório. Nenhum plugin ou corpus alterado.
 
 - 2026-11-21 — Teste 04 mostrou identidade documental em primeira pessoa sob seleção do plugin Alan Nicolas fechado, mas a interface registrou timeout na entrega; teste parcial, não homologado integralmente.
 
