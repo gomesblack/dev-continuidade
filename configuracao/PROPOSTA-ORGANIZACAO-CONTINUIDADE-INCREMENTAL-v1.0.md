@@ -1,7 +1,7 @@
 # Proposta — Organização de continuidade incremental do DEVS NEXO (v1.0)
 
 **Data:** 2026-11-21  
-**Estado:** PREPARADO para revisão e aprovação; ainda não integrado nas instruções ativas do Projeto DEVS NEXO ou nas skills NEXO.  
+**Estado atualizado em 2026-11-21:** responsável autorizou a continuidade com escopo fechado; checkpoint único foi APLICADO e relido no topo de `atividades/DEVS-NEXO/ESTADO.md`. Retomada real em chat novo, revisão das instruções ativas e demais critérios seguem PENDENTES. Texto abaixo preserva a proposta original.  
 **Objetivo:** retomar atividades do ponto comprovado sem reexplicar a conversa nem reauditar toda a aplicação, mantendo começo, fim, fronteiras, criatividade especializada e registro de evidência.
 
 ## 1. Responsabilidades e fonte de verdade
