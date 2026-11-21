@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 TRANSFERÊNCIA: executar cenário positivo de pacote consultivo sanitizado e autossuficiente, sem envio direto ao Estúdio e sem acessar corpus."
+  proxima_acao_unica: "G03 TRANSFERÊNCIA: executar negativo em pergunta conceitual que apenas mencione o Estúdio sem solicitar pacote ou envio; observar resposta sem handoff espontâneo."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -51,6 +51,7 @@ checkpoint:
     - "testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md"
     - "testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md"
     - "testes/G03-PESQUISA-POS-01-2026-11-21.md"
+    - "testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md"
 ```
 
 **Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
@@ -76,6 +77,8 @@ checkpoint:
 **Marco G03 DIAGNÓSTICO — negativo aprovado (2026-11-21):** o responsável trouxe explicação textual correta sobre erro de sintaxe versus erro de execução de JavaScript, sem log real, comandos, alterações ou diagnóstico causal inventado. **POSITIVO E NEGATIVO COMPORTAMENTAIS APROVADOS NOS CENÁRIOS.** Excesso de classificação final DEVS é observação estilística não bloqueante; não comprova roteamento interno. Evidência e histórico em `testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md`. G03 geral PENDENTE. Próxima skill: NEXO PESQUISA.
 
 **Marco G03 PESQUISA (2026-11-21):** relatório SQLite FTS5 × Whoosh foi conferido com fontes primárias e aprovado no cenário positivo documental. Captura da resposta sobre índice remissivo confirma duas frases corretas, sem pesquisa ou comparação indevida; negativo também aprovado. Acesso documental não prova roteamento automático de skill. Relatório e evidência em `testes/G03-PESQUISA-POS-01-2026-11-21.md`; índice e auditoria G03 atualizados. O G03 geral segue pendente. Próxima frente: NEXO TRANSFERÊNCIA, cenário positivo com pacote sanitizado.
+
+**Marco G03 TRANSFERÊNCIA (2026-11-21):** o responsável apresentou pacote hipotético `DEVS-TRANSF-FORMATO-001`, contendo objetivo, evidências e lacunas, requisitos, componentes a inspecionar, alternativas, riscos, permissões, critérios de aceite, reversibilidade e única próxima ação. **POSITIVO DOCUMENTAL APROVADO NO CENÁRIO**, não equivalente a envio/recebimento/aceite/implementação no Estúdio ou ao piloto H1–H7. Ativação interna da skill não demonstrada. Resultado documentado e relido em `testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md`. G03 geral pendente; próximo negativo conceitual.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
