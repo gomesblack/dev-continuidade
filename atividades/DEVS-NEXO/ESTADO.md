@@ -1,0 +1,59 @@
+# DEVS NEXO — Estado principal de continuidade
+
+**Registro inicial:** 2026-11-21
+**Estado:** documentação de continuidade em registro; pacote NEXO PREPARADO; plugin NÃO INSTALADO; ativação real NÃO VALIDADA.
+
+## Objetivo
+
+Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendizagem, diagnóstico, decisões arquiteturais, orientação para Alan no projeto GPT Estúdio e continuidade verificável. DEVS não é componente executável do Estúdio.
+
+## Decisões aceitas
+
+- Responsável define objetivos e aprova decisões; DEVS orienta; Alan, em projeto separado, verifica o estado atual e conduz implementações autorizadas.
+- Nomenclatura derivada: **DEVS NEXO** (skills consultivas), **NEXO ELO** (vinculação documental da persona efetivamente invocada), **NEXO FORJA** (rigor técnico Linux). Fontes originais permanecem preservadas.
+- A identidade comunicada em primeira pessoa pertence somente à persona documental do plugin realmente selecionado. Prompt ou skill não instala nem ativa plugin de terceiro.
+- As skills de método possuem gatilhos e exclusões, sem assumir permissões executivas.
+- Continuidade GitHub privada e separada do código do Estúdio; um registro principal por atividade.
+
+## Evidências históricas fornecidas pelo responsável
+
+- Saídas do terminal Ubuntu indicaram `/usr/local/bin/ollama`, modelos `qwen3.5:4b` e `qwen3.5:9b-q4_K_M`, e `xclip` em `/usr/bin/xclip`.
+- O responsável confirmou cópia de saídas para a conversa usando Ctrl+V.
+- Diretório informado da aplicação existente: `/home/gomes/Documentos/Estudio/app/driver`.
+- Trechos compartilhados de `src/ollama-runner.mjs`, `src/app.mjs`, `tests/ollama-runner.test.mjs` e READMEs mostram piloto de inferência Ollama com prompt fixo, controles de aprovação e revogação, SQLite e revisão. Testes vistos incluíam transporte simulado; isso NÃO prova funcionamento produtivo.
+- Pesquisa avaliou métodos Superpowers Systematic Debugging, Verification Before Completion, Implementation Strategy, Codex/AGENTS.md e Skill Creator. Foram discutidos Antigravity, Claude Code e Codex; isso não representa instalação ou homologação no Estúdio.
+- Arquivos locais preparados na sessão: `DEVS-NEXO-INSTRUCOES-PROJETO-v3.2-PROPOSTA.txt`, `DEVS-NEXO-PLUGIN-v1.0.zip`, `DEVS-NEXO-BATERIA-TESTES-v1.0.md`, `DEVS-NEXO-EQUIVALENCIA-FUNCIONAL-v1.0.md`.
+- As instruções v3.2 permanecem PROPOSTA. Há oito skills no pacote. Verificações estáticas documentadas não substituem os 48 cenários de ativação real, ainda NÃO EXECUTADOS.
+
+## Continuidade no GitHub
+
+- Em 2026-11-21, o responsável criou o repositório `gomesblack/dev-continuidade` com visibilidade privada.
+- Foi autorizada a instalação GitHub selecionando especificamente esse repositório.
+- O conector confirmou `visibility: private`, filial `main` e permissões de leitura e gravação.
+- Este registro descreve o início da continuidade do DEVS, não um registro operacional do Estúdio.
+
+## Limites e riscos
+
+- Não acessar Google Drive por meio algum.
+- Não armazenar tokens, credenciais, bancos, logs privados, corpus ou conteúdo operacional do Estúdio.
+- Não iniciar servidor, modificar arquivos locais nem abrir SQLite sujeito a migração sem análise e autorização.
+- Registros históricos não comprovam automaticamente estado atual.
+- Não presumir comunicação automática entre DEVS, Alan e plugins de persona.
+- Nunca afirmar instalação, validação ou conclusão sem evidência do comportamento real.
+
+## Pendências
+
+1. Conferir commits e reler os documentos iniciais no GitHub.
+2. Revisar e aprovar o texto final das instruções DEVS v3.2, antes de alterar a configuração atual.
+3. Avaliar instalação privada do plugin de skills NEXO após aprovação.
+4. Executar a bateria real de 48 cenários (positivos, negativos e de conflitos), registrar resultados e corrigir divergências.
+5. Elaborar pacotes consultivos para Alan somente quando houver frente específica autorizada.
+
+## Próxima ação única
+
+**Verificar a persistência do índice, deste estado e da ADR-001 no GitHub.** Depois da confirmação, revisar as instruções v3.2 propostas antes de qualquer instalação.
+
+## Histórico
+
+- 2026-11-21 — Pacote inicial de continuidade preparado sem gravação remota.
+- 2026-11-21 — Repositório privado criado pelo responsável e acesso de leitura/gravação confirmado pelo conector; registro inicial submetido à verificação.
