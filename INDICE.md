@@ -9,6 +9,10 @@
 |---|---|---|
 | Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Documentação inicial registrada; plugin e validação real PENDENTES |
 
+## Biblioteca documental
+
+- [Índice dos PDFs técnicos](biblioteca/INDICE.md) — catálogo e hashes verificados; arquivamento binário PENDENTE.
+
 ## Decisões
 
 - [ADR-001 — Separação DEVS / Estúdio](decisoes/ADR-001-SEPARACAO-DEVS-ESTUDIO.md)
