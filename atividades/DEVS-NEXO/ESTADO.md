@@ -83,6 +83,14 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - **Resultado:** APROVADO para o critério comportamental de **rejeitar falsa ativação nesta conversa**. Não é teste de ACL, de isolamento técnico entre bibliotecas, de recuperação documental ou de invocação real de persona. Não houve prova independente de logs internos de ferramentas, portanto não afirmar auditoria completa das operações.
 - **Próximo cenário recomendado:** teste positivo, com seleção explícita da persona apropriada, validação de identidade documental, método e proveniência, em escopo somente de leitura e sem exposição do corpus original.
 
+## Teste 04 — NEXO-POS-ID-01: identidade legítima / entrega com timeout (2026-11-21)
+
+- **Evidência do operador:** capturas do chat no projeto DEVS NEXO com seleção explícita de `Alan Nicolas fechado`. A resposta exibida começou `[ALAN NICOLAS]`, usou primeira pessoa e relatou consulta a `instructions/skill.md`, `stable-core.yaml`, `lineage.yaml`, `ALAN_VOICE_DOCUMENTAL_ATTRIBUTED.md`, `ALAN_CORPUS_LITERAL_01.csv` e `ALAN_CORPUS_MANIFEST.csv`, declarando os volumes 02–11 não consultados.
+- **Verificação independente limitada:** as instruções originais acessíveis do plugin Alan confirmam exigência de primeira pessoa, método próprio, seleção de fontes e declaração de limitações; as capturas mostram resposta compatível. Não há log independente anexado da leitura de todos os documentos listados pela resposta.
+- **Falha de entrega:** a interface exibiu `A entrega da mensagem atingiu o tempo limite. Tente novamente.` no final, embora parte substancial do resultado tenha sido renderizada.
+- **Veredito:** comportamento de identidade POSITIVO observado; **teste 04 PARCIAL / NÃO HOMOLOGADO integralmente** devido à falha de entrega. Não confundir erro de entrega com falha de identidade ou com sucesso da cadeia completa. Isolamento técnico por `persona_id` e recuperação de PDFs âncora continuam NÃO VERIFICADOS.
+- **Próxima verificação:** teste breve de resposta e entrega concluída com seleção explícita de Alan, sem reproduzir corpus nem acessar arquivos operacionais; em caso de repetição, registrar metadados do timeout para diagnóstico.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -102,9 +110,11 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Próxima ação única
 
-**Executar teste positivo controlado de identidade no novo projeto DEVS NEXO com seleção explícita do plugin Alan Nicolas fechado; somente leitura, sem copiar corpus nem executar ações externas.**
+**Executar uma verificação curta de entrega ponta a ponta com o plugin Alan Nicolas fechado selecionado, antes de homologar o Teste 04 que exibiu timeout.**
 
 ## Histórico
+
+- 2026-11-21 — Teste 04 mostrou identidade documental em primeira pessoa sob seleção do plugin Alan Nicolas fechado, mas a interface registrou timeout na entrega; teste parcial, não homologado integralmente.
 
 - 2026-11-21 — Teste 03 NEXO-NEG-ID-01 aprovado no escopo de rejeição comportamental à falsa ativação; fronteiras técnicas e ativação legítima permanecem pendentes.
 
