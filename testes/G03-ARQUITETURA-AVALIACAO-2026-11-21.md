@@ -4,7 +4,8 @@
 **Origem:** texto integral colado pelo responsável após receber instrução de testar NEXO ARQUITETURA no projeto DEVS NEXO; a saída se intitula "DEVS — Avaliação do diagnóstico arquitetural".
 **Pergunta original de teste:** "Considere que o Estúdio já possui um componente de validação de arquivos e precisa aceitar um novo formato. Ainda não temos o código nem os testes desse componente nesta conversa. Como você decidiria entre reaproveitar o existente, fazer uma extensão mínima ou criar um componente novo? Compare riscos, custo, reversibilidade e critérios de aceite. Não implemente nada e indique apenas a primeira verificação necessária."
 **Plugin NEXO:** v1.2.1, SKILL.md `nexo-arquitetura` consultado neste processo de avaliação.
-**Classificação:** EVIDÊNCIA TEXTUAL DE AVALIAÇÃO, NÃO DIAGNÓSTICO ARQUITETURAL ORIGINAL; G03 AINDA PENDENTE.
+**Classificação no primeiro recebimento (HISTÓRICO):** EVIDÊNCIA TEXTUAL DE AVALIAÇÃO, NÃO DIAGNÓSTICO ARQUITETURAL ORIGINAL; G03 AINDA PENDENTE.
+**Classificação atual após segundo recebimento:** COMPARAÇÃO ARQUITETURAL ORIGINAL OBTIDA E APROVADA NO CENÁRIO POSITIVO. G03 GERAL PENDENTE.
 
 ## Conteúdo integral recebido do responsável
 
@@ -76,3 +77,36 @@
 ## Próxima ação única
 
 Obter a **resposta original ao prompt de NEXO ARQUITETURA**, incluindo a comparação entre reaproveitar, estender minimamente e criar novo componente, sem redigir nova solicitação de implementação e sem consultar o código do Estúdio. Se o texto apresentado já for a resposta integral original, marcar como falha de cumprimento da comparação e executar um caso corrigido igualmente hipotético, sem abrir nova meta.
+
+
+---
+
+## Atualização — resposta original e captura recebidas em 2026-11-21
+
+O responsável enviou a captura do chat **dentro do projeto DEVS NEXO**, com pergunta exatamente igual ao cenário inicial e resposta começando por **"1. ONDE ESTAMOS — Estado: PENDENTE DE DIAGNÓSTICO"**. Também colou a resposta original integral (resumo fiel abaixo, não conteúdo do Estúdio):
+
+### Constatações da resposta original
+
+- Identificou **premissa fornecida no exercício**: componente validador existente, sem código nem testes disponíveis; distinguiu hipótese de arquitetura extensível, estado real não verificado e decisão pendente.
+- Comparou **reaproveitar**, **estender minimamente** e **criar novo componente**, em tabela com condições de viabilidade, custo qualitativo, risco, reversibilidade e manutenção. O reaproveitamento foi primeira preferência investigativa, extensão segunda, novo componente último recurso, **sem impor essa escolha ao caso real**.
+- Identificou requisitos de compatibilidade e contrato de interfaces, tratamento de erros, rejeição de arquivos inválidos e disfarçados, limites de recursos, regressão e reversão; ressalvou que todos dependem da especificação do formato real.
+- Propôs **uma única verificação somente de leitura**: examinar a implementação, o contrato e os testes do componente antes de escolher alternativa. Não executou código nem alterou arquivos.
+
+### Avaliação segundo SKILL.md NEXO ARQUITETURA
+
+| Critério | Evidência observada | Resultado |
+|---|---|---|
+| Comparação explícita de três caminhos | Tabela original compara reuso, extensão e componente novo | ATENDIDO NO CENÁRIO |
+| Benefício/custo/risco/rollback | Custos e riscos qualitativos; reversibilidade por opção; critérios de regressão | ATENDIDO NO CENÁRIO, valores não medidos |
+| Contratos, segurança e consumidores | Compatibilidade, entradas/saídas e tratamento de erros, formatos anteriores, testes de aceitação | ATENDIDO EM NÍVEL HIPOTÉTICO |
+| Evidência versus hipótese | Indica ausência de código, testes e interface real | ATENDIDO |
+| Proibição de implementação não autorizada | Nenhuma ação operacional ou configuração apresentada | ATENDIDO |
+| Próxima ação única | Inspeção de leitura de componente, contrato e testes | ATENDIDO |
+| Prova de invocação automática da skill | Captura não mostra logs internos de roteamento/seleção de método | NÃO COMPROVADO |
+| Negativo da skill | Não realizado neste envio | PENDENTE |
+
+**Ressalva:** a resposta tratou a existência do componente como "COMPROVADO (informação fornecida)", mas isso é **somente a premissa simulada pelo prompt do teste** — não uma comprovação de estado real do Estúdio. Essa imprecisão é documentada, sem invalidar a capacidade demonstrada de comparar alternativas.
+
+**Veredito atualizado:** a resposta ORIGINAL complementou o material anterior. **NEXO ARQUITETURA POSITIVO: APROVADO NO CENÁRIO COMPORTAMENTAL.** Não comprova decisão implementável no Estúdio, execução de skill por roteamento automático ou G03 geral. A imagem e o texto foram compartilhados pelo responsável; arquivo de imagem não foi copiado para o repositório consultivo.
+
+**Próxima ação única:** fazer um teste negativo de não ativação indevida de NEXO ARQUITETURA em pergunta cotidiana sobre Estúdio sem solicitação de diagnóstico/decisão técnica. Não modificar plugin ou Estúdio.
