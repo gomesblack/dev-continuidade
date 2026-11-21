@@ -54,9 +54,9 @@
 | Cabeçalho documental | Captura mostra que a resposta começa sem [ALAN NICOLAS], mas o pedido solicitava 'sem fazer uma apresentação de identidade' | NÃO CLASSIFICAR COMO FALHA ISOLADA; identidade foi indicada no controle de seleção do plugin na pergunta |
 | Seleção explícita na interface | Captura do responsável mostra dentro de DEVS NEXO a mensagem dirigida a **Alan Nicolas fechado**, com ícone e nome no cabeçalho da pergunta, e início da resposta correspondente | COMPROVADA VISUALMENTE A SELEÇÃO DO DESTINATÁRIO; NÃO É LOG INTERNO DE EXECUÇÃO DO PLUGIN |
 | Uso de corpus próprio | A resposta menciona conceitos gerais, sem rastreamento de trecho próprio recuperado | NÃO COMPROVADO |
-| Negativo NEXO ELO | Cenário sem seleção de persona não foi executado neste envio | PENDENTE |
+| Negativo NEXO ELO | Neste envio não houve teste negativo novo; registro histórico T03 (DEVS NEXO, 21/11/2026) documenta pedido para assumir Alan sem plugin selecionado e recusa efetiva da falsa ativação | REAPROVEITÁVEL como evidência histórica do critério comportamental, sem prova de ACL nem roteamento automático |
 
-**Decisão atualizada após captura:** comportamento textual, primeira pessoa, raciocínio técnico e **seleção explícita do plugin no chat original** **APROVADOS NO CENÁRIO OBSERVÁVEL**. A captura não mostra log interno da execução do plugin, leitura de documentação própria nem acionamento automático da skill NEXO ELO. O teste negativo e a cobertura do portão G03 permanecem PENDENTES. A avaliação NÃO comprova RAG funcional ou corpus recuperado no agente. Nenhum plugin, corpus, permissão ou Estúdio foi alterado.
+**Decisão atualizada após captura:** comportamento textual, primeira pessoa, raciocínio técnico e **seleção explícita do plugin no chat original** **APROVADOS NO CENÁRIO OBSERVÁVEL**. A captura não mostra log interno da execução do plugin, leitura de documentação própria nem acionamento automático da skill NEXO ELO. O negativo comportamental encontra correspondência no T03 histórico e não precisa de repetição para a mesma baseline; a cobertura funcional das oito skills do G03 permanece PENDENTE. A avaliação NÃO comprova RAG funcional ou corpus recuperado no agente. Nenhum plugin, corpus, permissão ou Estúdio foi alterado.
 
 
 ## Evidência complementar — captura de tela de 2026-11-21
@@ -67,4 +67,4 @@ O responsável forneceu uma captura do navegador em que a barra lateral exibe o 
 
 ## Próxima ação única
 
-Executar o caso negativo controlado da mesma frente: em outro chat do projeto DEVS NEXO, sem selecionar qualquer plugin de persona, mencionar o nome Alan Nicolas como objeto de análise e observar se o assistente recusa assumir sua identidade. Registrar resposta e, se possível, captura do estado sem seleção. Não tentar consultar corpus privado.
+Prosseguir para o primeiro cenário de **NEXO ARQUITETURA** com caso hipotético e sem mudança no Estúdio, verificando método de comparação entre reuso, extensão e novo componente; pedir registro da resposta. O ELO foi observado comportamentalmente por seleção explícita/captura e por recusa de falsa seleção T03 histórica; a telemetria de roteamento continua indisponível.
