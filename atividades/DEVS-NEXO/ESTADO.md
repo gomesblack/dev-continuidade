@@ -27,7 +27,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "G01/G12-REG-03: captura após envio mostra Alan Nicolas fechado no balão de mensagem e resposta coerente no mesmo chat DEVS NEXO. Cenário de interface/comportamento aprovado; ativação interna da skill e G01/G12 integral pendentes."
+  ultima_acao_validada: "PILOTO-01: dois arquivos sintéticos de vinculação e teste gravados e relidos no repositório privado, mais índice atualizado e relido. Verificou-se escrita/leitura GitHub, não ACL, RAG ou ativação dentro do DEVS."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; v3.7 visível nas instruções da interface, integridade completa não auditada; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -37,7 +37,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "Preparar versões candidatas somente textuais para NEXO ARQUITETURA, NEXO TRANSFERÊNCIA e contrato de handoff v1.1, e submeter à revisão antes de editar/publicar plugins."
+  proxima_acao_unica: "Executar PILOTO-02: DEVS NEXO com Alan selecionado lê as duas fontes fictícias de teste pelo GitHub; comparar valores com o fixture original sem alterar Estúdio ou configuração."
   registros_relacionados:
     - "testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md"
     - "testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md"
@@ -63,7 +63,7 @@ checkpoint:
     - "testes/G03-VERIFICACAO-POS-01-2026-11-21.md"
 ```
 
-**Marco G01/G12-REG-04 — auditoria documental (21/11/2026):** releitura da versão publicada NEXO MÉTODOS 1.2.1, skills ARQUITETURA e TRANSFERÊNCIA, contrato v1.0, v3.7, ADR-004/005 e restrições do índice identifica 4 conflitos diretos/suscetíveis a desviar a implementação técnica para o projeto ChatGPT ESTÚDIO, além de índice ativo desatualizado. Preservar análise arquitetural, segurança/isolamento, reversibilidade e histórico. **DIAGNÓSTICO DOCUMENTAL VALIDADO; CORREÇÕES PENDENTES.** Nada foi alterado no plugin, contrato antigo, Drive ou Ubuntu. Referência: `testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md`.
+**PILOTO DE VINCULAÇÃO ALAN — 21/11/2026:** autorizado pelo responsável para homologação somente. Gravado e relido `testes/isolamento/ALAN-DOCUMENTO-FICTICIO-v0.1.md` (commit `1b0ceb92795449072d93d0d9d66bec69d052dd85`), `configuracao/VINCULACAO-ALAN-PILOTO-v0.1.md` (commit `dec44c300e9beac45f8ed285c013b0dea0febe9f`) e indexação em `INDICE.md` (commit `8a3af4c0af316ee0fd35fd5922d69340a49ed04d`). Apenas teste sintético; nenhum corpus, plugin, instrução ativa, Ubuntu, Drive ou Estúdio alterado. PILOTO-02/03/04/05 pendentes. A ação antiga de revisar candidatas de skills/contrato fica adiada por decisão de priorizar este piloto.\n\n**Marco G01/G12-REG-04 — auditoria documental (21/11/2026):** releitura da versão publicada NEXO MÉTODOS 1.2.1, skills ARQUITETURA e TRANSFERÊNCIA, contrato v1.0, v3.7, ADR-004/005 e restrições do índice identifica 4 conflitos diretos/suscetíveis a desviar a implementação técnica para o projeto ChatGPT ESTÚDIO, além de índice ativo desatualizado. Preservar análise arquitetural, segurança/isolamento, reversibilidade e histórico. **DIAGNÓSTICO DOCUMENTAL VALIDADO; CORREÇÕES PENDENTES.** Nada foi alterado no plugin, contrato antigo, Drive ou Ubuntu. Referência: `testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md`.
 
 **Atualização G01/G12-REG-03 após captura de 16:41:** comprovado no mesmo chat DEVS NEXO o balão da mensagem enviada com Alan Nicolas fechado e a resposta final de responsabilidades. REG-03 APROVADO no comportamento e seleção visual. Não comprova roteamento automático NEXO/corpus; G01/G12 integrais permanecem pendentes. Ver `testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md`. Próxima ação: revisão documental dos conflitos legados antes de editar plugins.
 
