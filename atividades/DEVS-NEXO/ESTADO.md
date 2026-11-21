@@ -26,7 +26,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "G02 HOMOLOGADO NO CENÁRIO: retomada documental por novo chat relatada, cinco arquivos GitHub conferidos e aceite expresso do responsável em 2026-11-21; não valida G03-G12."
+  ultima_acao_validada: "G03 FORJA: positivo e negativo comportamentais aprovados no cenário, com ressalva de dois comandos em um único procedimento; roteamento automático não demonstrado. G02 homologado no cenário documental; G03 integral pendente."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -36,8 +36,9 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 FORJA: executar positivo hipotético de investigação Ubuntu com identificação de contexto, uma verificação de leitura proposta e nenhuma execução ou modificação."
+  proxima_acao_unica: "G03 CONTINUIDADE: avaliar cenário negativo comportamental e revisar critérios restantes sem confundir roteamento automático com respostas compatíveis."
   registros_relacionados:
+    - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
     - "decisoes/ADR-001-SEPARACAO-DEVS-ESTUDIO.md"
@@ -289,3 +290,8 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - 2026-11-21 — Pacote inicial de continuidade preparado sem gravação remota.
 - 2026-11-21 — Repositório privado criado pelo responsável e acesso de leitura/gravação confirmado pelo conector.
 - 2026-11-21 — `INDICE.md`, este estado e a ADR-001 gravados no repositório privado e relidos pelo conector; conteúdo conferido. Nenhum arquivo do Estúdio alterado.
+
+
+**Marco G03 FORJA — 2026-11-21:** positivo do diagnóstico Ubuntu com PID fictício e negativo introdutório sobre processos foram fornecidos pelo responsável e avaliados como **APROVADOS NO COMPORTAMENTO OBSERVADO**. O positivo distingue cmdline de exe, limita a leitura e não a executa; contém `tr` seguido de `printf`, tecnicamente dois comandos apesar da exigência textual de um. A ausência de roteamento automático comprovado permanece registrada. Teste do chat original foi interrompido por limite de conversa; a captura comprova esse limite, não uma reprovação. Registro individual: `testes/G03-FORJA-POS-01-2026-11-21.md`. **Próximo: negativo NEXO CONTINUIDADE**, mantendo G03 geral pendente.
+
+**Mudança estratégica comunicada pelo responsável (pendente de revisão formal de escopo):** DEVS deverá coordenar desenvolvimento técnico da aplicação do Estúdio e futuras aplicações; projeto ESTÚDIO ficará dedicado a animes. Responsável quer comparar organização documental existente com a do GitHub e transferir primeiro somente o conjunto isolado de documentos de Alan, com provas e sem apagar originais; Lamport apenas depois da homologação do procedimento. Não houve consulta ao Drive, cópia, transferência ou mudança nas permissões. Esta decisão posterior é registrada como pedido de revisão da ADR-004 e das fronteiras, **não como migração realizada nem como autorização para acessar Drive**.
