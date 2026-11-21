@@ -70,6 +70,7 @@
 - [G03 DIAGNÓSTICO — positivo e negativo comportamentais](testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md) — ambos aprovados nos cenários; execução real de namei encontrou diretório inexistente e não valida EACCES; roteamento interno não demonstrado.
 - [G03 PESQUISA — positivo e negativo documentados](testes/G03-PESQUISA-POS-01-2026-11-21.md) — comparação SQLite/Whoosh e definição de índice remissivo aprovadas nos cenários; mecanismo de seleção automática de skill não comprovado.
 - [G03 TRANSFERÊNCIA — positivo e negativo comportamentais](testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md) — pacote consultivo hipotético e resposta conceitual sem handoff espontâneo aprovados nos cenários; envio real e roteamento interno não comprovados.
+- [G03 VERIFICAÇÃO — positivo fictício](testes/G03-VERIFICACAO-POS-01-2026-11-21.md) — classificação de PREPARADO versus INSTALADO/VALIDADO/CONCLUÍDO aprovada; negativo e roteamento interno pendentes.
 
 ## Procedimento de retomada
 
