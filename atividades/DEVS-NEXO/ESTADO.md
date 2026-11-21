@@ -39,6 +39,15 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 3. Depois de critérios de aceite do DEVS cumpridos, o responsável **abre um novo chat no projeto GPT Estúdio**. O Alan verifica a continuidade própria daquele projeto e o estado atual da aplicação para retomar de onde parou; não presume que os registros do DEVS representem o estado operacional atual do Estúdio.
 4. A proposta de RAG + corpus original autorizado + eventual fine-tuning por persona no Estúdio permanece uma **ideia de trabalho futuro**, não uma implementação aprovada ou instalada. O DEVS poderá entregar posteriormente um parecer consultivo, se solicitado.
 
+## Atualização da entrega v1.1 — 2026-11-21
+
+- Plugin privado DEVS NEXO v1.1 **CRIADO** no catálogo pessoal: `plugins_6b01289ba6888191b5bdea4b68b4f9bc`; oito skills listadas na versão publicada. **Vinculação ao projeto e ativação real ainda NÃO VALIDADA.**
+- Instruções do Projeto **v3.5 PREPARADAS**, com 7.681 caracteres e 7.966 bytes; não há prova de que foram aplicadas nas Configurações (imagem anterior exibia v3.1).
+- Mapa essencial das Fontes registrado em `configuracao/FONTE-ESSENCIAL-DEVS-MAPA-RECUPERACAO-v1.1.md`; sua inclusão na interface Fontes do ChatGPT ainda é ação manual PENDENTE.
+- Cinco PDFs têm hashes e páginas conferidos localmente, mas **não estão arquivados como binários no GitHub**; NÃO remover das Fontes.
+- NIST SP 800-228 disponível é versão retirada em 13/03/2026, substituída pela SP 800-228-upd1; consultar a atualizada em decisões sobre APIs.
+- Pacote v1.1 passou **32/32 verificações estáticas**. Não confundir com bateria de ativação real, pendente.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -60,6 +69,8 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 **Revisar as instruções DEVS v3.2 propostas e submetê-las à aprovação do responsável, antes de qualquer instalação ou alteração das configurações.**
 
 ## Histórico
+
+- 2026-11-21 — Entrega DEVS NEXO v1.1 preparada, plugin privado criado e arquivos consultivos versionados; conexão ao projeto, arquivamento binário dos PDFs e testes reais permanecem pendentes.
 
 - 2026-11-21 — Responsável confirmou a ordem: finalizar DEVS primeiro; somente após validação abrir novo chat em GPT Estúdio para o Alan retomar seu próprio histórico, sem cruzar repositórios ou execução.
 
