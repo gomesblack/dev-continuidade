@@ -27,6 +27,10 @@
 
 Identificações acima são provenientes de metadados locais e hash dos arquivos disponíveis nesta conversa. Não representam análise integral de conteúdo, autenticidade editorial ou direitos de redistribuição.
 
+## Alerta de vigência (confirmado em 2026-11-21)
+
+O PDF `NIST.SP.800-228.pdf` disponível é **histórico e foi retirado em 13/03/2026**. O NIST o substituiu pela **NIST SP 800-228-upd1** (https://csrc.nist.gov/pubs/sp/800/228/upd1/final). Para pareceres atuais sobre APIs, priorizar a versão atualizada; a cópia anterior não deve ser apresentada como referência vigente.
+
 ## Protocolo de arquivamento pendente
 
 1. Conferir autorização de armazenamento e direitos de distribuição de cada PDF.
