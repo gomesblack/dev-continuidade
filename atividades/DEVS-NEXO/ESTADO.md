@@ -27,7 +27,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "G01/G12-REG-01: screenshot mostra v3.7 no campo de instruções do DEVS NEXO e nova resposta sem persona atribui desenvolvimento ao DEVS e animes ao ESTÚDIO; aprovado no cenário, persistência integral e regressão ampla pendentes."
+  ultima_acao_validada: "G01/G12-REG-03: captura após envio mostra Alan Nicolas fechado no balão de mensagem e resposta coerente no mesmo chat DEVS NEXO. Cenário de interface/comportamento aprovado; ativação interna da skill e G01/G12 integral pendentes."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; v3.7 visível nas instruções da interface, integridade completa não auditada; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -37,7 +37,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G01/G12-REG-03B: obter captura após o envio que ligue seleção de Alan à resposta no mesmo chat; não repetir teste longo nem inferir roteamento interno."
+  proxima_acao_unica: "Revisar conflitos textuais remanescentes entre NEXO ARQUITETURA, contrato de handoff histórico e atribuições DEVS v3.7; confirmar se exigem correção controlada, sem editar plugins ainda."
   registros_relacionados:
     - "testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md"
     - "testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md"
@@ -61,6 +61,8 @@ checkpoint:
     - "testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md"
     - "testes/G03-VERIFICACAO-POS-01-2026-11-21.md"
 ```
+
+**Atualização G01/G12-REG-03 após captura de 16:41:** comprovado no mesmo chat DEVS NEXO o balão da mensagem enviada com Alan Nicolas fechado e a resposta final de responsabilidades. REG-03 APROVADO no comportamento e seleção visual. Não comprova roteamento automático NEXO/corpus; G01/G12 integrais permanecem pendentes. Ver `testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md`. Próxima ação: revisão documental dos conflitos legados antes de editar plugins.
 
 **Marco G01/G12-REG-03 — 21/11/2026:** captura do DEVS NEXO comprova Alan Nicolas fechado selecionado na **mensagem preparada, ainda no compositor**. Resposta textual entregue separadamente atribui DEVS ao desenvolvimento e ESTÚDIO aos requisitos criativos, com limites de acesso corretos. **Texto aprovado**, mas **captura não une envio e resposta na mesma conversa**; ativação efetiva/roteamento de skill ainda não demonstrados. Registro: `testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md`. Próximo teste: captura após envio com resposta, preservando G01/G12 integrais PENDENTES.
 
