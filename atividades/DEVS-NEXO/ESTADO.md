@@ -26,7 +26,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "Teste FTS5 vs biblioteca com Alan selecionado e visível: comportamento de comparação aprovado; leitura de corpus/instruções e roteamento NEXO não demonstrados independentemente."
+  ultima_acao_validada: "Controle A/B FTS5: com Alan selecionado e sem persona, respostas tecnicamente corretas e similares; controle não assumiu identidade; roteamento NEXO não comprovado; resposta sem persona revelou fronteira antiga DEVS/Estúdio."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03/G04 controle comparativo: novo chat no DEVS NEXO SEM persona, repetir enunciado FTS5 vs biblioteca, conferir resposta e ausência de atribuição indevida."
+  proxima_acao_unica: "G01/G12: reconciliar instruções atuais DEVS e ADR-004 com nova decisão do responsável sobre desenvolvimento de apps no DEVS; preparar revisão sem executar migração nem alterar Estúdio."
   registros_relacionados:
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
@@ -316,3 +316,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **Ensaio comparativo FTS5 — 2026-11-21:** captura do projeto DEVS NEXO mostra Alan Nicolas fechado selecionado explicitamente na mensagem sobre busca documental Node.js; resposta transcrita em primeira pessoa recomendou levantamento de requisitos e reuso provisório de FTS5, sem instalação. **Comportamento técnico e seleção visível APROVADOS NO CENÁRIO.** A afirmação textual de que instruções próprias foram acessadas NÃO prova a leitura interna; a declaração de corpus não consultado também não foi auditada. O bloco final 'Classificação DEVS v3.6' é burocrático (G05). Sem telemetria de roteamento NEXO. Próxima ação: repetir o mesmo pedido em chat controle sem persona. Registro individual no relatório G03 §3.18.
+
+
+**Ensaio A/B FTS5 sem persona — 2026-11-21:** captura do DEVS NEXO sem invocação de plugin e resposta integral, ao mesmo enunciado anterior com Alan selecionado. Controle explicou bem FTS5 × busca externa, não assumiu identidade e não implementou; **CONTROLE COMPORTAMENTAL APROVADO**. Ambos os cenários deram recomendações muito parecidas: isso não demonstra efeito técnico exclusivo da persona nem seleção automática de skill. **DIVERGÊNCIA G01/G12:** controle repetiu fronteira antiga ('DEVS estuda e recomenda; Estúdio executa'), contrariando a nova arquitetura decidida pelo responsável (DEVS desenvolve aplicações; Estúdio cria animes). Não é prova de erro do modelo ante instruções antigas; significa que documentação e instruções ainda precisam ser reconciliadas formalmente. Sem acesso ao Drive, sem modificar plugins ou código. Ver auditoria G03 §3.19.
