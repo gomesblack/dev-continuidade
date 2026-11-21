@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 ELO POS-01: obter evidência do chat original comprovando plugin de persona selecionado no envio e resposta, sem expor corpus; depois avaliar seleção e preparar negativo."
+  proxima_acao_unica: "G03: comparar T03 negativo histórico com o critério negativo NEXO ELO e verificar equivalência de escopo e baseline antes de considerar nova execução."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -57,6 +57,8 @@ checkpoint:
 **Autorização de piloto manual (2026-11-21):** o responsável autorizou executar o piloto de handoff DEVS ↔ Estúdio definido no contrato v1.0. Estado do piloto: AUTORIZADO, NÃO EXECUTADO e NÃO VALIDADO; exigidos os critérios H1–H7, especialistas efetivamente selecionados, pacote mínimo permitido e provas. Não há liberação de corpus, integração produtiva, acesso a Google Drive, repositórios particulares de especialistas ou ambiente Estúdio. A próxima ação principal continua G03, salvo alteração expressa de prioridade.
 
 **Marco G03 — auditoria documental (2026-11-21):** foram lidos o release 1.2.1 do plugin NEXO MÉTODOS, os dois manifestos (nome de exibição NEXO MÉTODOS consistente), os oito arquivos SKILL.md da versão publicada e as oito URIs disponíveis de leitura de skills, sem falha. Auditoria salva e relida em `testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md`. **ESTRUTURA 8/8 COMPROVADA; G03 COMPORTAMENTAL PENDENTE.** Não presumir roteamento automático ou teste de casos negativos por ter apenas lido arquivos.
+
+**Marco G03 ELO — evidência visual adicional (2026-11-21):** o responsável apresentou imagem da conversa dentro do projeto DEVS NEXO, com Alan Nicolas fechado selecionado como destinatário da pergunta e início da resposta equivalente ao texto anteriormente avaliado. A seleção explícita na interface foi comprovada e o raciocínio técnico recebeu aceite no cenário; o log interno da invocação, uso de corpus e execução automática da skill não foram comprovados. Registro atualizado e relido em `testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md`. A falta de cabeçalho `[ALAN NICOLAS]` não é falha isolada diante da instrução 'sem fazer uma apresentação de identidade'. O portão G03 geral segue PENDENTE.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
