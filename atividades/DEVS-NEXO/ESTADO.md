@@ -9,7 +9,7 @@ checkpoint:
   fonte_autoridade: "decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md"
   objetivo: "Finalizar e homologar o projeto DEVS NEXO e sua colaboração manual por especialistas sem misturar Estúdio."
   inicio: "Projeto ChatGPT DEVS NEXO, instruções v3.6, NEXO MÉTODOS v1.2.1, registros existentes e testes T01-T06."
-  fim: "Portões G01-G12 analisados com evidência e aceite do responsável; pendências não escondidas."
+  fim: "Portões G01-G12 analisados com evidência e decisão de aceite válida, expressa ou sob delegação condicionada; pendências não escondidas."
   situacao: "EM_VALIDACAO_NAO_CONCLUIDO"
   escopo_congelado: true
   proibir_novos_objetivos: "Sim; registrar como backlog salvo bloqueador comprovado ou revisão expressa do responsável."
@@ -26,18 +26,17 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "G02: relatório de novo chat avaliado como APROVADO NO CENÁRIO; cinco arquivos GitHub conferidos; registro de teste criado; aceite formal PENDENTE."
+  ultima_acao_validada: "G02 HOMOLOGADO NO CENÁRIO: retomada documental por novo chat relatada, cinco arquivos GitHub conferidos e aceite expresso do responsável em 2026-11-21; não valida G03-G12."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
-    - "G02 demonstrou retomada documental no cenário relatado; aceite formal do responsável PENDENTE"
     - "Invocação persistente e segurança por persona não demonstradas"
     - "Bateria completa e piloto de handoff ainda não executados"
   melhorias_futuras:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "Solicitar aceite formal do responsável para G02; registrar decisão antes de iniciar G03/G04."
+  proxima_acao_unica: "G03: conferir as oito skills NEXO MÉTODOS e mapear evidências práticas faltantes antes de qualquer homologação G03."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -50,7 +49,9 @@ checkpoint:
     - "testes/G02-RETOMADA-2026-11-21.md"
 ```
 
-**Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub. **APROVADO NO CENÁRIO; ACEITE FORMAL PENDENTE.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
+**Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
+
+**Política de aceite delegada (2026-11-21):** dentro dos objetivos O1–O9, testes com critérios previamente definidos, evidência suficiente e verificação documentada podem ser homologados sem nova consulta individual; falha, evidência insuficiente e segurança não testada permanecem PENDENTES. Isso não concede acesso novo, não aprova alteração de escopo nem autoriza ações destrutivas, exposição de dados, integração produtiva ou mudanças relevantes de permissões sem autorização adequada. O responsável preserva revisão e revogação das decisões.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
