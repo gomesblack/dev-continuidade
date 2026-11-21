@@ -135,6 +135,13 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 **Evolução pendente:** revisar instruções DEVS v3.6 em versão candidata incluindo este padrão, preparar testes de criatividade/voz/competência/conclusão e homologar por função, sem alterar configurações antes de aprovação.
 
+## Proposta de organização incremental — 2026-11-21
+
+- Responsável exige retomar projetos sem recontar a conversa nem auditar toda a aplicação a cada chat; é necessário reconhecer começo, fronteiras, bloqueadores, fim e próxima ação a partir de registro verificável.
+- Documento **PREPARADO**, não aplicado: `configuracao/PROPOSTA-ORGANIZACAO-CONTINUIDADE-INCREMENTAL-v1.0.md`.
+- Propõe um único checkpoint no início do `atividades/<ID>/ESTADO.md` (estado principal), `INDICE.md` como roteador, ADRs como decisões, evidências ligadas a versões e revisão incremental de alterações/dependências. Isso não sincroniza nem valida automaticamente o Estúdio.
+- **PENDENTE:** aprovação do responsável para integrar o checkpoint; atualização candidata do protocolo/instruções; teste real em novo chat. Nenhum plugin, corpus ou instruções ativas alterados por esta proposta.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -154,9 +161,11 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Próxima ação única
 
-**Preparar uma revisão candidata das instruções DEVS v3.6 e seus critérios de aceite, integrando criatividade especializada, homologação por função e ciclo de entrega orientado à conclusão, sem aplicar alterações até autorização.**
+**Solicitar aprovação da proposta de organização incremental e, se autorizada, inserir checkpoint único no topo de ESTADO.md antes de revisar as instruções DEVS v3.6.**
 
 ## Histórico
+
+- 2026-11-21 — Preparada arquitetura de checkpoint único e retomada incremental no GitHub; aprovação e aplicação pendentes, sem alterações em plugins ou Estúdio.
 
 - 2026-11-21 — Continuidade reforçada: ADR-003 fixa criatividade especializada, fidelidade, qualidade e conclusão; protocolo v1.0 permite retomada em novo chat com leitura de fonte primária GitHub. Nenhum plugin ou instrução ativa modificados.
 
