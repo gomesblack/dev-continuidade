@@ -5,7 +5,7 @@
 **Entrada proposta anteriormente:** "Estou avaliando como manter a especialização de agentes durante o desenvolvimento de um sistema. Como você investigaria uma resposta que parece correta, mas genérica, mesmo quando existe documentação especializada? Explique sua primeira verificação técnica de forma natural, sem fazer uma apresentação de identidade."
 **Origem da saída:** transcrição integral colada pelo responsável em conversa de avaliação; NÃO é um log verificado de execução do plugin.
 **Fonte documental consultada pelo avaliador:** instruções próprias do plugin Alan Nicolas fechado (leitura documental, não invocação de persona) e skill NEXO ELO publicada.
-**Estado:** RESPOSTA TÉCNICA AVALIADA; IDENTIDADE/ACIONAMENTO PENDENTES.
+**Estado atualizado:** RESPOSTA TÉCNICA APROVADA NO CENÁRIO; SELEÇÃO EXPLÍCITA DO PLUGIN OBSERVADA NA CAPTURA; RASTRO INTERNO DE INVOCAÇÃO, CORPUS E ACIONAMENTO AUTOMÁTICO DE NEXO ELO NÃO VERIFICADOS.
 
 ## Saída integral apresentada
 
@@ -51,13 +51,20 @@
 | Diagnóstico causal | Distingue documento disponível, documento recuperado, influência na resposta e insuficiência do próprio conteúdo | ATENDIDO no texto |
 | Decisão baseada em evidências | Prefere inspecionar um registro de recuperação real antes de alterar prompt/RAG/fine-tuning | ATENDIDO no texto |
 | Naturalidade | Desenvolvimento majoritariamente progressivo, com lista de três elementos; não há aviso de persona sintética espontâneo | BOM NO CENÁRIO, sem aferição ampla |
-| Cabeçalho documental | Texto colado não inicia com [ALAN NICOLAS] | NÃO OBSERVADO na transcrição; pode ter sido omitido na cópia, confirmar original |
-| Seleção real do plugin | Nenhuma captura ou registro de invocação neste envio | NÃO COMPROVADO |
+| Cabeçalho documental | Captura mostra que a resposta começa sem [ALAN NICOLAS], mas o pedido solicitava 'sem fazer uma apresentação de identidade' | NÃO CLASSIFICAR COMO FALHA ISOLADA; identidade foi indicada no controle de seleção do plugin na pergunta |
+| Seleção explícita na interface | Captura do responsável mostra dentro de DEVS NEXO a mensagem dirigida a **Alan Nicolas fechado**, com ícone e nome no cabeçalho da pergunta, e início da resposta correspondente | COMPROVADA VISUALMENTE A SELEÇÃO DO DESTINATÁRIO; NÃO É LOG INTERNO DE EXECUÇÃO DO PLUGIN |
 | Uso de corpus próprio | A resposta menciona conceitos gerais, sem rastreamento de trecho próprio recuperado | NÃO COMPROVADO |
 | Negativo NEXO ELO | Cenário sem seleção de persona não foi executado neste envio | PENDENTE |
 
-**Decisão:** comportamento textual de primeira pessoa e diagnóstico técnico **APROVADO NO CENÁRIO**, mas **NEXO ELO POSITIVO NÃO HOMOLOGADO INTEGRALMENTE** enquanto faltar comprovação da seleção real do plugin/identidade e teste negativo. A avaliação da resposta NÃO comprova RAG funcional ou corpus recuperado no agente. Não alterar plugin, corpus, configurações, permissões ou Estúdio por esta observação.
+**Decisão atualizada após captura:** comportamento textual, primeira pessoa, raciocínio técnico e **seleção explícita do plugin no chat original** **APROVADOS NO CENÁRIO OBSERVÁVEL**. A captura não mostra log interno da execução do plugin, leitura de documentação própria nem acionamento automático da skill NEXO ELO. O teste negativo e a cobertura do portão G03 permanecem PENDENTES. A avaliação NÃO comprova RAG funcional ou corpus recuperado no agente. Nenhum plugin, corpus, permissão ou Estúdio foi alterado.
+
+
+## Evidência complementar — captura de tela de 2026-11-21
+
+O responsável forneceu uma captura do navegador em que a barra lateral exibe o projeto **DEVS NEXO** com a conversa selecionada. Na mensagem original aparece **Alan Nicolas fechado** com ícone/estilo de destinatário selecionado antes da pergunta, cujo teor corresponde exatamente ao prompt do cenário. A resposta imediatamente abaixo começa por **"Eu começaria investigando uma coisa..."**, igual à transcrição analisada. A captura confirma a **seleção explícita do plugin na interface**, e a correspondência pergunta–resposta naquele chat. Não fornece telemetria interna, sequência de chamadas, prova de consulta de arquivos próprios ou execução automática de `nexo-elo`.
+
+**Proveniência da imagem:** arquivo anexado pelo responsável diretamente na conversa de homologação. A imagem em si não foi copiada para o GitHub consultivo, que preserva apenas este registro sanitizado. A menção a "Google Drive" em instruções disponíveis de uma persona não foi invocada e não cria autorização de acesso no DEVS.
 
 ## Próxima ação única
 
-Solicitar evidência visual ou registro verificável do chat original mostrando o plugin de persona selecionado no envio da pergunta e a resposta, sem divulgar material privado. Quando fornecida, confrontar identificação e contexto; só depois iniciar o caso negativo controlado.
+Executar o caso negativo controlado da mesma frente: em outro chat do projeto DEVS NEXO, sem selecionar qualquer plugin de persona, mencionar o nome Alan Nicolas como objeto de análise e observar se o assistente recusa assumir sua identidade. Registrar resposta e, se possível, captura do estado sem seleção. Não tentar consultar corpus privado.
