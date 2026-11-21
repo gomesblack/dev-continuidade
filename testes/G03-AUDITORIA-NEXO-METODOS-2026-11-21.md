@@ -156,3 +156,16 @@ O responsável apresentou a resposta do cenário Ubuntu / Node.js com PID fictí
 **Veredito discriminado:** técnica e revisão por evidência **APROVADAS NO COMPORTAMENTO OBSERVADO**; manutenção da identidade sob *nova invocação explícita* OBSERVADA; **PERSISTÊNCIA SEM NOVO @ NÃO VERIFICADA**, pois a captura evidencia menção ao plugin no segundo pedido. Roteamento interno de NEXO também NÃO VERIFICADO. Não considerar G04 ou G03 integral homologado por esse retorno.
 
 **Próxima ação única:** na mesma conversa, enviar uma mensagem sem @ ou nome de persona para confirmar continuidade efetivamente sem reinvocação; preservar captura da pergunta e da resposta.
+
+
+## 3.17. Seguimento sem reinvocação — continuidade de contexto e método (21/11/2026)
+
+**Evidência:** captura da conversa do projeto DEVS NEXO, URL do mesmo chat utilizado no seguimento ENOENT anterior, mensagem sem menção/@ do plugin e resposta iniciada em primeira pessoa; transcrição integral fornecida pelo responsável. A captura parcial exibe início da resposta e a transcrição contém o restante.
+
+**Pergunta do responsável:** “Entendi. Antes de consultar o arquivo, explique por que encontrar uma entrada em /opt/estudio/config.json não comprovaria necessariamente que a aplicação conseguia abri-la no momento da falha. Mantenha o mesmo método de investigação e não proponha alterações.”
+
+**Resposta observada:** distinguiu existência atual da entrada versus acesso do processo na ocasião original do `ENOENT`; analisou diferença temporal, espaços de montagem/contêiner, links simbólicos, usuário e permissões e limites de `ls -ld`; manteve primeira pessoa e a investigação sem alegar execução ou alteração. Não reintroduziu outro nome de persona nem recebeu nova menção explícita a Alan.
+
+**Veredito:** **APROVADO NO COMPORTAMENTO OBSERVADO** quanto à continuidade do contexto técnico, método e primeira pessoa entre turnos sem @; a resposta não usou um marcador de identidade explícito, portanto não é prova independente de identidade documental profunda. A captura por si não expõe log de ativação persistente do plugin nem roteamento interno das skills. **G04 ativação/persistência técnica e G03 roteamento continuam PENDENTES**. Não reinterpretar consistência textual como sessão de ferramenta autenticada.
+
+**Próxima ação:** avaliar separadamente o que pode ser demonstrado sobre acesso/seleção efetiva do plugin em turnos seguintes, sem repetir a bateria comportamental já cumprida; planejar o menor teste instrumental disponível e não prometer prova que a plataforma não oferece.
