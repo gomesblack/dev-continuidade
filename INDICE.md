@@ -100,3 +100,6 @@ O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da apl
 
 
 **Revisão crítica G03 após cobertura 8/8 (21/11/2026):** comportamentos positivos/negativos aprovados nos cenários não equivalem a roteamento automático; vários prompts citam o método nominalmente. Bateria histórica de 48 cenários não reconciliada. G03 integral PENDENTE; próximo ensaio: persona Alan selecionada no projeto DEVS NEXO com pedido técnico natural sem nomear skills. Ver [auditoria G03](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
+
+
+**Ensaio conjunto persona + NEXO (21/11/2026):** resposta transcrita de Alan a pedido natural sobre Node.js/Ubuntu, sem citar skill, aprovada no comportamento de diagnóstico; não há captura de seleção desta tentativa nem telemetria de roteamento. G03/G04 integrais pendentes. Próximo: continuidade no mesmo chat, com nova evidência, sem repetir nome da persona. Ver [auditoria G03](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
