@@ -31,7 +31,7 @@ checkpoint:
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
     - "Invocação persistente e segurança por persona não demonstradas"
-    - "Bateria completa e piloto de handoff ainda não executados"
+    - "Bateria completa e piloto de handoff ainda não executados; piloto manual autorizado pelo responsável em 2026-11-21"
   melhorias_futuras:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
@@ -52,6 +52,8 @@ checkpoint:
 **Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
 
 **Política de aceite delegada (2026-11-21):** dentro dos objetivos O1–O9, testes com critérios previamente definidos, evidência suficiente e verificação documentada podem ser homologados sem nova consulta individual; falha, evidência insuficiente e segurança não testada permanecem PENDENTES. Isso não concede acesso novo, não aprova alteração de escopo nem autoriza ações destrutivas, exposição de dados, integração produtiva ou mudanças relevantes de permissões sem autorização adequada. O responsável preserva revisão e revogação das decisões.
+
+**Autorização de piloto manual (2026-11-21):** o responsável autorizou executar o piloto de handoff DEVS ↔ Estúdio definido no contrato v1.0. Estado do piloto: AUTORIZADO, NÃO EXECUTADO e NÃO VALIDADO; exigidos os critérios H1–H7, especialistas efetivamente selecionados, pacote mínimo permitido e provas. Não há liberação de corpus, integração produtiva, acesso a Google Drive, repositórios particulares de especialistas ou ambiente Estúdio. A próxima ação principal continua G03, salvo alteração expressa de prioridade.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
