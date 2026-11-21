@@ -72,6 +72,8 @@
 - [G03 TRANSFERÊNCIA — positivo e negativo comportamentais](testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md) — pacote consultivo hipotético e resposta conceitual sem handoff espontâneo aprovados nos cenários; envio real e roteamento interno não comprovados.
 - [G03 VERIFICAÇÃO — positivo e negativo comportamentais](testes/G03-VERIFICACAO-POS-01-2026-11-21.md) — cenário fictício de conclusão prematura e resposta conceitual sobre teste unitário aprovados; seleção interna da skill não demonstrada.
 
+- [G03 FORJA — enunciado do positivo](testes/G03-FORJA-POS-01-2026-11-21.md) — preparado; resposta e avaliação pendentes.
+
 ## Procedimento de retomada
 
 1. Confirmar conexão, visibilidade privada e permissões do repositório.
