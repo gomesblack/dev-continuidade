@@ -1,7 +1,7 @@
 # Contrato de solicitação e entrega — DEVS ↔ Estúdio (v1.0)
 
 **Data:** 2026-11-21  
-**Estado:** PREPARADO e versionado para piloto; fluxo operacional ainda NÃO VALIDADO.  
+**Estado:** PREPARADO e versionado; PILOTO MANUAL AUTORIZADO pelo responsável em 2026-11-21; fluxo operacional ainda NÃO EXECUTADO nem VALIDADO.  
 **Autoridade:** decisão do responsável registrada na ADR-004.  
 **Fronteira:** o DEVS trabalha como **projeto ChatGPT de engenharia independente**; o Estúdio é uma aplicação/projeto externo. Este contrato não implanta API, MCP, COR-MAIL, repositório de especialista ou automação.
 
@@ -90,4 +90,6 @@ COR-MAIL e MCP/interação visual pertencem ao Estúdio hoje; futura eventual in
 - **H6 — Reversibilidade:** falha ou discordância produz revisão controlada, não sobrescrita de arquivo privado.
 - **H7 — Auditoria:** salvamento só é confirmado por caminho real, commit e releitura.
 
-**Estado atual dos testes H1–H7:** PENDENTE de piloto com especialistas invocados e validação real. Documento versionado ≠ colaboração implementada.
+**Estado atual dos testes H1–H7:** PILOTO AUTORIZADO pelo responsável em 2026-11-21; execução com especialistas invocados e validação real permanecem PENDENTES. Documento versionado e autorização ≠ colaboração implementada.
+
+**Limite da autorização:** permite realizar o piloto manual definido neste contrato, dentro do escopo já aprovado, com conteúdo mínimo autorizado e registro de evidências. Não autoriza acesso direto ao Estúdio ou ao corpus privado, integração produtiva, importação de dados ou mudança de permissões. Uma simulação ou pacote preparado deve ser rotulado como tal e não homologa H1–H7 sem prova. Nenhum encaminhamento entre plugins foi comprovado nesta decisão.
