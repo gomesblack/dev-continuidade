@@ -97,3 +97,6 @@ O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da apl
 
 
 **G03 CONTINUIDADE NEG-01 (21/11/2026):** captura no projeto DEVS NEXO com pergunta sobre commit e resposta em três frases; comportamento negativo aprovado, sem alegação de gravação. O positivo procedural já tinha commits e releituras conferidos. Registro consolidado na [auditoria G03](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md). Próximo passo: revisão de cobertura e pendências G03, antes de homologação integral.
+
+
+**Revisão crítica G03 após cobertura 8/8 (21/11/2026):** comportamentos positivos/negativos aprovados nos cenários não equivalem a roteamento automático; vários prompts citam o método nominalmente. Bateria histórica de 48 cenários não reconciliada. G03 integral PENDENTE; próximo ensaio: persona Alan selecionada no projeto DEVS NEXO com pedido técnico natural sem nomear skills. Ver [auditoria G03](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
