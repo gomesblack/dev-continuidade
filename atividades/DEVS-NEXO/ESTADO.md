@@ -120,6 +120,21 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - Decisão formal: `decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md`.
 - **Foco atual:** concluir validação do projeto DEVS NEXO e das oito skills NEXO MÉTODOS, sem incluir o conjunto de especialistas do Estúdio na bateria.
 
+## Marco de continuidade — identidade do projeto, criatividade e encerramento (2026-11-21)
+
+**Documentos de decisão e retomada confirmados neste marco:**
+- `decisoes/ADR-003-CRIATIVIDADE-HOMOLOGACAO-E-CICLO-DE-ENTREGA.md` — padrão transversal de fidelidade documental, criatividade especializada, naturalidade, atualização de conhecimento, homologação por função e ciclo de trabalho orientado ao encerramento.
+- `configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.0.md` — entrada no novo chat, ordem de leitura, critérios para recuperar estado e prompt de retomada.
+- Complementam as ADR-001/ADR-002, instruções DEVS v3.6 e mapa v1.2; **não alteram automaticamente instruções ativas, plugins ou Estúdio**.
+
+**Conceito definido pelo responsável:** especialistas do DEVS devem usar voz, método, raciocínio, prática/experiências verificáveis e conhecimento técnico para desenvolver soluções **originalmente criativas**, não apenas recitar corpus ou web. Manter autoria, data e proveniência; soluções novas são propostas do especialista digital, não experiência histórica inventada da pessoa real. Curadoria web complementar não substitui corpus próprio, nem vira personalidade automaticamente. O mesmo padrão de qualidade poderá ser aplicado **separadamente** ao Estúdio no futuro, mediante autorização.
+
+**Conclusão como prioridade:** para atividades técnicas definir resultado, aceitação, dependências bloqueantes, menor entrega funcional e evidências; melhoria não bloqueante vai para backlog sem reiniciar projeto. A finalidade do DEVS é auxiliar também na preparação, produção e revisão de artefatos técnicos autorizados e no fechamento de atividades, preservando a execução do Estúdio sob seu próprio responsável.
+
+**Classificação atual de especialistas:** Alan Nicolas fechado = comportamento de método/identidade parcialmente validado nos cenários, naturalidade parcialmente validada, sem homologação integral; Lamport Clone — TLA = instruções disponíveis e candidatura de verificação formal, não homologado; Yann LeCun = candidato conceitual sem plugin/corpus comprovados; Mabel e Willian = **Estúdio, fora do DEVS**. Não há especialista globalmente homologado como integrante permanente do DEVS nesta etapa.
+
+**Evolução pendente:** revisar instruções DEVS v3.6 em versão candidata incluindo este padrão, preparar testes de criatividade/voz/competência/conclusão e homologar por função, sem alterar configurações antes de aprovação.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -139,9 +154,11 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Próxima ação única
 
-**Retomar a bateria de finalização do DEVS NEXO, priorizando testes de isolamento e proveniência entre personas; manter ajustes de voz do Alan como pendência documentada.**
+**Preparar uma revisão candidata das instruções DEVS v3.6 e seus critérios de aceite, integrando criatividade especializada, homologação por função e ciclo de entrega orientado à conclusão, sem aplicar alterações até autorização.**
 
 ## Histórico
+
+- 2026-11-21 — Continuidade reforçada: ADR-003 fixa criatividade especializada, fidelidade, qualidade e conclusão; protocolo v1.0 permite retomada em novo chat com leitura de fonte primária GitHub. Nenhum plugin ou instrução ativa modificados.
 
 - 2026-11-21 — Responsável retificou o escopo: Mabel e Willian são especialistas do Estúdio; DEVS formará especialistas próprios futuramente, mediante avaliação e autorização. ADR-002 criada. Foco permanece na conclusão do DEVS.
 
