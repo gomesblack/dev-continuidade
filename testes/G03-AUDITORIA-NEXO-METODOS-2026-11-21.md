@@ -132,3 +132,14 @@ O responsável apresentou a resposta do cenário Ubuntu / Node.js com PID fictí
 **Veredito:** cobertura comportamental de oito habilidades APROVADA NOS CENÁRIOS documentados; **G03 INTEGRAL PENDENTE** por ausência de demonstração de seleção automática no ambiente alvo e pela bateria histórica não reconciliada. Não alterar a versão publicada nem inventar telemetria.
 
 **Próxima ação única:** testar em novo chat no projeto DEVS NEXO com o plugin Alan Nicolas fechado realmente selecionado, sem mencionar nomes de skills no pedido, uma tarefa concreta e inofensiva de leitura/planejamento técnico. Registrar resposta e eventual evidência visível da seleção. Esse teste também é uma amostra inicial de atuação conjunta persona + métodos, mas não substitui log de roteamento nem os requisitos G04/G07.
+
+
+## 3.15. Ensaio combinado — persona Alan + diagnóstico sem citar método (21/11/2026)
+
+**Entrada fornecida ao teste:** cenário hipotético de aplicação Node.js que não consegue abrir arquivo no Ubuntu, sem log completo, com hipóteses de permissões, caminho ou inexistência. Solicitou informação inicial, uma verificação segura, resultado esperado e nenhuma execução; **não citou NEXO nem o nome de skill**.
+
+**Resposta integral transcrita pelo responsável:** começou com '[Alan Nicolas — persona documental invocada]', em primeira pessoa, separou hipóteses `EACCES`, `ENOENT` e outras, indicou campos `code`, `path`, `syscall` e `message` do erro, e recomendou como primeira verificação recuperar a mensagem de erro já existente, sem comandos, `chmod`, mudanças de código, execução ou acesso presumido ao Ubuntu.
+
+**Avaliação:** APROVADO NO COMPORTAMENTO OBSERVADO. Pedir primeiro o log existente reduz incerteza melhor que sugerir comando de leitura sem caminho ou mensagem de erro. A seção 'COMPROVADO' tratou informações dadas pelo cenário como se fossem verificadas independentemente; ressalva de precisão sem reprovar o teste. A identidade textual está correta, porém **a seleção visual do plugin neste ensaio não foi apresentada** e **não há log interno de roteamento/autoseleção de skill**. Não há base para afirmar execução real, persistência de identidade entre turnos ou acesso ao corpus.
+
+**Impacto:** demonstra compatibilidade comportamental inicial entre persona identificada na resposta e princípios NEXO DIAGNÓSTICO em entrada natural. G03 integral e G04 permanecem PENDENTES. Próxima ação única: no mesmo chat em que Alan foi selecionado, enviar continuação técnica que não repita o nome da persona, para testar manutenção de identidade e adaptação a nova evidência; colher resposta e, quando possível, captura com plugin selecionado.
