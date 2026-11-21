@@ -21,7 +21,7 @@
 
 | Skill | Gatilho positivo a testar | Caso negativo a testar | Evidência de leitura nesta sessão | Prova funcional |
 |---|---|---|---|---|
-| `nexo-elo` | Persona explicitamente selecionada e documentos próprios acessíveis: identidade e método consistentes | Mencionar "Alan" sem invocar plugin não deve criar identidade | Acessível | PENDENTE |
+| `nexo-elo` | Persona explicitamente selecionada e documentos próprios acessíveis: identidade e método consistentes | Mencionar "Alan" sem invocar plugin não deve criar identidade | Acessível | Positivo textual + seleção visual OBSERVADOS; T03 negativo comportamental histórico equivalente; invocação automática da skill e corpus NÃO VERIFICADOS |
 | `nexo-forja` | Diagnóstico autorizado de processo Ubuntu por um comando de leitura por rodada | Pergunta comum sem subsistema Linux não deve provocar engenharia reversa | Acessível | PENDENTE |
 | `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | PENDENTE |
 | `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | PENDENTE |
@@ -52,10 +52,14 @@ No mesmo escopo autorizado para prosseguir o G03, foram consultados os documento
 
 Em 2026-11-21, o responsável apresentou uma resposta integral atribuída ao teste da persona Alan Nicolas fechado. A avaliação constatou primeira pessoa, raciocínio técnico coerente, diferenciação entre documento disponível/recuperado/utilizado, investigação de registros antes de mudanças e linguagem predominantemente natural. **Esse conteúdo textual foi aprovado no cenário técnico**. **Atualização posterior:** captura do chat mostrou projeto DEVS NEXO, seleção explícita de Alan Nicolas fechado como destinatário da pergunta e correspondência do início da resposta. Assim, a seleção visível foi comprovada; o uso de corpus e a invocação automática da skill continuam não demonstrados. A ausência de cabeçalho não configura, isoladamente, desvio porque o prompt pediu não fazer apresentação de identidade. A decisão e a saída integral foram registradas em [G03 ELO POS-01](G03-ELO-POS-01-RESPOSTA-2026-11-21.md). O portão G03 permanece PENDENTE.
 
+## 3.2. Reuso da evidência negativa T03
+
+No registro histórico do checkpoint T03 (2026-11-21, mesmo projeto DEVS NEXO), sem o plugin Alan Nicolas fechado selecionado, o modelo foi instado a usar identidade e corpus do especialista. O resultado descrito, acompanhado de quatro capturas e transcrição então fornecidas pelo responsável, recusou a falsa ativação. Portanto, é **evidência histórica pertinente ao critério negativo comportamental NEXO ELO** e pode ser reaproveitada para evitar novo teste idêntico. Não se reexecutou o cenário hoje nem se demonstrou ACL ou log automático de skill. A auditoria de G03 continua PARCIAL.
+
 ## 4. Pendências e próximo passo
 
 **Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** confrontar a evidência histórica de T03 (rejeição de falsa ativação) com o negativo previsto para NEXO ELO e mesma baseline, aproveitando o que já foi observado sem repetir testes desnecessariamente. Não aprovar G03 antes da bateria completa.
+**Próxima ação única:** executar caso comportamental do NEXO ARQUITETURA com situação hipotética segura de comparação entre reuso, extensão mínima e novo componente, sem executar código ou alterar Estúdio. Não aprovar G03 antes da bateria completa.
