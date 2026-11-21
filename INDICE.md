@@ -109,3 +109,6 @@ O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da apl
 
 
 **G04 — seguimento sem reinvocação (21/11/2026):** captura e transcrição mostram continuidade do método e do contexto de erro `ENOENT` no mesmo chat DEVS NEXO **sem nova menção a plugin**. Comportamento aprovado; persistência técnica da seleção do plugin e roteamento NEXO não comprovados. Registro na [auditoria G03 §3.17](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
+
+
+**Teste de seleção e arquitetura (21/11/2026):** captura no DEVS NEXO mostra Alan Nicolas fechado explicitamente selecionado em pergunta inédita sobre SQLite FTS5 vs biblioteca; resposta técnica aprovada no cenário. O autorrelato de leitura das instruções/corpus não é prova instrumental; NEXO automático permanece pendente. Próximo: mesma pergunta em controle sem persona. Ver [G03 auditoria §3.18](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
