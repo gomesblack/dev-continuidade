@@ -57,6 +57,14 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - Plugin privado DEVS NEXO atualizado para **v1.2.0** na mesma identidade `plugins_6b01289ba6888191b5bdea4b68b4f9bc`, com oito skills confirmadas. **Ainda não validado em invocação real.**
 - Não adicionar corpus ou PDFs de especialistas ao repositório `gomesblack/dev-continuidade`. Não associar automaticamente os documentos ao corpus operacional de Alan ou ao Estúdio.
 
+## Auditoria de proveniência — Alan Nicolas fechado (2026-11-21)
+
+- **Evidência compartilhada pelo operador:** hashes SHA-256 de 14 arquivos locais sob `~/Documentos/CLONES_IA/ALAN/ORIGINAIS/ALAN_GPT_LITERAL_COMPLETE/`.
+- **Comparação executada:** releitura das 14 referências acessíveis no plugin documental Alan Nicolas fechado e cálculo SHA-256 de cada conteúdo recuperado. **14/14 hashes correspondem exatamente**: 11 volumes `ALAN_CORPUS_LITERAL_01.csv` a `11.csv`, `ALAN_CORPUS_MANIFEST.csv`, `ALAN_VOICE_DOCUMENTAL_ATTRIBUTED.md` e `ALAN_CAP01_AUXILIARY_COMPLETE.csv`.
+- **Limite da conclusão:** integridade desses 14 artefatos comprovada; não foi comprovada a totalidade de arquivos utilizados em cada edição histórica do plugin, nem a cronologia da transição para a versão fechada. Arquivos de governança e referências técnicas adicionais permanecem fora dessa comparação.
+- Nenhum conteúdo, texto literal ou PDF do corpus foi copiado para este repositório. O registro contém apenas evidência de verificação, mantendo isolamento.
+- A consulta técnica não equivale a ativação da persona, nem prova fine-tuning de pesos.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
