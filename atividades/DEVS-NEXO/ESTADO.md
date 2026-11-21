@@ -112,6 +112,14 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - Não comprovado: recuperação efetiva de corpus neste turno, fidelidade de voz medida contra amostras, ganho de desempenho, isolamento técnico ou atualização temporal.
 - Decisão: preservar plugin e corpus; tratar ajuste de voz como hipótese para avaliação separada, sem desviar da finalização do DEVS.
 
+## Correção de escopo — especialistas do Estúdio e especialistas DEVS (2026-11-21)
+
+- O responsável definiu que **Mabel Cristina Dias e Willian pertencem ao Estúdio**, onde suas especialidades acadêmicas/técnicas são utilizadas inicialmente conforme necessidade operacional. Sua eventual substituição por especialistas específicos dos cenários da aplicação é assunto futuro do Estúdio, sob Alan e autorização do responsável.
+- **DEVS não inclui Mabel nem Willian.** Não realizar testes de persona DEVS com eles, importar sua identidade, corpus, memória ou permissões. Testes anteriores com Alan Nicolas fechado no DEVS permanecem apenas como observações do plugin explicitamente invocado; não confundem Alan persona com Alan executor do Estúdio.
+- No futuro, o DEVS poderá projetar/criar **seus próprios especialistas**, escolhidos por lacunas concretas, corpus autorizado, método documentado, especialização não genérica, validação e atualização de conhecimento por fontes datadas. Criação/publicação/ativação não ocorre automaticamente e exige pedido/autorização e confirmação de resultados.
+- Decisão formal: `decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md`.
+- **Foco atual:** concluir validação do projeto DEVS NEXO e das oito skills NEXO MÉTODOS, sem incluir o conjunto de especialistas do Estúdio na bateria.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -124,7 +132,7 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 ## Pendências atuais
 
 1. Executar a bateria real restante de 48 cenários previstos, com critérios explícitos e registro por cenário; distinguir testes de método dos testes operacionais.
-2. Testar em separado a invocação de persona efetivamente selecionada, identidade própria, métodos auxiliares e isolamento contra corpus de outros especialistas, sem copiar arquivos privados.
+2. Testar identidade e isolamento somente com personas autorizadas para o DEVS e realmente selecionadas; não usar Mabel nem Willian, que pertencem ao Estúdio.
 3. Confirmar disponibilidade e execução pertinente das demais skills NEXO, sem pressupor que sua presença no pacote equivale a uso real.
 4. Manter PDFs âncora nas Fontes originais até que destino isolado e autorizado, integridade e recuperação sejam comprovados e o responsável aprove retirada.
 5. Preparar orientações para Alan no Estúdio apenas após conclusão do DEVS e solicitação do responsável.
@@ -134,6 +142,8 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 **Retomar a bateria de finalização do DEVS NEXO, priorizando testes de isolamento e proveniência entre personas; manter ajustes de voz do Alan como pendência documentada.**
 
 ## Histórico
+
+- 2026-11-21 — Responsável retificou o escopo: Mabel e Willian são especialistas do Estúdio; DEVS formará especialistas próprios futuramente, mediante avaliação e autorização. ADR-002 criada. Foco permanece na conclusão do DEVS.
 
 - 2026-11-21 — Teste 06: continuidade e primeira pessoa confirmadas; naturalidade parcial por excesso de formatação; nenhum corpus ou plugin alterado.
 
