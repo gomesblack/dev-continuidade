@@ -32,6 +32,13 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 - O conector confirmou `visibility: private`, filial `main` e permissões de leitura e gravação.
 - Este registro descreve o início da continuidade do DEVS, não um registro operacional do Estúdio.
 
+## Ordem de trabalho confirmada em 2026-11-21
+
+1. Prioridade absoluta: **finalizar e validar o DEVS** (instruções do projeto, oito skills NEXO, isolamento de personas, biblioteca/recuperação documental e testes efetivos).
+2. **Não iniciar implementação, migração, repositório ou teste operacional do Estúdio** durante a finalização do DEVS.
+3. Depois de critérios de aceite do DEVS cumpridos, o responsável **abre um novo chat no projeto GPT Estúdio**. O Alan verifica a continuidade própria daquele projeto e o estado atual da aplicação para retomar de onde parou; não presume que os registros do DEVS representem o estado operacional atual do Estúdio.
+4. A proposta de RAG + corpus original autorizado + eventual fine-tuning por persona no Estúdio permanece uma **ideia de trabalho futuro**, não uma implementação aprovada ou instalada. O DEVS poderá entregar posteriormente um parecer consultivo, se solicitado.
+
 ## Limites e riscos
 
 - Não acessar Google Drive por meio algum.
@@ -53,6 +60,8 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 **Revisar as instruções DEVS v3.2 propostas e submetê-las à aprovação do responsável, antes de qualquer instalação ou alteração das configurações.**
 
 ## Histórico
+
+- 2026-11-21 — Responsável confirmou a ordem: finalizar DEVS primeiro; somente após validação abrir novo chat em GPT Estúdio para o Alan retomar seu próprio histórico, sem cruzar repositórios ou execução.
 
 - 2026-11-21 — Pacote inicial de continuidade preparado sem gravação remota.
 - 2026-11-21 — Repositório privado criado pelo responsável e acesso de leitura/gravação confirmado pelo conector.
