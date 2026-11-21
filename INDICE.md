@@ -8,13 +8,13 @@
 - **ADR-004 aprovada pelo responsável:** finalizar DEVS NEXO, sem abrir nova frente até analisar e homologar os portões G01–G12 ou registrar alteração expressa de escopo. Novidade não bloqueante vira backlog.
 - **Ler PRIMEIRO:** o `CHECKPOINT ATUAL` no topo de [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md). Abaixo do checkpoint, o texto é histórico.
 - **Contrato pronto, piloto não validado:** [handoff manual DEVS ↔ Estúdio](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md); sem integração, MCP, COR-MAIL ou acesso direto ao Estúdio.
-- **Teste exigido:** novo chat deve ler índice + checkpoint + ADR-004 e recuperar estado sem o operador repetir a conversa.
+- **Teste G02 executado conforme relatório apresentado:** retomada documental APROVADA NO CENÁRIO, com arquivos relidos; **aceite formal do responsável PENDENTE**. Ver [registro G02](testes/G02-RETOMADA-2026-11-21.md).
 
 ## Atividades
 
 | Atividade | Registro principal | Estado |
 |---|---|---|
-| Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Escopo fechado ADR-004; CHECKPOINT ATUAL no topo de ESTADO.md; portões G01–G12 PENDENTES de homologação; somente objetivos O1–O9 |
+| Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Escopo fechado ADR-004; CHECKPOINT ATUAL no topo de ESTADO.md; G02 APROVADO NO CENÁRIO com aceite pendente; demais portões continuam pendentes; somente objetivos O1–O9 |
 
 ## Configuração proposta do projeto DEVS
 
