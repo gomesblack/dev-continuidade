@@ -60,6 +60,8 @@ checkpoint:
     - "testes/G03-VERIFICACAO-POS-01-2026-11-21.md"
 ```
 
+**Nota de continuidade — modelos locais (2026-11-21; PENDENTE):** o responsável esclareceu que os cerca de 42 segundos correspondem a um parágrafo, não a uma palavra; relatou que o Qwen 3.5 4B no Ollama foi mais rápido que o 9B e produziu respostas melhores que o Bonsai no teste que realizou. O 9B continua sem homologação de precisão. Ficou acordado repetir comparação controlada 4B × 9B com as mesmas tarefas, fontes e timeout máximo de 300 s antes de decidir qual modelo usar. Nenhuma API paga foi aprovada. Registro completo: `testes/OLLAMA-4B-9B-BONSAI-AVALIACAO-PENDENTE-2026-11-21.md`. A prioridade de G01/G12 e a próxima ação do checkpoint permanecem inalteradas.
+
 **Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
 
 **Política de aceite delegada (2026-11-21):** dentro dos objetivos O1–O9, testes com critérios previamente definidos, evidência suficiente e verificação documentada podem ser homologados sem nova consulta individual; falha, evidência insuficiente e segurança não testada permanecem PENDENTES. Isso não concede acesso novo, não aprova alteração de escopo nem autoriza ações destrutivas, exposição de dados, integração produtiva ou mudanças relevantes de permissões sem autorização adequada. O responsável preserva revisão e revogação das decisões.
