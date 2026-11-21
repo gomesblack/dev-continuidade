@@ -1,7 +1,61 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — ESCOPO BLOQUEADO EM HOMOLOGAÇÃO
+
+```yaml
+checkpoint:
+  atividade_id: DEVS-NEXO
+  atualizado_em: "2026-11-21"
+  fonte_autoridade: "decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md"
+  objetivo: "Finalizar e homologar o projeto DEVS NEXO e sua colaboração manual por especialistas sem misturar Estúdio."
+  inicio: "Projeto ChatGPT DEVS NEXO, instruções v3.6, NEXO MÉTODOS v1.2.1, registros existentes e testes T01-T06."
+  fim: "Portões G01-G12 analisados com evidência e aceite do responsável; pendências não escondidas."
+  situacao: "EM_VALIDACAO_NAO_CONCLUIDO"
+  escopo_congelado: true
+  proibir_novos_objetivos: "Sim; registrar como backlog salvo bloqueador comprovado ou revisão expressa do responsável."
+  dentro_do_escopo:
+    - "Projeto, fronteiras DEVS/Estúdio e oito skills NEXO"
+    - "Continuidade GitHub, checkpoint e retomada em novo chat"
+    - "Ativação e persistência da persona; voz, método, corpus e criatividade"
+    - "Isolamento real por permissões e teste de negativas"
+    - "Colaboração MANUAL: responsável como ponte, pacote de handoff e parecer"
+    - "Bateria de testes, aceite e fechamento sem reconstrução desnecessária"
+  fora_do_escopo:
+    - "Alterar runtime/código, arquivos operacionais ou banco de dados do Estúdio"
+    - "Acessar Google Drive"
+    - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
+    - "Importar Mabel e Willian ou corpus privados de outros especialistas"
+    - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
+  ultima_acao_validada: "ADR-004, contrato de handoff e plano G01-G12 criados e relidos no GitHub em 2026-11-21."
+  evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
+  baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
+  bloqueios_reais:
+    - "Homologação ponta a ponta da retomada em chat novo ainda não realizada"
+    - "Invocação persistente e segurança por persona não demonstradas"
+    - "Bateria completa e piloto de handoff ainda não executados"
+  melhorias_futuras:
+    - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
+    - "RAG/fine-tuning de personas quando houver necessidade comprovada"
+    - "Adicionar novos especialistas como Yann somente após critérios e autorização"
+  proxima_acao_unica: "Abrir chat novo no projeto DEVS NEXO sem selecionar persona e testar leitura de INDICE.md, este checkpoint e ADR-004, reportando objetivo/limites/estado/próxima ação."
+  registros_relacionados:
+    - "INDICE.md"
+    - "decisoes/ADR-001-SEPARACAO-DEVS-ESTUDIO.md"
+    - "decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md"
+    - "decisoes/ADR-003-CRIATIVIDADE-HOMOLOGACAO-E-CICLO-DE-ENTREGA.md"
+    - "decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md"
+    - "contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md"
+    - "testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md"
+```
+
+**Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
+
+---
+
+## Histórico preservado — estado anterior
+
 **Registro inicial:** 2026-11-21
-**Estado atual:** novo projeto DEVS NEXO CONFIGURADO; plugin NEXO MÉTODOS v1.2.1 PUBLICADO; testes 01 e 02 realizados com escopo limitado; bateria completa e isolamento entre personas PENDENTES. Registros abaixo preservam o histórico.
+**Estado na abertura (HISTÓRICO):** novo projeto DEVS NEXO CONFIGURADO; plugin NEXO MÉTODOS v1.2.1 PUBLICADO; testes 01 e 02 realizados com escopo limitado; bateria completa e isolamento entre personas PENDENTES. O checkpoint no topo é a referência vigente.
 
 ## Objetivo
 
@@ -161,9 +215,11 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Próxima ação única
 
-**Solicitar aprovação da proposta de organização incremental e, se autorizada, inserir checkpoint único no topo de ESTADO.md antes de revisar as instruções DEVS v3.6.**
+**Histórico superado:** aprovação da estrutura de checkpoint foi concedida pelo responsável em 2026-11-21; o próximo passo vigente está no CHECKPOINT ATUAL.**
 
 ## Histórico
+
+- 2026-11-21 — Responsável aprovou continuidade até conclusão com escopo bloqueado. ADR-004, contrato manual de handoff e plano G01–G12 registrados, checkpoint único inserido no estado principal; novo chat e demais critérios ainda exigem testes reais.
 
 - 2026-11-21 — Preparada arquitetura de checkpoint único e retomada incremental no GitHub; aprovação e aplicação pendentes, sem alterações em plugins ou Estúdio.
 
