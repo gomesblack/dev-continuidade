@@ -5,7 +5,7 @@
 
 ## PRIORIDADE ATUAL — REVISÃO DE ESCOPO E HOMOLOGAÇÃO
 
-- **ADR-005 registra a mudança expressa de finalidade:** DEVS desenvolve aplicações, GPT ESTÚDIO produz animes. Instruções v3.7 apenas CANDIDATAS; nenhuma migração ou alteração produtiva concluída. ADR-004 é histórico do escopo original e a homologação G01–G12 ainda demanda revisão.
+- **ADR-005 registra a mudança expressa de finalidade:** DEVS desenvolve aplicações, GPT ESTÚDIO produz animes. Instruções v3.7 mostradas na interface e aprovadas em primeiro cenário de regressão; persistência integral e homologação completa ainda pendentes; nenhuma migração ou alteração produtiva concluída. ADR-004 é histórico do escopo original e a homologação G01–G12 ainda demanda revisão.
 - **Ler PRIMEIRO:** o `CHECKPOINT ATUAL` no topo de [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md). Abaixo do checkpoint, o texto é histórico.
 - **Contrato pronto, piloto manual autorizado em 2026-11-21 e ainda não executado/validado:** [handoff manual DEVS ↔ Estúdio](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md); sem integração, MCP, COR-MAIL ou acesso direto ao Estúdio.
 - **Teste G02 executado conforme relatório apresentado:** retomada documental APROVADA NO CENÁRIO, com arquivos relidos; **aceite formal concedido em 2026-11-21; G02 homologado somente no cenário documental**. Ver [registro G02](testes/G02-RETOMADA-2026-11-21.md).
@@ -16,12 +16,12 @@
 
 | Atividade | Registro principal | Estado |
 |---|---|---|
-| Finalização e revisão de escopo DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | ADR-005 muda finalidade; v3.7 ainda não aplicada; G02 homologado no cenário documental; G03/G04 parciais; G01/G12 pendentes |
+| Finalização e revisão de escopo DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | ADR-005 muda finalidade; v3.7 visível na interface e primeiro teste G01/G12 aprovado no cenário; G02 homologado documentalmente; G03/G04 parciais; G01/G12 integrais pendentes |
 
 ## Configuração proposta do projeto DEVS
 
 - [Instruções DEVS v3.6 — baseline histórica/atualmente aplicada](configuracao/INSTRUCOES-PROJETO-DEVS-v3.6-PROPOSTA.txt) — 7.669 caracteres / 7.954 bytes; reconhecida nos testes anteriores.
-- [Instruções DEVS v3.7 — CANDIDATA, NÃO APLICADA](configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt) — incorpora nova divisão DEVS/ESTÚDIO, preserva fronteiras e regras de segurança; aplicação e regressão G01/G12 pendentes.
+- [Instruções DEVS v3.7 — texto candidato, inserção visível na interface](configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt) — incorpora nova divisão DEVS/ESTÚDIO; captura mostra a versão no projeto e o primeiro cenário de regressão foi aprovado, mas integridade total e regressão completa permanecem pendentes.
 - [Plugin privado NEXO MÉTODOS v1.2.1](https://chatgpt.com/plugins/plugins_6b01289ba6888191b5bdea4b68b4f9bc) — ID interno `devs-nexo`, oito skills presentes. Teste de aplicação da skill NEXO VERIFICAÇÃO observado; bateria completa pendente.
 - [Mapa atual de isolamento de personas](configuracao/MAPA-ISOLAMENTO-PERSONAS-v1.2.md) — substitui classificação geral dos PDFs.
 - Instruções anteriores v3.5 e mapa v1.1: SUPERADOS; NÃO utilizar os PDFs como fontes gerais do DEVS.
@@ -121,3 +121,6 @@ O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da apl
 
 
 **Marco revisão G01/G12, 21/11/2026:** fonte integral v3.6, ADR-001/004, mapa, contrato, skills e protocolo confrontados com nova decisão. ADR-005 e v3.7 CANDIDATA gravadas e relidas; nenhum plugin ou instrução ativa foi alterado, não houve migração, nem acesso ao Drive. Próxima ação: comparar candidato com instruções efetivas e preparar aplicação/regressão G01/G12 antes de atualizar configuração.
+
+
+- [G01/G12-REG-01 — nova divisão de responsabilidades com v3.7 visível](testes/G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md) — resposta sem persona APROVADA NO CENÁRIO; falta conferir persistência integral da configuração e regressão com Alan e skills NEXO que mencionam a divisão antiga.
