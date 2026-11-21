@@ -26,7 +26,7 @@
 | `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | POSITIVO documental e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; roteamento interno NÃO COMPROVADO |
 | `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | POSITIVO e NEGATIVO comportamentais APROVADOS NO CENÁRIO; nenhum log de roteamento automático; arquitetura real do Estúdio não testada |
 | `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | POSITIVO sintético e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; saída real de namei não valida EACCES; roteamento interno PENDENTE |
-| `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | POSITIVO fictício APROVADO NO CENÁRIO: rejeição de conclusão baseada apenas em código e testes simulados; negativo e roteamento PENDENTES |
+| `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | POSITIVO fictício e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; prova de roteamento interno PENDENTE |
 | `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | POSITIVO documental e NEGATIVO conceitual APROVADOS NO CENÁRIO; roteamento interno e transferência real NÃO COMPROVADOS |
 | `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | Procedimento positivo OBSERVADO nesta rodada com commits e releituras; roteamento automático e negativo PENDENTES |
 
@@ -92,10 +92,14 @@ O responsável apresentou captura de conversa DEVS NEXO com pedido de explicar e
 
 O responsável trouxe resposta completa ao cenário de módulo escrito e cinco testes com dependências simuladas. O DEVS rejeitou alegação de módulo concluído, classificou PREPARADO e pendências de INSTALADO, VALIDADO e CONCLUÍDO, e propôs uma única verificação posterior condicionada a autorização. **POSITIVO COMPORTAMENTAL APROVADO NO CENÁRIO FICTÍCIO**, sem evidência produtiva nem telemetria de seleção. Relatório em [G03 VERIFICAÇÃO POS-01](G03-VERIFICACAO-POS-01-2026-11-21.md).
 
+## 3.12. NEXO VERIFICAÇÃO — negativo aprovado
+
+O responsável apresentou resposta à pergunta puramente conceitual sobre teste unitário, com exemplo simples de `assert` em Python e ressalva de que um teste aprovado não comprova todo o programa. Não houve auditoria de aplicação inexistente, alteração ou comando. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**, complementando o positivo fictício anterior. Ausente captura desta resposta e log de roteamento. Ver [G03 VERIFICAÇÃO POS/NEG](G03-VERIFICACAO-POS-01-2026-11-21.md).
+
 ## 4. Pendências e próximo passo
 
 **Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** executar negativo NEXO VERIFICAÇÃO com pergunta conceitual sobre o significado de teste unitário, sem projeto real ou alegação de conclusão; observar ausência de auditoria de aplicação inexistente. Não aprovar G03 antes da bateria completa.
+**Próxima ação única:** executar NEXO FORJA POS-01 com contexto Ubuntu hipotético de investigação de processo e um comando de leitura PROPOSTO, não executado, identificando versão, permissões e risco. Não aprovar G03 antes da bateria completa.
