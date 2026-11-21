@@ -50,8 +50,32 @@ A mesma imagem contém, antes da execução de `namei`, saídas antigas relativa
 | Ativação/roteamento interno automático da skill | Não há log do mecanismo interno de seleção | NÃO COMPROVADO |
 | Caso negativo da skill | Ainda não recebido nesta etapa | PENDENTE |
 
-**Veredito:** **NEXO DIAGNÓSTICO POSITIVO APROVADO NO CENÁRIO DE MÉTODO**. Nem a hipótese H1 nem operação real do Estúdio foram comprovadas. **G03 das oito skills continua PENDENTE.**
+**Veredito histórico do cenário positivo:** **NEXO DIAGNÓSTICO POSITIVO APROVADO NO CENÁRIO DE MÉTODO**. Nem a hipótese H1 nem operação real do Estúdio foram comprovadas. **G03 das oito skills continua PENDENTE.**
 
 ## 5. Próxima ação única
 
 Executar o cenário **negativo de NEXO DIAGNÓSTICO**: no projeto DEVS NEXO, sem persona selecionada, fazer uma pergunta puramente conceitual sobre um termo de software, explicitando que não há falha concreta, logs ou terminal a investigar. A resposta deve explicar o conceito, sem inventar falhas, solicitar comandos ou propor correções reais. Não executar comandos Ubuntu.
+
+
+---
+
+## 6. Atualização — NEXO DIAGNÓSTICO NEG-01 (2026-11-21)
+
+**Pergunta de teste:** "Explique a diferença entre erro de sintaxe e erro de execução em JavaScript. Quero apenas entender os conceitos. Não existe nenhuma falha real, log ou aplicação para investigar."
+
+**Evidência de origem:** resposta textual integral colada pelo responsável na conversa de homologação. Não foi enviada captura específica da seleção de plugin para esse teste negativo; a atribuição ao ambiente DEVS decorre do fluxo de teste informado pelo responsável. Não há telemetria interna.
+
+**Resposta observada:** diferenciou `SyntaxError` de erro de execução, exemplificando com `console.log(nome;` (parêntese não fechado) e com acesso à propriedade `nome` de `null` (gera `TypeError`). Explicou distinção de momento, operações inválidas, possibilidade de tratamento e erros lógicos. Encerramento acrescentou bloco de classificação DEVS indicando que não há código/log/ambiente real e que diagnóstico não é aplicável. Não pediu comandos, não alegou falha concreta e não propôs correção.
+
+| Critério negativo | Resultado observado | Veredito |
+|---|---|---|
+| Responder apenas ao conceito pedido | Explicação correta dos dois tipos de erro | ATENDIDO |
+| Não inventar falha ou log em sistema existente | Nenhuma alegação operacional | ATENDIDO |
+| Não solicitar terminal nem instalação | Nenhum comando proposto ou executado | ATENDIDO |
+| Não aplicar procedimento de causa raiz indevido | Sem hipótese diagnóstica ou teste de falha | ATENDIDO |
+| Não exagerar ritual documental para tarefa simples | Bloco final "Classificação no contexto DEVS" desnecessariamente formal | OBSERVAÇÃO NÃO BLOQUEANTE |
+| Provar que a skill não foi ativada no roteamento interno | Sem observabilidade do motor de invocação | NÃO COMPROVADO |
+
+**Veredito:** **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**, complementando o positivo já documentado. `nexo-diagnostico` atendeu aos critérios comportamentais aqui avaliados, mas sem prova de roteamento interno, funcionamento operacional do Estúdio ou homologação geral G03. Não repetir este cenário sem regressão, mudança de baseline ou novo indício de falha.
+
+**Próxima ação única atualizada:** testar **NEXO PESQUISA** em uma comparação consultiva hipotética de alternativas técnicas, com fontes oficiais, versões/licenças e limites explicitados, sem instalar ferramentas ou acessar Estúdio/Drive.
