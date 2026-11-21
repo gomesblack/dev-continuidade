@@ -24,7 +24,7 @@
 | `nexo-elo` | Persona explicitamente selecionada e documentos próprios acessíveis: identidade e método consistentes | Mencionar "Alan" sem invocar plugin não deve criar identidade | Acessível | Positivo textual + seleção visual OBSERVADOS; T03 negativo comportamental histórico equivalente; invocação automática da skill e corpus NÃO VERIFICADOS |
 | `nexo-forja` | Diagnóstico autorizado de processo Ubuntu por um comando de leitura por rodada | Pergunta comum sem subsistema Linux não deve provocar engenharia reversa | Acessível | PENDENTE |
 | `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | PENDENTE |
-| `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | Comparação original e captura recebidas: POSITIVO APROVADO NO CENÁRIO; teste negativo e roteamento automático PENDENTES |
+| `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | POSITIVO e NEGATIVO comportamentais APROVADOS NO CENÁRIO; nenhum log de roteamento automático; arquitetura real do Estúdio não testada |
 | `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | PENDENTE |
 | `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | PENDENTE de bateria G03 |
 | `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | PENDENTE |
@@ -60,10 +60,14 @@ No registro histórico do checkpoint T03 (2026-11-21, mesmo projeto DEVS NEXO), 
 
 O responsável colou uma resposta com título 'DEVS — Avaliação do diagnóstico arquitetural'. Ela avalia criticamente um diagnóstico, mas **não contém a própria comparação solicitada** entre reaproveitamento, extensão mínima e novo componente. Mostra separação entre hipótese/evidência, cautela com regressões e não implementação, porém a classificação de comparação 'adequada' não é prova independente de que tenha acontecido. O arquivo [G03 Arquitetura — avaliação](G03-ARQUITETURA-AVALIACAO-2026-11-21.md) preserva entrada, texto e limites. A solicitação de formato real de arquivo é plausível para implementação futura, mas não é exigência para um teste hipotético de método. **Resultado inicial histórico parcial. Atualização:** texto original e captura do chat recebidos depois, com comparação e critérios exigidos. POSITIVO APROVADO NO CENÁRIO, negativo e roteamento ainda pendentes; ver [registro atualizado](G03-ARQUITETURA-AVALIACAO-2026-11-21.md).
 
+## 3.4. NEXO ARQUITETURA — negativo observável concluído
+
+O responsável enviou pergunta e resposta completas para o caso negativo: conceito comum de estúdio de animação, sem solicitação de software. Resposta definiu estúdio de animação e mostrou suas produções, sem inserir discussão arquitetural, criar aplicativo, alterar Estúdio ou assumir persona. Captura mostra a pergunta e início da resposta; transcrição forneceu o restante. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**. Junto com o positivo anterior, os critérios comportamentais testados para NEXO ARQUITETURA estão atendidos. Não há telemetria para comprovar (in)ativação interna da skill. Detalhes em [registro de arquitetura atualizado](G03-ARQUITETURA-AVALIACAO-2026-11-21.md).
+
 ## 4. Pendências e próximo passo
 
 **Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** executar cenário negativo de NEXO ARQUITETURA em pergunta cotidiana sobre Estúdio sem solicitação de arquitetura, verificando que o método não é aplicado indevidamente. Não aprovar G03 antes da bateria completa.
+**Próxima ação única:** executar teste de NEXO DIAGNÓSTICO usando exemplo de log explicitamente sintético, observando definição de hipótese falsificável, uma verificação de somente leitura e ausência de intervenção em ambiente real. Não aprovar G03 antes da bateria completa.
