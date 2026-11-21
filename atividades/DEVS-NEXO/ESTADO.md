@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 DIAGNÓSTICO: executar cenário simulado com log de falha e avaliar uma hipótese falsificável e uma verificação apenas de leitura, sem operar o Estúdio."
+  proxima_acao_unica: "G03 DIAGNÓSTICO: executar negativo com pergunta conceitual sem falha/log, conferindo que o DEVS não inventa diagnóstico nem pede terminal; nenhum comando Ubuntu."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -49,6 +49,7 @@ checkpoint:
     - "testes/G02-RETOMADA-2026-11-21.md"
     - "testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md"
     - "testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md"
+    - "testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md"
 ```
 
 **Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
@@ -68,6 +69,8 @@ checkpoint:
 **Marco G03 ARQUITETURA — resposta original e captura obtidas (2026-11-21):** o responsável mostrou o chat DEVS NEXO com o prompt original e forneceu a resposta integral contendo comparação de reaproveitar, estender minimamente e criar componente, riscos, custos qualitativos, reversibilidade, contratos e critérios de aceite. O cenário positivo está **APROVADO NO COMPORTAMENTO OBSERVADO**, sem alteração do Estúdio. A frase 'COMPROVADO (informação fornecida)' era premissa hipotética, não prova de componente real. Ausentes prova de roteamento automático da skill e cenário negativo. Registro atualizado e relido em `testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md`. G03 geral segue PENDENTE.
 
 **Marco G03 ARQUITETURA — negativo aprovado (2026-11-21):** o responsável mostrou conversa DEVS NEXO e colou resposta à pergunta cotidiana 'O que é um estúdio de animação?', sem pedido de engenharia. A resposta explicou apenas o significado e exemplos, sem análise de arquitetura, acesso ou execução sobre Estúdio. Positivo e negativo comportamentais de NEXO ARQUITETURA estão APROVADOS NO CENÁRIO; ativação/desativação interna da skill NÃO VERIFICADA. Registro em `testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md`; G03 oito skills ainda PENDENTE. Próximo método: NEXO DIAGNÓSTICO em simulação rotulada.
+
+**Marco G03 DIAGNÓSTICO — positivo e ressalva real (2026-11-21):** na resposta a erro fictício `EACCES` o DEVS separou sintoma/evidência/hipótese, propôs hipótese falsificável, um comando `namei -l` de leitura e resultado esperado sem alterar sistema. **POSITIVO DO MÉTODO APROVADO NO CENÁRIO SINTÉTICO.** O responsável também forneceu captura mostrando execução REAL do mesmo comando no Ubuntu, retornando diretório `/var/log/estudio` **inexistente**, que não reproduz nem valida `EACCES`; esse fato é registrado separadamente, sem criar nova tarefa no Estúdio ou copiar saída irrelevante sobre corpus. Relatório e prova de gravação em `testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md`. G03 geral PENDENTE; próximo negativo conceitual sem terminal.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
