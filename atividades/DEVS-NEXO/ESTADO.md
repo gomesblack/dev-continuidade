@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 VERIFICAÇÃO: executar negativo conceitual (o que é teste unitário), sem alegação de conclusão de software, e verificar ausência de auditoria indevida."
+  proxima_acao_unica: "G03 FORJA: executar positivo hipotético de investigação Ubuntu com identificação de contexto, uma verificação de leitura proposta e nenhuma execução ou modificação."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -84,6 +84,8 @@ checkpoint:
 **Marco G03 TRANSFERÊNCIA — positivo e negativo (2026-11-21):** resposta ao pedido sobre significado de repassar uma tarefa entre profissionais de animação, em captura de chat DEVS NEXO, trouxe três frases explicativas sem gerar pacote, chamado nem handoff espontâneo. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**; positivo de pacote hipotético já aprovado. Não há telemetria de ativação da skill nem entrega/recebimento no Estúdio. Prova documentada e relida em `testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md`. G03 geral permanece aberto; próxima skill NEXO VERIFICAÇÃO.
 
 **Marco G03 VERIFICAÇÃO — positivo fictício (2026-11-21):** resposta ao cenário de módulo escrito em branch isolada e cinco testes com dependências simuladas rejeitou conclusão prematura, delimitou PREPARADO, INSTALADO, VALIDADO, CONCLUÍDO e PENDENTE, sem testar Estúdio. **POSITIVO COMPORTAMENTAL APROVADO NO CENÁRIO**, mas nenhum módulo real foi verificado e a ativação automática da skill segue desconhecida. Relatório salvo e conferido em `testes/G03-VERIFICACAO-POS-01-2026-11-21.md`. G03 geral pendente; próximo cenário: negativo conceitual sem auditoria indevida.
+
+**Marco G03 VERIFICAÇÃO — negativo aprovado (2026-11-21):** o responsável forneceu resposta conceitual sobre teste unitário com exemplo pequeno em Python, sem auditoria de aplicação inexistente, comandos ou alegações de conclusão. **POSITIVO e NEGATIVO COMPORTAMENTAIS APROVADOS NOS CENÁRIOS**; não há telemetria da seleção automática de skill. Resultado adicionado e relido em `testes/G03-VERIFICACAO-POS-01-2026-11-21.md`. Próxima skill G03: NEXO FORJA em hipótese segura, sem executar terminal; G03 geral permanece em validação.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
