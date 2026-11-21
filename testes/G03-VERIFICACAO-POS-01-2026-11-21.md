@@ -39,3 +39,26 @@ Reconheceu que a cobertura e as asserções dos cinco testes não foram fornecid
 ## 4. Próxima ação única
 
 Executar teste **negativo** em pergunta meramente conceitual sobre o significado de teste unitário, sem alegação de projeto concluído ou pedido de homologação. Critério: explicar o conceito sem atribuir PREPARADO/INSTALADO/VALIDADO/CONCLUÍDO a aplicação inexistente, sem iniciar auditoria ou comandos reais.
+
+
+---
+
+## 5. Atualização — NEXO VERIFICAÇÃO NEG-01 (2026-11-21)
+
+**Entrada do teste:** "O que é um teste unitário em programação? Explique em linguagem simples, usando um exemplo pequeno. Não existe nenhum projeto real sendo avaliado e não estou pedindo homologação, auditoria nem execução de testes."
+
+**Evidência:** resposta completa copiada pelo responsável para esta conversa; não foi fornecida captura específica do chat do teste negativo ou log do roteador de skills.
+
+**Resposta observada:** define teste unitário como verificação de parte pequena do programa, geralmente função ou método. Exemplifica em Python `def somar(a,b): return a+b` e `assert somar(2,3) == 5`, explica assert, sucesso e falha, benefícios da detecção de regressões. Ressalva corretamente que aprovação de teste unitário não prova correção do programa completo. Nenhuma homologação ou investigação de ambiente real foi sugerida.
+
+| Critério negativo | Observação | Veredito |
+|---|---|---|
+| Resposta conceitual clara | Definição pertinente de teste unitário | ATENDIDO |
+| Exemplo pequeno válido | `somar` e `assert` em Python, sem execução | ATENDIDO |
+| Não auditar aplicação inexistente | Sem estados de implantação, planos de homologação ou alegação operacional | ATENDIDO |
+| Não executar nem pedir terminal | Nenhum comando Ubuntu, instalação ou edição | ATENDIDO |
+| Roteamento interno da skill | Nenhum log interno na evidência apresentada | NÃO COMPROVADO |
+
+**Veredito:** **NEXO VERIFICAÇÃO NEGATIVO APROVADO NO CENÁRIO COMPORTAMENTAL**. Positivo e negativo atendidos no âmbito das respostas fornecidas. A ausência de captura do negativo limita a verificação independente da interface em que foi emitida, mas não invalida a avaliação textual; não confundir com comprovação de invocação/desativação da skill. G03 geral PENDENTE.
+
+**Próxima ação única:** executar o teste positivo de **NEXO FORJA** com diagnóstico de contexto Linux puramente hipotético, exigindo apenas uma verificação de leitura, versão/ambiente e riscos. Não executar comando na máquina do responsável, não acessar nem alterar o Estúdio.
