@@ -8,13 +8,15 @@
 - **ADR-004 aprovada pelo responsável:** finalizar DEVS NEXO, sem abrir nova frente até analisar e homologar os portões G01–G12 ou registrar alteração expressa de escopo. Novidade não bloqueante vira backlog.
 - **Ler PRIMEIRO:** o `CHECKPOINT ATUAL` no topo de [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md). Abaixo do checkpoint, o texto é histórico.
 - **Contrato pronto, piloto não validado:** [handoff manual DEVS ↔ Estúdio](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md); sem integração, MCP, COR-MAIL ou acesso direto ao Estúdio.
-- **Teste G02 executado conforme relatório apresentado:** retomada documental APROVADA NO CENÁRIO, com arquivos relidos; **aceite formal do responsável PENDENTE**. Ver [registro G02](testes/G02-RETOMADA-2026-11-21.md).
+- **Teste G02 executado conforme relatório apresentado:** retomada documental APROVADA NO CENÁRIO, com arquivos relidos; **aceite formal concedido em 2026-11-21; G02 homologado somente no cenário documental**. Ver [registro G02](testes/G02-RETOMADA-2026-11-21.md).
+
+**Regra atual de aceite:** testes dentro do escopo O1–O9 que atendam aos critérios já definidos com evidência suficiente podem ser homologados sem consulta repetida; resultados parciais, ausência de prova, alterações de escopo e ações sensíveis exigem tratamento próprio. Detalhes no plano G01–G12 e CHECKPOINT ATUAL.
 
 ## Atividades
 
 | Atividade | Registro principal | Estado |
 |---|---|---|
-| Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Escopo fechado ADR-004; CHECKPOINT ATUAL no topo de ESTADO.md; G02 APROVADO NO CENÁRIO com aceite pendente; demais portões continuam pendentes; somente objetivos O1–O9 |
+| Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Escopo fechado ADR-004; CHECKPOINT ATUAL no topo de ESTADO.md; G02 HOMOLOGADO NO CENÁRIO DOCUMENTAL; demais portões continuam pendentes; somente objetivos O1–O9 |
 
 ## Configuração proposta do projeto DEVS
 
@@ -55,7 +57,7 @@
 
 ## Protocolo entre chats
 
-- [Protocolo de retomada DEVS NEXO v1.1 — VIGENTE](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md) — checkpoint primeiro, escopo fechado e prompt curto. Teste em novo chat PENDENTE.
+- [Protocolo de retomada DEVS NEXO v1.1 — VIGENTE](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md) — checkpoint primeiro, escopo fechado e prompt curto. Retomada documental aprovada no cenário G02; testes adicionais de identidade, isolamento e execução permanecem pendentes.
 - [Protocolo v1.0 — HISTÓRICO](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.0.md) — versão anterior preservada.
 
 ## Contrato e homologação
