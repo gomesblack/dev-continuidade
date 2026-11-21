@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03: conferir as oito skills NEXO MÉTODOS e mapear evidências práticas faltantes antes de qualquer homologação G03."
+  proxima_acao_unica: "G03: executar o primeiro cenário comportamental positivo/negativo de NEXO ELO em sessão DEVS controlada; registrar evidência de seleção e resposta antes de avaliar o cenário."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -47,6 +47,7 @@ checkpoint:
     - "contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md"
     - "testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md"
     - "testes/G02-RETOMADA-2026-11-21.md"
+    - "testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md"
 ```
 
 **Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
@@ -54,6 +55,8 @@ checkpoint:
 **Política de aceite delegada (2026-11-21):** dentro dos objetivos O1–O9, testes com critérios previamente definidos, evidência suficiente e verificação documentada podem ser homologados sem nova consulta individual; falha, evidência insuficiente e segurança não testada permanecem PENDENTES. Isso não concede acesso novo, não aprova alteração de escopo nem autoriza ações destrutivas, exposição de dados, integração produtiva ou mudanças relevantes de permissões sem autorização adequada. O responsável preserva revisão e revogação das decisões.
 
 **Autorização de piloto manual (2026-11-21):** o responsável autorizou executar o piloto de handoff DEVS ↔ Estúdio definido no contrato v1.0. Estado do piloto: AUTORIZADO, NÃO EXECUTADO e NÃO VALIDADO; exigidos os critérios H1–H7, especialistas efetivamente selecionados, pacote mínimo permitido e provas. Não há liberação de corpus, integração produtiva, acesso a Google Drive, repositórios particulares de especialistas ou ambiente Estúdio. A próxima ação principal continua G03, salvo alteração expressa de prioridade.
+
+**Marco G03 — auditoria documental (2026-11-21):** foram lidos o release 1.2.1 do plugin NEXO MÉTODOS, os dois manifestos (nome de exibição NEXO MÉTODOS consistente), os oito arquivos SKILL.md da versão publicada e as oito URIs disponíveis de leitura de skills, sem falha. Auditoria salva e relida em `testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md`. **ESTRUTURA 8/8 COMPROVADA; G03 COMPORTAMENTAL PENDENTE.** Não presumir roteamento automático ou teste de casos negativos por ter apenas lido arquivos.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
@@ -225,6 +228,8 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 **Histórico superado:** aprovação da estrutura de checkpoint foi concedida pelo responsável em 2026-11-21; o próximo passo vigente está no CHECKPOINT ATUAL.**
 
 ## Histórico
+
+- 2026-11-21 — G03: auditoria de versão publicada 1.2.1 e leitura 8/8 skills concluída; registro próprio com matriz de positivos/negativos criado e relido. Homologação G03 NÃO realizada; falta execução comportamental verificável.
 
 - 2026-11-21 — Relatório de novo chat recebido e avaliado no G02. Recuperação documental aprovada no cenário; os cinco arquivos citados foram relidos no GitHub; registro em `testes/G02-RETOMADA-2026-11-21.md`. Aceite formal do responsável PENDENTE. Próxima ação única: solicitar aceite G02.
 
