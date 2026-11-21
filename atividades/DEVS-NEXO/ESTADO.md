@@ -26,7 +26,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "ADR-004, contrato de handoff e plano G01-G12 criados e relidos no GitHub em 2026-11-21."
+  ultima_acao_validada: "ADR-004, contrato de handoff, plano G01-G12, checkpoint e índice gravados e relidos no GitHub em 2026-11-21."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -40,6 +40,7 @@ checkpoint:
   proxima_acao_unica: "Abrir chat novo no projeto DEVS NEXO sem selecionar persona e testar leitura de INDICE.md, este checkpoint e ADR-004, reportando objetivo/limites/estado/próxima ação."
   registros_relacionados:
     - "INDICE.md"
+    - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
     - "decisoes/ADR-001-SEPARACAO-DEVS-ESTUDIO.md"
     - "decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md"
     - "decisoes/ADR-003-CRIATIVIDADE-HOMOLOGACAO-E-CICLO-DE-ENTREGA.md"
