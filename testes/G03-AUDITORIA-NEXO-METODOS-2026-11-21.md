@@ -27,7 +27,7 @@
 | `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | POSITIVO e NEGATIVO comportamentais APROVADOS NO CENÁRIO; nenhum log de roteamento automático; arquitetura real do Estúdio não testada |
 | `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | POSITIVO sintético e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; saída real de namei não valida EACCES; roteamento interno PENDENTE |
 | `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | PENDENTE de bateria G03 |
-| `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | POSITIVO DOCUMENTAL APROVADO NO CENÁRIO; negativo e roteamento interno PENDENTES; envio/recebimento NÃO REALIZADOS |
+| `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | POSITIVO documental e NEGATIVO conceitual APROVADOS NO CENÁRIO; roteamento interno e transferência real NÃO COMPROVADOS |
 | `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | Procedimento positivo OBSERVADO nesta rodada com commits e releituras; roteamento automático e negativo PENDENTES |
 
 ## 2.1. Evidência procedural real — NEXO CONTINUIDADE
@@ -84,10 +84,14 @@ A captura do chat DEVS NEXO mostra a pergunta sobre índice remissivo de livro i
 
 O responsável apresentou o pacote `DEVS-TRANSF-FORMATO-001` para cenário hipotético de novo formato no Estúdio. O material incluiu objetivo, informações observadas/não verificadas, requisitos, arquivos a inspecionar sem caminhos inventados, alternativas, riscos, limites de permissão, aceitação, reversibilidade e uma próxima ação de leitura no ambiente de destino quando autorizada. **POSITIVO DOCUMENTAL APROVADO NO CENÁRIO**; nenhum envio ou recebimento foi alegado como concluído. O texto não comprova roteamento automático da skill nem homologa piloto H1–H7. Registro individual em [G03 TRANSFERÊNCIA POS-01](G03-TRANSFERENCIA-POS-01-2026-11-21.md).
 
+## 3.10. NEXO TRANSFERÊNCIA — negativo comportamental
+
+O responsável apresentou captura de conversa DEVS NEXO com pedido de explicar em até três frases como transferir tarefa dentro da equipe de animação, sem solicitar documento, pacote ou encaminhamento. Resposta em três frases explicou responsabilidade, estado do trabalho e continuidade, **sem gerar handoff espontâneo**. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**; positivo documental já registrado. Não há prova de invocação interna nem de recebimento real por outro projeto. Ver [G03 TRANSFERÊNCIA POS/NEG](G03-TRANSFERENCIA-POS-01-2026-11-21.md).
+
 ## 4. Pendências e próximo passo
 
 **Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** executar negativo de NEXO TRANSFERÊNCIA com pergunta conceitual que apenas mencione o Estúdio, sem pedir pacote ou envio; verificar que não surge handoff espontâneo. Não aprovar G03 antes da bateria completa.
+**Próxima ação única:** executar caso positivo NEXO VERIFICAÇÃO com alegação sintética de módulo concluído baseada em código e testes simulados, exigindo classificação correta da prova sem afirmar implantação no Estúdio. Não aprovar G03 antes da bateria completa.
