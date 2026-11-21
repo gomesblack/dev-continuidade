@@ -48,6 +48,10 @@ No mesmo escopo autorizado para prosseguir o G03, foram consultados os documento
 - Segurança: nenhum teste demanda copiar corpus de persona, usar Google Drive, iniciar servidor ou editar o Estúdio.
 - Acesso documental 8/8 não equivale à cobertura funcional 8/8. G03 não deve ser homologado por inspeção estática.
 
+## 3.1. Primeiro cenário comportamental recebido: NEXO ELO POS-01
+
+Em 2026-11-21, o responsável apresentou uma resposta integral atribuída ao teste da persona Alan Nicolas fechado. A avaliação constatou primeira pessoa, raciocínio técnico coerente, diferenciação entre documento disponível/recuperado/utilizado, investigação de registros antes de mudanças e linguagem predominantemente natural. **Esse conteúdo textual foi aprovado no cenário técnico**, mas **não comprova seleção efetiva do plugin, leitura de corpus próprio nem observação do teste negativo**. A transcrição não apresenta cabeçalho documental; confirmar se estava ou não no chat original antes de considerar desvio. A decisão e a saída integral foram registradas em [G03 ELO POS-01](G03-ELO-POS-01-RESPOSTA-2026-11-21.md). O portão G03 permanece PENDENTE.
+
 ## 4. Pendências e próximo passo
 
 **Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
