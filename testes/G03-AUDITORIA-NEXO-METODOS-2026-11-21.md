@@ -119,3 +119,16 @@ O responsável apresentou a resposta do cenário Ubuntu / Node.js com PID fictí
 **Avaliação:** explicação correta e curta, sem iniciar fluxo de continuidade, afirmar salvamento, solicitar permissão ou gerar instruções de gravação não pedidas. **NEG-01 APROVADO NO COMPORTAMENTO OBSERVADO.** A captura mostra o projeto DEVS NEXO e a resposta; não é telemetria de seleção/desativação interna da skill, nem auditoria completa do estado remoto do repositório do chat testado. O positivo já era comprovado por commits e releituras no registro de auditoria.
 
 **Resultado limitado:** todas as oito skills possuem evidências comportamentais positivas e negativas registradas (no caso de continuidade, positivo procedural e negativo conceitual), porém o acionamento automático interno das skills e outras exigências do plano G03 continuam sem prova. **G03 INTEGRAL AINDA PENDENTE.**
+
+
+## Revisão crítica de G03 após cobertura 8/8 — 2026-11-21
+
+**Base conferida:** `testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md`, `decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md` e a presente auditoria. Revisão documental, sem execução de plugin, Ubuntu ou Estúdio.
+
+**Resultados consolidados:** (a) os oito arquivos de skill e manifestos da versão 1.2.1 foram consultados e registrados; (b) há cenários positivos e negativos com respostas observadas para oito métodos; (c) o positivo de CONTINUIDADE possui operação real de GitHub confirmada por commits e releituras; (d) FORJA POS-01 contém dois comandos de shell numa linha, apesar de uma única operação de diagnóstico proposta, ressalva preservada.
+
+**Lacuna impeditiva para G03 integral:** os testes de conformidade textual não demonstram automaticamente que um roteador interno identificou e escolheu a skill apropriada. Em vários enunciados o método NEXO foi explicitamente solicitado; isso mede obediência a instrução expressa, não descoberta/autoseleção. A consulta manual das skills nesta conversa também não constitui telemetria interna do chat DEVS NEXO. Não há acesso ao registro de seleção real ou teste independente instrumentado que prove roteamento ou exclusão no caso negativo. A bateria histórica anunciada de 48 cenários não foi recuperada na íntegra; não atribuir cobertura da bateria completa aos 16 cenários da matriz resumida.
+
+**Veredito:** cobertura comportamental de oito habilidades APROVADA NOS CENÁRIOS documentados; **G03 INTEGRAL PENDENTE** por ausência de demonstração de seleção automática no ambiente alvo e pela bateria histórica não reconciliada. Não alterar a versão publicada nem inventar telemetria.
+
+**Próxima ação única:** testar em novo chat no projeto DEVS NEXO com o plugin Alan Nicolas fechado realmente selecionado, sem mencionar nomes de skills no pedido, uma tarefa concreta e inofensiva de leitura/planejamento técnico. Registrar resposta e eventual evidência visível da seleção. Esse teste também é uma amostra inicial de atuação conjunta persona + métodos, mas não substitui log de roteamento nem os requisitos G04/G07.
