@@ -3,11 +3,18 @@
 **Data inicial:** 2026-11-21
 **Escopo:** registros consultivos do DEVS, separados da implementação e dos documentos operacionais do Estúdio.
 
+## PRIORIDADE ÚNICA — ESCOPO FECHADO
+
+- **ADR-004 aprovada pelo responsável:** finalizar DEVS NEXO, sem abrir nova frente até analisar e homologar os portões G01–G12 ou registrar alteração expressa de escopo. Novidade não bloqueante vira backlog.
+- **Ler PRIMEIRO:** o `CHECKPOINT ATUAL` no topo de [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md). Abaixo do checkpoint, o texto é histórico.
+- **Contrato pronto, piloto não validado:** [handoff manual DEVS ↔ Estúdio](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md); sem integração, MCP, COR-MAIL ou acesso direto ao Estúdio.
+- **Teste exigido:** novo chat deve ler índice + checkpoint + ADR-004 e recuperar estado sem o operador repetir a conversa.
+
 ## Atividades
 
 | Atividade | Registro principal | Estado |
 |---|---|---|
-| Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Projeto novo configurado; testes 01–06 com escopos delimitados; critérios criativos e retomada registrados; homologação geral PENDENTE |
+| Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Escopo fechado ADR-004; CHECKPOINT ATUAL no topo de ESTADO.md; portões G01–G12 PENDENTES de homologação; somente objetivos O1–O9 |
 
 ## Configuração proposta do projeto DEVS
 
@@ -40,19 +47,26 @@
 - [ADR-001 — Separação DEVS / Estúdio](decisoes/ADR-001-SEPARACAO-DEVS-ESTUDIO.md)
 - [ADR-002 — Especialistas do Estúdio e criação futura dos especialistas próprios do DEVS](decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md)
 - [ADR-003 — Criatividade, fidelidade, homologação e ciclo de entrega](decisoes/ADR-003-CRIATIVIDADE-HOMOLOGACAO-E-CICLO-DE-ENTREGA.md) — princípio transversal aceito; incorporação nas instruções permanece PENDENTE.
+- [ADR-004 — Escopo fechado de conclusão DEVS](decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md) — prioridade exclusiva aprovada pelo responsável.
 
 ## Proposta de organização incremental
 
-- [Checkpoint único por atividade e retomada incremental v1.0 — PROPOSTA](configuracao/PROPOSTA-ORGANIZACAO-CONTINUIDADE-INCREMENTAL-v1.0.md). Define início/fim, evidência, bloqueios, próxima ação e verificação somente do impacto de mudanças. Ainda não incorporada às instruções ativas nem aplicada ao cabeçalho de ESTADO.md.
+- [Organização incremental v1.0](configuracao/PROPOSTA-ORGANIZACAO-CONTINUIDADE-INCREMENTAL-v1.0.md) — checkpoint único **aplicado ao topo do ESTADO.md** em 2026-11-21; comportamento em novo chat e atualização das instruções ativas PENDENTES.
 
 ## Protocolo entre chats
 
-- [Protocolo de retomada DEVS NEXO v1.0](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.0.md) — ordem de leitura, prompt para novo chat, prevenção de perda de contexto e guardrails de especialistas; usar com o estado principal, não em substituição a ele.
+- [Protocolo de retomada DEVS NEXO v1.1 — VIGENTE](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md) — checkpoint primeiro, escopo fechado e prompt curto. Teste em novo chat PENDENTE.
+- [Protocolo v1.0 — HISTÓRICO](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.0.md) — versão anterior preservada.
+
+## Contrato e homologação
+
+- [Contrato DEVS ↔ Estúdio de solicitação, parecer e handoff v1.0](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md) — preparado, piloto PENDENTE.
+- [Plano de homologação G01–G12 v1.0](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md) — resultados e provas requeridas; bateria antiga de 48 cenários ainda precisa ser conferida em sua fonte.
 
 ## Procedimento de retomada
 
 1. Confirmar conexão, visibilidade privada e permissões do repositório.
-2. Ler este índice e o registro principal da atividade.
+2. Ler este índice, o CHECKPOINT ATUAL no topo do registro principal e ADR-004; expandir referências somente quando necessárias.
 3. Comparar estado histórico com evidências atuais; não presumir que aplicação ou plugins permaneçam inalterados.
 4. Resumir objetivo, mudanças, evidências, riscos, pendências e apenas uma próxima ação.
 5. Antes de atualizar um arquivo, reler sua versão atual; preservar histórico e verificar o commit e a releitura depois da escrita.
