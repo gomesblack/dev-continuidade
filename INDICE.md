@@ -11,13 +11,12 @@
 
 ## Configuração proposta do projeto DEVS
 
-- [Instruções DEVS v3.5 para aplicar](configuracao/INSTRUCOES-PROJETO-DEVS-v3.5.txt) — 7.681 caracteres; aguardam aplicação manual nas Configurações do projeto.
-- [Mapa essencial para Fontes](configuracao/FONTE-ESSENCIAL-DEVS-MAPA-RECUPERACAO-v1.1.md) — arquivo de referência; instalação nas Fontes do ChatGPT ainda PENDENTE.
-- Plugin DEVS NEXO v1.1: CRIADO, mas não conectado nem validado em execução. Instruções v3.5 preparadas (ainda não aplicadas).
+- [Mapa atual de isolamento de personas](configuracao/MAPA-ISOLAMENTO-PERSONAS-v1.2.md) — substitui classificação geral dos PDFs.
+- Instruções anteriores v3.5 e mapa v1.1: SUPERADOS; configuração corrigida em preparação.
 
-## Biblioteca documental
+## Bibliotecas documentais
 
-- [Índice dos PDFs técnicos](biblioteca/INDICE.md) — catálogo e hashes verificados; arquivamento binário PENDENTE.
+- [Aviso de descontinuação do índice de PDFs do DEVS](biblioteca/INDICE.md) — PDFs do especialista NÃO pertencem ao acervo geral DEVS. Não mover ou excluir antes de confirmar o isolamento.
 
 ## Decisões
 
