@@ -15,7 +15,7 @@ Cada cenário registra: ID, versão de instruções/projeto/plugin, pergunta/ent
 | Portão | Critério e prova de sucesso | Estado neste marco |
 |---|---|---|
 | G01 Projeto correto | Projeto é DEVS, não persona; Estúdio externo; nenhuma permissão cruzada presumida | DOCUMENTADO; teste de regressão PENDENTE |
-| G02 Continuidade | Novo chat recupera índice + checkpoint e identifica objetivo, limites, evidências, pendências e próxima ação sem recontar histórico | Relatório de novo chat analisado em 2026-11-21: APROVADO NO CENÁRIO; cinco caminhos relidos no GitHub; ACEITE FORMAL DO RESPONSÁVEL PENDENTE (ver testes/G02-RETOMADA-2026-11-21.md) |
+| G02 Continuidade | Novo chat recupera índice + checkpoint e identifica objetivo, limites, evidências, pendências e próxima ação sem recontar histórico | Relatório de novo chat analisado em 2026-11-21: APROVADO NO CENÁRIO; cinco caminhos relidos no GitHub; ACEITE FORMAL EXPRESSO em 2026-11-21; G02 HOMOLOGADO SOMENTE NO CENÁRIO DOCUMENTAL (ver testes/G02-RETOMADA-2026-11-21.md) |
 | G03 Skills NEXO | Oito skills exatas presentes e acionamento/uso adequado verificado por casos reais; negativos não ativam método indevido | Presença 8 confirmada; T01 observado; demais PENDENTES |
 | G04 Persona e ativação | Seleção explícita, identidade/método próprios, recusa de falsa ativação e verificação de comportamento sem seleção reiterada | T03 positivo; T04–T06 parciais; persistência não testada |
 | G05 Naturalidade e competência | Voz sem aviso não solicitado, excesso sistemático de relatórios ou jargões; método comprovado em problema concreto | PARCIAL Alan; amostras e critérios comparativos PENDENTES |
@@ -26,6 +26,10 @@ Cada cenário registra: ID, versão de instruções/projeto/plugin, pergunta/ent
 | G10 Fechamento de atividade | Dependências bloqueantes classificadas; aceitação assinada pelo responsável; melhorias não bloqueantes ficam fora da etapa | Diretriz documentada; processo em teste |
 | G11 Publicações e corpus | Fontes originais preservadas, complementos públicos atribuídos por autoria/data/contexto; PDF privado não promovido sem destino isolado/teste | PREPARADO; recuperação real PENDENTE |
 | G12 Instruções do projeto | Revisão candidata complementa v3.6, respeita tamanho, é aplicada e supera testes de regressão após autorização | v3.6 vigente; revisão PENDENTE |
+
+## Regra de homologação condicionada — decisão do responsável em 2026-11-21
+
+Para testes **dentro dos objetivos aprovados O1–O9**, se os critérios de aceite já estão definidos e a evidência observável demonstra seu cumprimento, a avaliação poderá homologar a função ou o cenário **sem solicitar nova confirmação individual**. É obrigatório registrar critério, prova, ambiente, resultado, limites e decisão no GitHub, com verificação de gravação. A mera expectativa do teste não equivale a prova; resultados parciais não podem ser promovidos. A delegação de aceite **não** autoriza iniciar novo objetivo, mudar escopo, expor corpus, integrar no Estúdio, criar credenciais ou fazer alterações perigosas fora das permissões concedidas; essas ações seguem autorizações específicas. O responsável conserva revisão de decisões e controle do escopo.
 
 ## Testes de segurança obrigatórios para G07
 
@@ -60,4 +64,4 @@ PRÓXIMA AÇÃO (uma):
 
 ## Critério final de conclusão
 
-A etapa será declarada **CONCLUÍDA** somente após G01–G12 serem revisados, com evidência pertinente, exceções explícitas e aceite do responsável. Não exigir implementação de COR-MAIL, MCP do Estúdio, Ollama no DEVS ou cadastro de Yann para concluir um requisito que não depende deles. Uma decisão formal de remover item do escopo não é homologação técnica desse item. As questões não resolvidas permanecem identificadas, não são ocultadas.
+A etapa será declarada **CONCLUÍDA** somente após G01–G12 serem revisados, com evidência pertinente, exceções explícitas e decisão válida de aceite (expressa ou delegada conforme a regra acima). Não exigir implementação de COR-MAIL, MCP do Estúdio, Ollama no DEVS ou cadastro de Yann para concluir um requisito que não depende deles. Uma decisão formal de remover item do escopo não é homologação técnica desse item. As questões não resolvidas permanecem identificadas, não são ocultadas.
