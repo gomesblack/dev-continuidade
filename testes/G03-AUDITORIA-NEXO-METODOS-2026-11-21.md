@@ -28,7 +28,17 @@
 | `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | PENDENTE |
 | `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | PENDENTE de bateria G03 |
 | `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | PENDENTE |
-| `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | Em exercício nesta atualização; só aprovar cenário após commit e releitura |
+| `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | Procedimento positivo OBSERVADO nesta rodada com commits e releituras; roteamento automático e negativo PENDENTES |
+
+## 2.1. Evidência procedural real — NEXO CONTINUIDADE
+
+No mesmo escopo autorizado para prosseguir o G03, foram consultados os documentos de origem, salvo o relatório e atualizados os seus vínculos. GitHub confirmou commits e as releituras conferiram conteúdo exatamente igual ao escrito:
+- Auditoria criada: `0c30ce50dbe8d5a235f189140ab569aab10cbb38`.
+- Plano G01–G12 atualizado: `981cf34f63a88cc5428440205041970ecd765295`.
+- Índice atualizado: `34c375c3d3978d270eb43743177899b85d0346d4`.
+- Checkpoint principal atualizado: `a4c1f6e86f93c98b605f362399506f9e2c3bc41f`.
+
+**Veredito delimitado:** o procedimento de continuidade (ler, registrar, commitar e reler) foi exercitado com resultado positivo, com leitura explícita da skill. Isso NÃO demonstra que o motor de roteamento escolheu `nexo-continuidade` autonomamente; o caso negativo ainda não foi observado. Nenhum outro método recebeu aprovação comportamental.
 
 ## 3. Critérios para decidir G03
 
