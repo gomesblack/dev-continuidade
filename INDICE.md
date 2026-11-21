@@ -9,6 +9,11 @@
 |---|---|---|
 | Finalização DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | Documentação inicial registrada; plugin e validação real PENDENTES |
 
+## Configuração proposta do projeto DEVS
+
+- [Mapa essencial para Fontes](configuracao/FONTE-ESSENCIAL-DEVS-MAPA-RECUPERACAO-v1.1.md) — arquivo de referência; instalação nas Fontes do ChatGPT ainda PENDENTE.
+- Plugin DEVS NEXO v1.1: CRIADO, mas não conectado nem validado em execução. Instruções v3.5 preparadas (ainda não aplicadas).
+
 ## Biblioteca documental
 
 - [Índice dos PDFs técnicos](biblioteca/INDICE.md) — catálogo e hashes verificados; arquivamento binário PENDENTE.
