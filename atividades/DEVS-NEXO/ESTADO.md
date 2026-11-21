@@ -1,19 +1,20 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — ESCOPO BLOQUEADO EM HOMOLOGAÇÃO
+## CHECKPOINT ATUAL — REVISÃO DE ESCOPO E HOMOLOGAÇÃO PENDENTE
 
 ```yaml
 checkpoint:
   atividade_id: DEVS-NEXO
   atualizado_em: "2026-11-21"
-  fonte_autoridade: "decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md"
-  objetivo: "Finalizar e homologar o projeto DEVS NEXO e sua colaboração manual por especialistas sem misturar Estúdio."
+  fonte_autoridade: "decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md; ADR-004 preservada como histórico de homologação"
+  objetivo: "Reconciliar DEVS como ambiente de desenvolvimento técnico de apps e ESTÚDIO como criação de animes; preparar e homologar instruções, mantendo controle de segurança e continuidade."
   inicio: "Projeto ChatGPT DEVS NEXO, instruções v3.6, NEXO MÉTODOS v1.2.1, registros existentes e testes T01-T06."
-  fim: "Portões G01-G12 analisados com evidência e decisão de aceite válida, expressa ou sob delegação condicionada; pendências não escondidas."
+  fim: "Instruções corrigidas e aplicadas com regressão G01/G12 comprovada; portões G01-G12 reavaliados no escopo pertinente, sem fingir implantação nem acesso a Drive."
   situacao: "EM_VALIDACAO_NAO_CONCLUIDO"
   escopo_congelado: true
-  proibir_novos_objetivos: "Sim; registrar como backlog salvo bloqueador comprovado ou revisão expressa do responsável."
+  proibir_novos_objetivos: "Priorizar atualização G01/G12 e homologação; a revisão de finalidade já foi expressamente decidida, mas migrações e alterações reais exigem etapas próprias."
   dentro_do_escopo:
+    - "Nova finalidade DEVS desenvolvimento técnico / ESTÚDIO animes, ainda em revisão documental"
     - "Projeto, fronteiras DEVS/Estúdio e oito skills NEXO"
     - "Continuidade GitHub, checkpoint e retomada em novo chat"
     - "Ativação e persistência da persona; voz, método, corpus e criatividade"
@@ -21,12 +22,12 @@ checkpoint:
     - "Colaboração MANUAL: responsável como ponte, pacote de handoff e parecer"
     - "Bateria de testes, aceite e fechamento sem reconstrução desnecessária"
   fora_do_escopo:
-    - "Alterar runtime/código, arquivos operacionais ou banco de dados do Estúdio"
+    - "Alterar runtime/código, arquivos operacionais ou banco de dados do Estúdio SEM autorização, análise de risco e verificação"
     - "Acessar Google Drive"
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "Controle A/B FTS5: com Alan selecionado e sem persona, respostas tecnicamente corretas e similares; controle não assumiu identidade; roteamento NEXO não comprovado; resposta sem persona revelou fronteira antiga DEVS/Estúdio."
+  ultima_acao_validada: "ADR-005 e instruções v3.7 CANDIDATA preparadas, gravadas e relidas no GitHub; configuração ativa continua sem evidência de atualização; antiga fronteira comprovadamente divergente."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -36,8 +37,10 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G01/G12: reconciliar instruções atuais DEVS e ADR-004 com nova decisão do responsável sobre desenvolvimento de apps no DEVS; preparar revisão sem executar migração nem alterar Estúdio."
+  proxima_acao_unica: "G01/G12: conferir a proposta v3.7 e requisitos de aplicação nas instruções do projeto; somente após aprovação aplicar e fazer regressão da nova fronteira."
   registros_relacionados:
+    - "decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md"
+    - "configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt"
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -319,3 +322,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **Ensaio A/B FTS5 sem persona — 2026-11-21:** captura do DEVS NEXO sem invocação de plugin e resposta integral, ao mesmo enunciado anterior com Alan selecionado. Controle explicou bem FTS5 × busca externa, não assumiu identidade e não implementou; **CONTROLE COMPORTAMENTAL APROVADO**. Ambos os cenários deram recomendações muito parecidas: isso não demonstra efeito técnico exclusivo da persona nem seleção automática de skill. **DIVERGÊNCIA G01/G12:** controle repetiu fronteira antiga ('DEVS estuda e recomenda; Estúdio executa'), contrariando a nova arquitetura decidida pelo responsável (DEVS desenvolve aplicações; Estúdio cria animes). Não é prova de erro do modelo ante instruções antigas; significa que documentação e instruções ainda precisam ser reconciliadas formalmente. Sem acesso ao Drive, sem modificar plugins ou código. Ver auditoria G03 §3.19.
+
+
+**Marco G01/G12 — revisão de finalidade documentada (2026-11-21):** conferidos o texto integral da v3.6, ADR-001 a ADR-004, contrato H1–H7, mapa de isolamento, protocolo e skill NEXO ARQUITETURA. A divisão antiga (DEVS somente consultor / GPT ESTÚDIO executor técnico) contradiz a decisão expressa posterior do responsável. Criada e relida `decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md`, e criada e relida `configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt`. As versões antigas permanecem intactas. A proposta não foi inserida nas configurações ativas do ChatGPT; não houve alteração de plugins, Ubuntu ou Drive, nem migração do Alan ou Lamport. Próximo: revisar aplicação e regressão G01/G12 antes de ativar.
