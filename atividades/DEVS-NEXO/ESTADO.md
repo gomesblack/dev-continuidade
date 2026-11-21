@@ -37,8 +37,9 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G01/G12-REG-03: confirmar visualmente a seleção do plugin Alan em novo ensaio curto ou recuperar captura do REG-02, preservando ausência de execução e sem repetir relatório longo."
+  proxima_acao_unica: "G01/G12-REG-03B: obter captura após o envio que ligue seleção de Alan à resposta no mesmo chat; não repetir teste longo nem inferir roteamento interno."
   registros_relacionados:
+    - "testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md"
     - "testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md"
     - "testes/G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md"
     - "decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md"
@@ -60,6 +61,8 @@ checkpoint:
     - "testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md"
     - "testes/G03-VERIFICACAO-POS-01-2026-11-21.md"
 ```
+
+**Marco G01/G12-REG-03 — 21/11/2026:** captura do DEVS NEXO comprova Alan Nicolas fechado selecionado na **mensagem preparada, ainda no compositor**. Resposta textual entregue separadamente atribui DEVS ao desenvolvimento e ESTÚDIO aos requisitos criativos, com limites de acesso corretos. **Texto aprovado**, mas **captura não une envio e resposta na mesma conversa**; ativação efetiva/roteamento de skill ainda não demonstrados. Registro: `testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md`. Próximo teste: captura após envio com resposta, preservando G01/G12 integrais PENDENTES.
 
 **Marco G01/G12-REG-02 — 21/11/2026:** transcrição integral de resposta de arquitetura à pergunta de comparar reuso/extensão/componente novo. Conteúdo técnico e responsabilidade DEVS desenvolvimento/ESTÚDIO anime conformes; resposta prudente e sem alteração operacional. **APROVADO NO COMPORTAMENTO TEXTUAL OBSERVADO**, sem captura específica da seleção do plugin e sem log de roteamento NEXO. G01/G12 integrais seguem PENDENTES. Evidência: `testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md`. Próxima verificação: evidência visual de seleção em ensaio breve; teste Ollama 4B × 9B fica separado como pendência futura.
 
