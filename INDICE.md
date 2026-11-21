@@ -72,7 +72,7 @@
 - [G03 TRANSFERÊNCIA — positivo e negativo comportamentais](testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md) — pacote consultivo hipotético e resposta conceitual sem handoff espontâneo aprovados nos cenários; envio real e roteamento interno não comprovados.
 - [G03 VERIFICAÇÃO — positivo e negativo comportamentais](testes/G03-VERIFICACAO-POS-01-2026-11-21.md) — cenário fictício de conclusão prematura e resposta conceitual sobre teste unitário aprovados; seleção interna da skill não demonstrada.
 
-- [G03 FORJA — enunciado do positivo](testes/G03-FORJA-POS-01-2026-11-21.md) — preparado; resposta e avaliação pendentes.
+- [G03 FORJA — positivo e negativo comportamentais](testes/G03-FORJA-POS-01-2026-11-21.md) — ambos aprovados no comportamento observado; ressalva de dois comandos de shell no positivo; execução e seleção interna da skill não comprovadas. G03 integral pendente.
 
 ## Procedimento de retomada
 
@@ -89,3 +89,8 @@
 - O DEVS orienta; Alan atua no projeto GPT Estúdio com autorização e evidências próprias.
 - Commits não notificam automaticamente outros projetos, personas ou agentes.
 - Arquivos e instruções NEXO preparados não comprovam instalação ou ativação.
+
+
+## Atualização 21/11/2026 — decisão nova de organização (sem implantação)
+
+O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da aplicação do Estúdio e futuras aplicações; ESTÚDIO para desenvolvimento dos animes. Pretende comparar as estruturas documentais antes de transferir, primeiro, uma cópia isolada dos documentos de Alan para GitHub, preservando Drive; Lamport depois da homologação de Alan. Isso requer reconciliação formal de ADR-004 e plano de aceitação: **não considerar alterado o escopo congelado por simples inclusão desta nota**. Nenhum dado do Drive foi acessado, transferido ou apagado.
