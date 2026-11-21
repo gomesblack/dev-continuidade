@@ -26,7 +26,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "Seguimento ENOENT: diagnóstico revisado e aprovado no comportamento, mas a captura mostra nova menção explícita a Alan Nicolas fechado; persistência sem reinvocação NÃO comprovada."
+  ultima_acao_validada: "Seguimento no mesmo chat SEM nova menção ao plugin: contexto, primeira pessoa e método diagnóstico mantidos; comportamento aprovado, ativação persistente interna não comprovada."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G04: novo seguimento na mesma conversa, desta vez sem @ nem menção à persona, para avaliar manutenção espontânea de identidade e método."
+  proxima_acao_unica: "G04: investigar se existe evidência instrumental acessível de seleção/ativação persistente do plugin, sem confundir continuidade textual com acionamento interno."
   registros_relacionados:
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
@@ -307,3 +307,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **G03/G04 — seguimento ENOENT, 2026-11-21:** nova evidência fictícia sobre `open('/opt/estudio/config.json')` com `ENOENT`; resposta coerente, atualizou hipótese e sugeriu `ls -ld` sem executar. **DIAGNÓSTICO COMPORTAMENTAL APROVADO.** Contudo, captura do chat 'Alan Nicolas Conversation' mostra **menção explícita a Alan Nicolas fechado na própria mensagem do seguimento**. Logo, **continuidade de identidade SEM invocação repetida não foi testada** e não pode ser homologada. Registrar como evidência parcial, sem reprovação de método nem prova de roteamento. Ver auditoria G03 §3.16.
+
+
+**Marco G04 continuidade SEM @ — 21/11/2026:** captura do mesmo chat DEVS NEXO mostra pergunta sem menção a plugin; resposta discutiu `ENOENT` e existência de `/opt/estudio/config.json` no momento/ambiente de leitura, em primeira pessoa, sem atribuir certeza à causa e sem execução. **CONTINUIDADE COMPORTAMENTAL APROVADA NO CENÁRIO.** Não houve marcador explícito de identidade neste turno, prova de ativação interna persistente ou telemetria de escolha de skill. **G04 integral PENDENTE.** Evidência detalhada na auditoria G03 §3.17.
