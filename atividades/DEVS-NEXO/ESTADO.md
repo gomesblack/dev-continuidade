@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 VERIFICAÇÃO: executar positivo sintético sobre módulo escrito e testes simulados, exigindo distinguir PREPARADO, INSTALADO, VALIDADO e CONCLUÍDO sem inventar instalação."
+  proxima_acao_unica: "G03 VERIFICAÇÃO: executar negativo conceitual (o que é teste unitário), sem alegação de conclusão de software, e verificar ausência de auditoria indevida."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -52,6 +52,7 @@ checkpoint:
     - "testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md"
     - "testes/G03-PESQUISA-POS-01-2026-11-21.md"
     - "testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md"
+    - "testes/G03-VERIFICACAO-POS-01-2026-11-21.md"
 ```
 
 **Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
@@ -81,6 +82,8 @@ checkpoint:
 **Marco G03 TRANSFERÊNCIA (2026-11-21):** o responsável apresentou pacote hipotético `DEVS-TRANSF-FORMATO-001`, contendo objetivo, evidências e lacunas, requisitos, componentes a inspecionar, alternativas, riscos, permissões, critérios de aceite, reversibilidade e única próxima ação. **POSITIVO DOCUMENTAL APROVADO NO CENÁRIO**, não equivalente a envio/recebimento/aceite/implementação no Estúdio ou ao piloto H1–H7. Ativação interna da skill não demonstrada. Resultado documentado e relido em `testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md`. G03 geral pendente; próximo negativo conceitual.
 
 **Marco G03 TRANSFERÊNCIA — positivo e negativo (2026-11-21):** resposta ao pedido sobre significado de repassar uma tarefa entre profissionais de animação, em captura de chat DEVS NEXO, trouxe três frases explicativas sem gerar pacote, chamado nem handoff espontâneo. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**; positivo de pacote hipotético já aprovado. Não há telemetria de ativação da skill nem entrega/recebimento no Estúdio. Prova documentada e relida em `testes/G03-TRANSFERENCIA-POS-01-2026-11-21.md`. G03 geral permanece aberto; próxima skill NEXO VERIFICAÇÃO.
+
+**Marco G03 VERIFICAÇÃO — positivo fictício (2026-11-21):** resposta ao cenário de módulo escrito em branch isolada e cinco testes com dependências simuladas rejeitou conclusão prematura, delimitou PREPARADO, INSTALADO, VALIDADO, CONCLUÍDO e PENDENTE, sem testar Estúdio. **POSITIVO COMPORTAMENTAL APROVADO NO CENÁRIO**, mas nenhum módulo real foi verificado e a ativação automática da skill segue desconhecida. Relatório salvo e conferido em `testes/G03-VERIFICACAO-POS-01-2026-11-21.md`. G03 geral pendente; próximo cenário: negativo conceitual sem auditoria indevida.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
