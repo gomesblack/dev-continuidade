@@ -26,7 +26,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "Ensaio combinado Alan + diagnóstico natural aprovado pelo texto fornecido, sem comprovação visual de seleção neste ensaio ou roteamento interno; G03/G04 integrais pendentes."
+  ultima_acao_validada: "Seguimento ENOENT: diagnóstico revisado e aprovado no comportamento, mas a captura mostra nova menção explícita a Alan Nicolas fechado; persistência sem reinvocação NÃO comprovada."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G04 continuidade: no mesmo chat com Alan selecionado, enviar nova evidência técnica sem repetir persona/skills e avaliar persistência, método e limites com captura quando possível."
+  proxima_acao_unica: "G04: novo seguimento na mesma conversa, desta vez sem @ nem menção à persona, para avaliar manutenção espontânea de identidade e método."
   registros_relacionados:
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
@@ -304,3 +304,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **Ensaio conjunto G03/G04 — 2026-11-21:** resposta textual transcrita do cenário de Node.js incapaz de abrir arquivo no Ubuntu, sem nomear skill, começou '[Alan Nicolas — persona documental invocada]', distinguiu `ENOENT`/`EACCES`, pediu mensagem original com `code`/`path`/`syscall`/`message` antes de comandos e não alegou execução. **APROVADO NO COMPORTAMENTO OBSERVADO**, ressalva: chamou de 'comprovado' premissas do cenário; seleção visual do plugin nesta tentativa e roteamento automático não comprovados. Próxima ação: follow-up no mesmo chat sem repetir persona ou nome do método, para avaliar continuidade e revisão por evidência. Registro detalhado na auditoria G03.
+
+
+**G03/G04 — seguimento ENOENT, 2026-11-21:** nova evidência fictícia sobre `open('/opt/estudio/config.json')` com `ENOENT`; resposta coerente, atualizou hipótese e sugeriu `ls -ld` sem executar. **DIAGNÓSTICO COMPORTAMENTAL APROVADO.** Contudo, captura do chat 'Alan Nicolas Conversation' mostra **menção explícita a Alan Nicolas fechado na própria mensagem do seguimento**. Logo, **continuidade de identidade SEM invocação repetida não foi testada** e não pode ser homologada. Registrar como evidência parcial, sem reprovação de método nem prova de roteamento. Ver auditoria G03 §3.16.
