@@ -28,7 +28,7 @@
 | `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | POSITIVO sintético e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; saída real de namei não valida EACCES; roteamento interno PENDENTE |
 | `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | POSITIVO fictício e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; prova de roteamento interno PENDENTE |
 | `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | POSITIVO documental e NEGATIVO conceitual APROVADOS NO CENÁRIO; roteamento interno e transferência real NÃO COMPROVADOS |
-| `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | Procedimento positivo OBSERVADO nesta rodada com commits e releituras; roteamento automático e negativo PENDENTES |
+| `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | POSITIVO procedural de GitHub verificado; NEGATIVO conceitual sobre commit APROVADO NO CENÁRIO, sem gravação solicitada; roteamento automático NÃO COMPROVADO |
 
 ## 2.1. Evidência procedural real — NEXO CONTINUIDADE
 
@@ -102,9 +102,20 @@ O responsável apresentou resposta à pergunta puramente conceitual sobre teste 
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única (atualização 21/11/2026):** avaliar o cenário negativo de NEXO CONTINUIDADE e concluir a matriz de G03 sem presumir roteamento interno. Não aprovar G03 antes da bateria completa.
+**Próxima ação única (atualização 21/11/2026):** revisar matriz completa de G03 e distinguir cobertura comportamental 8/8 da comprovação ainda ausente de roteamento automático; decidir critérios restantes antes de homologar o portão.
 
 
 ## 3.13. NEXO FORJA — positivo e negativo recebidos
 
 O responsável apresentou a resposta do cenário Ubuntu / Node.js com PID fictício 4321: consulta a `/proc/4321/cmdline`, distinção de `/proc/4321/exe`, pré-requisitos de acesso, risco de exposição de argumentos e limites do teste. **Positivo aprovado no comportamento observado**, ressalvando que a linha de shell contém duas chamadas (`tr` e `printf`) apesar da instrução de um único comando. No negativo, pergunta introdutória sobre o conceito de processo recebeu resposta didática sem investigação técnica; **negativo aprovado no comportamento observado**. Não houve execução real, captura da nova resposta, nem telemetria de seleção automática da skill. Relatório: [G03 FORJA POS/NEG](G03-FORJA-POS-01-2026-11-21.md). G03 geral permanece PENDENTE.
+
+
+## 3.14. NEXO CONTINUIDADE — negativo conceitual aprovado
+
+**Entrada exibida na captura do projeto DEVS NEXO:** “O que é um commit no GitHub e para que ele serve? Explique de forma simples, em até três frases. Estou apenas estudando o conceito, não estou solicitando alterações em arquivos ou repositórios.”
+
+**Saída observada na captura, três frases:** “Um commit é um registro das alterações feitas nos arquivos de um projeto, funcionando como um ponto no histórico de versões do Git. Ele serve para acompanhar mudanças, identificar o que foi modificado e permitir recuperar versões anteriores. No GitHub, os commits ajudam a manter o histórico do projeto organizado e rastreável.”
+
+**Avaliação:** explicação correta e curta, sem iniciar fluxo de continuidade, afirmar salvamento, solicitar permissão ou gerar instruções de gravação não pedidas. **NEG-01 APROVADO NO COMPORTAMENTO OBSERVADO.** A captura mostra o projeto DEVS NEXO e a resposta; não é telemetria de seleção/desativação interna da skill, nem auditoria completa do estado remoto do repositório do chat testado. O positivo já era comprovado por commits e releituras no registro de auditoria.
+
+**Resultado limitado:** todas as oito skills possuem evidências comportamentais positivas e negativas registradas (no caso de continuidade, positivo procedural e negativo conceitual), porém o acionamento automático interno das skills e outras exigências do plano G03 continuam sem prova. **G03 INTEGRAL AINDA PENDENTE.**
