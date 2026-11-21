@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03: revisar cobertura das oito skills, critérios pendentes e evidência de roteamento automático antes de decisão formal sobre o portão."
+  proxima_acao_unica: "G03/G04 ensaio conjunto: novo chat DEVS NEXO com Alan Nicolas selecionado, pedido técnico natural sem citar skills; avaliar resultado e limites de prova."
   registros_relacionados:
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
@@ -298,3 +298,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **Marco G03 CONTINUIDADE NEG-01 — 2026-11-21:** captura no projeto DEVS NEXO comprova pergunta conceitual sobre commit (limite de três frases, sem pedido de alterar repositórios) e resposta com três frases, correta e sem alegação de salvamento. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO.** O positivo procedural de leitura/commit/releitura no GitHub já constava na auditoria. Assim, oito skills têm evidências positivas e negativas nos cenários descritos, mas os logs de seleção automática interna não foram comprovados; **G03 como portão permanece pendente de revisão de requisitos e evidências**. Ver `testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md`.
+
+
+**Revisão crítica G03 — 2026-11-21:** confrontados plano G01–G12, ADR-004 e auditoria 8/8. Cobertura comportamental positiva/negativa observada, mas em vários positivos a própria pergunta cita o método; isso não comprova seleção automática. A bateria histórica de 48 cenários continua sem fonte integral recuperada. G03 integral **PENDENTE**. Próxima amostra discriminante: tarefa natural, sem citar skills, no DEVS NEXO com Alan Nicolas explicitamente selecionado. Ver auditoria G03.
