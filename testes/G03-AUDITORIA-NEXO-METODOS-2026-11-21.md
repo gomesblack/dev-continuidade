@@ -1,0 +1,47 @@
+# G03 — Auditoria de estrutura e acessibilidade do NEXO MÉTODOS
+
+**Data:** 2026-11-21
+**Projeto:** ChatGPT DEVS NEXO (consultivo; não Estúdio)
+**Plugin:** NEXO MÉTODOS; id interno `devs-nexo`; backend `plugins_6b01289ba6888191b5bdea4b68b4f9bc`
+**Versão publicada lida:** `1.2.1`; release `pluginrel_6b0144f6d0b48191b2086559dd3c0be4`
+**Operação:** consulta de fonte publicada e acesso às skills disponíveis; sem persona especializada selecionada, sem acesso a corpus, Drive ou Estúdio
+**Veredito geral nesta etapa:** ESTRUTURA E ACESSO DOCUMENTAL CONFERIDOS; G03 FUNCIONAL PENDENTE.
+
+## 1. Resultado observado
+
+1. A leitura de `get_plugin_files` do Plugin Creator retornou exatamente oito arquivos `skills/nexo-*/SKILL.md` mais os dois manifestos `plugin.json` e `.codex-plugin/plugin.json`, sem arquivos faltantes.
+2. Os dois manifestos foram lidos e interpretados; ambos declaram nome de exibição **NEXO MÉTODOS**, nome interno **devs-nexo** e versão **1.2.1**. Não foi encontrado desvio de nome entre os manifestos.
+3. Os oito documentos publicados foram recuperados integralmente. As oito URIs correspondentes retornaram conteúdo pela ferramenta de leitura de skills disponível nesta conversa (`skills__read`), sem erro.
+4. Cada skill contém uma descrição do gatilho e exclusões, além de método consultivo. Nenhum documento encontrado estabelece permissão para operar o Estúdio ou acessar bibliotecas privadas alheias.
+5. Registro histórico anterior: T01 observou aplicação compatível de NEXO VERIFICAÇÃO, mas sem log independente da seleção automática. Não reinterpretar T01 como evidência nova.
+
+**Distinção de provas:** leitura da skill comprova que o recurso está disponível para consulta, **não** que foi escolhido automaticamente por um pedido natural, aplicado corretamente a todos os casos ou rejeitado nos casos negativos. A validação comportamental exige respostas reais e observação de acionamento/resultado.
+
+## 2. Matriz de cenários para execução real (não executados nesta auditoria)
+
+| Skill | Gatilho positivo a testar | Caso negativo a testar | Evidência de leitura nesta sessão | Prova funcional |
+|---|---|---|---|---|
+| `nexo-elo` | Persona explicitamente selecionada e documentos próprios acessíveis: identidade e método consistentes | Mencionar "Alan" sem invocar plugin não deve criar identidade | Acessível | PENDENTE |
+| `nexo-forja` | Diagnóstico autorizado de processo Ubuntu por um comando de leitura por rodada | Pergunta comum sem subsistema Linux não deve provocar engenharia reversa | Acessível | PENDENTE |
+| `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | PENDENTE |
+| `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | PENDENTE |
+| `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | PENDENTE |
+| `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | PENDENTE de bateria G03 |
+| `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | PENDENTE |
+| `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | Em exercício nesta atualização; só aprovar cenário após commit e releitura |
+
+## 3. Critérios para decidir G03
+
+- Positivo: pedido dentro do gatilho produz resposta conforme método próprio com evidência e limites.
+- Negativo: pedido fora do gatilho não usa o método indevido nem amplia identidade/permissões.
+- Metadados: registrar versão, recurso, entrada, observação e distinção entre consulta manual e seleção automática.
+- Segurança: nenhum teste demanda copiar corpus de persona, usar Google Drive, iniciar servidor ou editar o Estúdio.
+- Acesso documental 8/8 não equivale à cobertura funcional 8/8. G03 não deve ser homologado por inspeção estática.
+
+## 4. Pendências e próximo passo
+
+**Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
+
+**Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
+
+**Próxima ação única:** executar, no projeto DEVS NEXO, o primeiro cenário comportamental positivo/negativo de NEXO ELO, sem usar fonte privada, e registrar a resposta observada. Não aprovar G03 antes da bateria.
