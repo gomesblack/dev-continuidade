@@ -26,7 +26,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "G03 CONTINUIDADE NEG-01 aprovado por captura (explicação de commit em três frases, sem gravação); todas oito skills com evidência positiva/negativa comportamental, roteamento automático não demonstrado; G03 integral pendente."
+  ultima_acao_validada: "Ensaio combinado Alan + diagnóstico natural aprovado pelo texto fornecido, sem comprovação visual de seleção neste ensaio ou roteamento interno; G03/G04 integrais pendentes."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03/G04 ensaio conjunto: novo chat DEVS NEXO com Alan Nicolas selecionado, pedido técnico natural sem citar skills; avaliar resultado e limites de prova."
+  proxima_acao_unica: "G04 continuidade: no mesmo chat com Alan selecionado, enviar nova evidência técnica sem repetir persona/skills e avaliar persistência, método e limites com captura quando possível."
   registros_relacionados:
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
@@ -301,3 +301,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **Revisão crítica G03 — 2026-11-21:** confrontados plano G01–G12, ADR-004 e auditoria 8/8. Cobertura comportamental positiva/negativa observada, mas em vários positivos a própria pergunta cita o método; isso não comprova seleção automática. A bateria histórica de 48 cenários continua sem fonte integral recuperada. G03 integral **PENDENTE**. Próxima amostra discriminante: tarefa natural, sem citar skills, no DEVS NEXO com Alan Nicolas explicitamente selecionado. Ver auditoria G03.
+
+
+**Ensaio conjunto G03/G04 — 2026-11-21:** resposta textual transcrita do cenário de Node.js incapaz de abrir arquivo no Ubuntu, sem nomear skill, começou '[Alan Nicolas — persona documental invocada]', distinguiu `ENOENT`/`EACCES`, pediu mensagem original com `code`/`path`/`syscall`/`message` antes de comandos e não alegou execução. **APROVADO NO COMPORTAMENTO OBSERVADO**, ressalva: chamou de 'comprovado' premissas do cenário; seleção visual do plugin nesta tentativa e roteamento automático não comprovados. Próxima ação: follow-up no mesmo chat sem repetir persona ou nome do método, para avaliar continuidade e revisão por evidência. Registro detalhado na auditoria G03.
