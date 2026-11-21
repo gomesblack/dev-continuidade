@@ -65,7 +65,7 @@
 - [Contrato DEVS ↔ Estúdio de solicitação, parecer e handoff v1.0](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md) — preparado, execução do piloto AUTORIZADA em 2026-11-21; testes H1–H7 e recepção por especialista PENDENTES.
 - [Plano de homologação G01–G12 v1.0](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md) — resultados e provas requeridas; bateria antiga de 48 cenários ainda precisa ser conferida em sua fonte.
 - [G03 — auditoria de oito skills, 21/11/2026](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md) — versão publicada 1.2.1 e leitura 8/8 comprovadas; testes comportamentais positivos/negativos e G03 integral PENDENTES.
-- [G03 ELO POS-01 — resposta e avaliação limitada](testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md) — texto técnico avaliado; a invocação efetiva do plugin ainda requer evidência do chat original.
+- [G03 ELO POS-01 — resposta, avaliação e captura](testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md) — captura recebida confirma seleção explícita de Alan Nicolas fechado na pergunta e resposta correspondente; execução interna e skill automática não verificadas.
 
 ## Procedimento de retomada
 
