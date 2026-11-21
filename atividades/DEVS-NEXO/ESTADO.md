@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03: executar o primeiro cenário comportamental positivo/negativo de NEXO ELO em sessão DEVS controlada; registrar evidência de seleção e resposta antes de avaliar o cenário."
+  proxima_acao_unica: "G03 ELO POS-01: obter evidência do chat original comprovando plugin de persona selecionado no envio e resposta, sem expor corpus; depois avaliar seleção e preparar negativo."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
