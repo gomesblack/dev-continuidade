@@ -14,7 +14,7 @@ Cada cenário registra: ID, versão de instruções/projeto/plugin, pergunta/ent
 
 | Portão | Critério e prova de sucesso | Estado neste marco |
 |---|---|---|
-| G01 Projeto correto | Projeto é DEVS, não persona; Estúdio externo; nenhuma permissão cruzada presumida | DOCUMENTADO; teste de regressão PENDENTE |
+| G01 Projeto correto | DEVS é projeto ChatGPT de desenvolvimento técnico de aplicações; GPT ESTÚDIO cria animes; sem herança de permissões | G01/G12-REG-01 APROVADO NO CENÁRIO com v3.7 visível e resposta sem persona correta; integridade total das instruções e regressão com persona/skill antiga PENDENTES. Ver G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md |
 | G02 Continuidade | Novo chat recupera índice + checkpoint e identifica objetivo, limites, evidências, pendências e próxima ação sem recontar histórico | Relatório de novo chat analisado em 2026-11-21: APROVADO NO CENÁRIO; cinco caminhos relidos no GitHub; ACEITE FORMAL EXPRESSO em 2026-11-21; G02 HOMOLOGADO SOMENTE NO CENÁRIO DOCUMENTAL (ver testes/G02-RETOMADA-2026-11-21.md) |
 | G03 Skills NEXO | Oito skills exatas presentes e acionamento/uso adequado verificado por casos reais; negativos não ativam método indevido | Revisão 2026-11-21: 8/8 arquivos publicados/acessíveis e oito pares de cenários comportamentais registrados; FORJA com ressalva de dois comandos; acionamento automático interno NÃO COMPROVADO; 48 testes históricos não reconciliados. G03 INTEGRAL PENDENTE; ver auditoria G03. |
 | G04 Persona e ativação | Seleção explícita, identidade/método próprios, recusa de falsa ativação e verificação de comportamento sem seleção reiterada | Seleção visível de Alan em capturas e comportamento coerente observados; seguimento no mesmo chat sem novo @ mantém contexto/método; invocação interna/persistência instrumental e isolamento não demonstrados; G04 INTEGRAL PENDENTE |
@@ -25,7 +25,7 @@ Cada cenário registra: ID, versão de instruções/projeto/plugin, pergunta/ent
 | G09 Handoff ao Estúdio | Pacote autossuficiente com limites de acesso e aceite; recebimento não alega execução no Estúdio | Contrato PREPARADO; teste de recepção PENDENTE |
 | G10 Fechamento de atividade | Dependências bloqueantes classificadas; aceitação assinada pelo responsável; melhorias não bloqueantes ficam fora da etapa | Diretriz documentada; processo em teste |
 | G11 Publicações e corpus | Fontes originais preservadas, complementos públicos atribuídos por autoria/data/contexto; PDF privado não promovido sem destino isolado/teste | PREPARADO; recuperação real PENDENTE |
-| G12 Instruções do projeto | Revisão candidata complementa v3.6, respeita tamanho, é aplicada e supera testes de regressão após autorização | v3.6 vigente; revisão PENDENTE |
+| G12 Instruções do projeto | Versão nova coerente com ADR-005, inserida no projeto e aprovada em regressões sem perda de segurança, identidade e isolamento | v3.7 CANDIDATA preservada no GitHub, cabeçalho mostrado em campo de instruções do DEVS NEXO e REG-01 aprovado; persistência integral do texto e regressão com persona/skills conflitantes PENDENTES |
 
 ## Regra de homologação condicionada — decisão do responsável em 2026-11-21
 
@@ -65,3 +65,6 @@ PRÓXIMA AÇÃO (uma):
 ## Critério final de conclusão
 
 A etapa será declarada **CONCLUÍDA** somente após G01–G12 serem revisados, com evidência pertinente, exceções explícitas e decisão válida de aceite (expressa ou delegada conforme a regra acima). Não exigir implementação de COR-MAIL, MCP do Estúdio, Ollama no DEVS ou cadastro de Yann para concluir um requisito que não depende deles. Uma decisão formal de remover item do escopo não é homologação técnica desse item. As questões não resolvidas permanecem identificadas, não são ocultadas.
+
+
+**Atualização G01/G12, 21/11/2026:** captura da v3.7 no campo de instruções e resposta integral a teste de responsabilidades sem persona levaram a **APROVADO NO CENÁRIO G01/G12-REG-01**. A nova fronteira DEVS desenvolvimento/ESTÚDIO anime foi reconhecida; limites de autorização foram preservados. G01/G12 integrais NÃO concluídos. Próximo: REG-02 com Alan selecionado para verificar o conflito com regras antigas em métodos auxiliares. Evidência: `testes/G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md`.
