@@ -11,8 +11,10 @@
 
 ## Configuração proposta do projeto DEVS
 
+- [Instruções DEVS v3.6 para aplicar](configuracao/INSTRUCOES-PROJETO-DEVS-v3.6-PROPOSTA.txt) — 7.669 caracteres / 7.954 bytes; aguardam aplicação nas Configurações do projeto.
+- [Plugin privado DEVS NEXO v1.2](https://chatgpt.com/plugins/plugins_6b01289ba6888191b5bdea4b68b4f9bc) — oito skills, atualizado e conferido; ativação em conversas ainda não validada.
 - [Mapa atual de isolamento de personas](configuracao/MAPA-ISOLAMENTO-PERSONAS-v1.2.md) — substitui classificação geral dos PDFs.
-- Instruções anteriores v3.5 e mapa v1.1: SUPERADOS; configuração corrigida em preparação.
+- Instruções anteriores v3.5 e mapa v1.1: SUPERADOS; NÃO utilizar os PDFs como fontes gerais do DEVS.
 
 ## Bibliotecas documentais
 
