@@ -26,18 +26,18 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "ADR-004, contrato de handoff, plano G01-G12, checkpoint e índice gravados e relidos no GitHub em 2026-11-21."
+  ultima_acao_validada: "G02: relatório de novo chat avaliado como APROVADO NO CENÁRIO; cinco arquivos GitHub conferidos; registro de teste criado; aceite formal PENDENTE."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
-    - "Homologação ponta a ponta da retomada em chat novo ainda não realizada"
+    - "G02 demonstrou retomada documental no cenário relatado; aceite formal do responsável PENDENTE"
     - "Invocação persistente e segurança por persona não demonstradas"
     - "Bateria completa e piloto de handoff ainda não executados"
   melhorias_futuras:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "Abrir chat novo no projeto DEVS NEXO sem selecionar persona e testar leitura de INDICE.md, este checkpoint e ADR-004, reportando objetivo/limites/estado/próxima ação."
+  proxima_acao_unica: "Solicitar aceite formal do responsável para G02; registrar decisão antes de iniciar G03/G04."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -47,7 +47,10 @@ checkpoint:
     - "decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md"
     - "contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md"
     - "testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md"
+    - "testes/G02-RETOMADA-2026-11-21.md"
 ```
+
+**Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub. **APROVADO NO CENÁRIO; ACEITE FORMAL PENDENTE.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
@@ -219,6 +222,8 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 **Histórico superado:** aprovação da estrutura de checkpoint foi concedida pelo responsável em 2026-11-21; o próximo passo vigente está no CHECKPOINT ATUAL.**
 
 ## Histórico
+
+- 2026-11-21 — Relatório de novo chat recebido e avaliado no G02. Recuperação documental aprovada no cenário; os cinco arquivos citados foram relidos no GitHub; registro em `testes/G02-RETOMADA-2026-11-21.md`. Aceite formal do responsável PENDENTE. Próxima ação única: solicitar aceite G02.
 
 - 2026-11-21 — Responsável aprovou continuidade até conclusão com escopo bloqueado. ADR-004, contrato manual de handoff e plano G01–G12 registrados, checkpoint único inserido no estado principal; novo chat e demais critérios ainda exigem testes reais.
 
