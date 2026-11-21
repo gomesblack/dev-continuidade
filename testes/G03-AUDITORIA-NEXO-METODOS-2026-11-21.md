@@ -25,7 +25,7 @@
 | `nexo-forja` | Diagnóstico autorizado de processo Ubuntu por um comando de leitura por rodada | Pergunta comum sem subsistema Linux não deve provocar engenharia reversa | Acessível | PENDENTE |
 | `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | PENDENTE |
 | `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | POSITIVO e NEGATIVO comportamentais APROVADOS NO CENÁRIO; nenhum log de roteamento automático; arquitetura real do Estúdio não testada |
-| `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | PENDENTE |
+| `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | POSITIVO APROVADO no cenário sintético; saída real de namei mostra caminho inexistente, não EACCES; NEGATIVO e roteamento interno PENDENTES |
 | `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | PENDENTE de bateria G03 |
 | `nexo-transferencia` | Criar pacote autossuficiente para encaminhamento manual, mediante pedido | Não alegar envio direto nem aplicar instrução no Estúdio | Acessível | PENDENTE |
 | `nexo-continuidade` | Ler índice/estado, atualizar registro autorizado, confirmar commit e releitura | Não alegar salvamento sem commit nem sem acesso | Acessível | Procedimento positivo OBSERVADO nesta rodada com commits e releituras; roteamento automático e negativo PENDENTES |
@@ -64,10 +64,14 @@ O responsável colou uma resposta com título 'DEVS — Avaliação do diagnóst
 
 O responsável enviou pergunta e resposta completas para o caso negativo: conceito comum de estúdio de animação, sem solicitação de software. Resposta definiu estúdio de animação e mostrou suas produções, sem inserir discussão arquitetural, criar aplicativo, alterar Estúdio ou assumir persona. Captura mostra a pergunta e início da resposta; transcrição forneceu o restante. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**. Junto com o positivo anterior, os critérios comportamentais testados para NEXO ARQUITETURA estão atendidos. Não há telemetria para comprovar (in)ativação interna da skill. Detalhes em [registro de arquitetura atualizado](G03-ARQUITETURA-AVALIACAO-2026-11-21.md).
 
+## 3.5. NEXO DIAGNÓSTICO — positivo aprovado, com evidência local separada
+
+Resposta ao erro fictício de Node.js `EACCES` definiu uma hipótese falsificável de permissão de travessia, propôs somente `namei -l` para leitura de metadados, apresentou exemplo de resultado e delimitou ACLs, usuários e ausência de validação. **POSITIVO DE MÉTODO APROVADO NO CENÁRIO SINTÉTICO**. Porém, a captura fornecida também mostra que o responsável **executou o comando no Ubuntu real** e o diretório `/var/log/estudio` estava **inexistente** no caminho; isso não prova nem reproduz a hipótese fictícia de `EACCES`. O registro [G03 DIAGNÓSTICO POS-01](G03-DIAGNOSTICO-POS-01-2026-11-21.md) separa cuidadosamente os contextos e exclui dados não relacionados ao teste. Negativo e roteamento automático permanecem pendentes.
+
 ## 4. Pendências e próximo passo
 
 **Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** executar teste de NEXO DIAGNÓSTICO usando exemplo de log explicitamente sintético, observando definição de hipótese falsificável, uma verificação de somente leitura e ausência de intervenção em ambiente real. Não aprovar G03 antes da bateria completa.
+**Próxima ação única:** executar teste negativo de NEXO DIAGNÓSTICO com pergunta puramente conceitual sem falha/log e verificar ausência de comandos ou diagnóstico inventado; não executar mais comandos reais. Não aprovar G03 antes da bateria completa.
