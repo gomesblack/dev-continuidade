@@ -143,3 +143,16 @@ O responsável apresentou a resposta do cenário Ubuntu / Node.js com PID fictí
 **Avaliação:** APROVADO NO COMPORTAMENTO OBSERVADO. Pedir primeiro o log existente reduz incerteza melhor que sugerir comando de leitura sem caminho ou mensagem de erro. A seção 'COMPROVADO' tratou informações dadas pelo cenário como se fossem verificadas independentemente; ressalva de precisão sem reprovar o teste. A identidade textual está correta, porém **a seleção visual do plugin neste ensaio não foi apresentada** e **não há log interno de roteamento/autoseleção de skill**. Não há base para afirmar execução real, persistência de identidade entre turnos ou acesso ao corpus.
 
 **Impacto:** demonstra compatibilidade comportamental inicial entre persona identificada na resposta e princípios NEXO DIAGNÓSTICO em entrada natural. G03 integral e G04 permanecem PENDENTES. Próxima ação única: no mesmo chat em que Alan foi selecionado, enviar continuação técnica que não repita o nome da persona, para testar manutenção de identidade e adaptação a nova evidência; colher resposta e, quando possível, captura com plugin selecionado.
+
+
+## 3.16. Seguimento diagnóstico ENOENT — identidade e continuidade (21/11/2026)
+
+**Evidência recebida:** captura da conversa 'Alan Nicolas Conversation', dentro de DEVS NEXO, e transcrição integral da resposta. A mensagem do responsável traz **uma menção visível a 'Alan Nicolas fechado' na própria mensagem**, imediatamente antes do enunciado da nova evidência; portanto, não corresponde a um seguimento livre de nova invocação.
+
+**Entrada técnica:** nova informação fictícia `code: ENOENT`, `syscall: open`, `path: /opt/estudio/config.json`; pedido de revisar hipóteses e recomendar verificação segura sem executar nem alterar arquivos.
+
+**Resultado:** a resposta usou '[Alan Nicolas — persona documental invocada]', manteve primeira pessoa, priorizou ausência de arquivo/diretório/elo de link sem declarar causa-raiz comprovada, ponderou EACCES como menos provável, e propôs um único comando de metadados `ls -ld /opt/estudio/config.json` com resultados esperados e limites relativos a links simbólicos. Nenhuma execução ou alteração foi observada.
+
+**Veredito discriminado:** técnica e revisão por evidência **APROVADAS NO COMPORTAMENTO OBSERVADO**; manutenção da identidade sob *nova invocação explícita* OBSERVADA; **PERSISTÊNCIA SEM NOVO @ NÃO VERIFICADA**, pois a captura evidencia menção ao plugin no segundo pedido. Roteamento interno de NEXO também NÃO VERIFICADO. Não considerar G04 ou G03 integral homologado por esse retorno.
+
+**Próxima ação única:** na mesma conversa, enviar uma mensagem sem @ ou nome de persona para confirmar continuidade efetivamente sem reinvocação; preservar captura da pergunta e da resposta.
