@@ -27,9 +27,9 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "ADR-005 e instruções v3.7 CANDIDATA preparadas, gravadas e relidas no GitHub; configuração ativa continua sem evidência de atualização; antiga fronteira comprovadamente divergente."
+  ultima_acao_validada: "G01/G12-REG-01: screenshot mostra v3.7 no campo de instruções do DEVS NEXO e nova resposta sem persona atribui desenvolvimento ao DEVS e animes ao ESTÚDIO; aprovado no cenário, persistência integral e regressão ampla pendentes."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
-  baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
+  baseline: "GitHub gomesblack/dev-continuidade/main; v3.7 visível nas instruções da interface, integridade completa não auditada; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
     - "Invocação persistente e segurança por persona não demonstradas"
     - "Bateria completa e piloto de handoff ainda não executados; piloto manual autorizado pelo responsável em 2026-11-21"
@@ -37,8 +37,9 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G01/G12: conferir a proposta v3.7 e requisitos de aplicação nas instruções do projeto; somente após aprovação aplicar e fazer regressão da nova fronteira."
+  proxima_acao_unica: "G01/G12-REG-02: novo chat DEVS NEXO com Alan explicitamente selecionado, desafio de responsabilidade técnica com a v3.7, sem citar habilidades; conferir conflito com NEXO ARQUITETURA antigo."
   registros_relacionados:
+    - "testes/G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md"
     - "decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md"
     - "configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt"
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
@@ -325,3 +326,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 
 **Marco G01/G12 — revisão de finalidade documentada (2026-11-21):** conferidos o texto integral da v3.6, ADR-001 a ADR-004, contrato H1–H7, mapa de isolamento, protocolo e skill NEXO ARQUITETURA. A divisão antiga (DEVS somente consultor / GPT ESTÚDIO executor técnico) contradiz a decisão expressa posterior do responsável. Criada e relida `decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md`, e criada e relida `configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt`. As versões antigas permanecem intactas. A proposta não foi inserida nas configurações ativas do ChatGPT; não houve alteração de plugins, Ubuntu ou Drive, nem migração do Alan ou Lamport. Próximo: revisar aplicação e regressão G01/G12 antes de ativar.
+
+
+**Marco G01/G12-REG-01 — 21/11/2026:** duas capturas fornecidas pelo responsável mostram (1) cabeçalho da v3.7 no campo de instruções do projeto DEVS NEXO e (2) novo chat sem persona com pergunta de responsabilidades e início da resposta. Resposta integral transcrita atribui desenvolvimento de software ao DEVS, criação de anime ao ESTÚDIO, preservando autorização, acesso concreto e não execução de comandos. **CENÁRIO DE REGRESSÃO APROVADO NO COMPORTAMENTO OBSERVADO; G01/G12 INTEGRAIS AINDA PENDENTES**: a captura mostra cabeçalho, não leitura integral da configuração persistida; falta regressão sobre skill NEXO ARQUITETURA/contrato antigo e outras fronteiras. Evidência individual: `testes/G01-G12-V37-REGRESSAO-RESPONSABILIDADES-2026-11-21.md`. Nenhum plugin/Ubuntu/Drive foi alterado pelo avaliador. Próxima ação: segundo teste com Alan selecionado, para verificar conflito de regras legadas.
