@@ -1,7 +1,7 @@
 # DEVS NEXO — Estado principal de continuidade
 
 **Registro inicial:** 2026-11-21
-**Estado:** documentação de continuidade em registro; pacote NEXO PREPARADO; plugin NÃO INSTALADO; ativação real NÃO VALIDADA.
+**Estado:** documentação inicial SALVA E RELIDA no GitHub privado; pacote NEXO PREPARADO; plugin NÃO INSTALADO; ativação real NÃO VALIDADA.
 
 ## Objetivo
 
@@ -43,17 +43,17 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 
 ## Pendências
 
-1. Conferir commits e reler os documentos iniciais no GitHub.
-2. Revisar e aprovar o texto final das instruções DEVS v3.2, antes de alterar a configuração atual.
-3. Avaliar instalação privada do plugin de skills NEXO após aprovação.
-4. Executar a bateria real de 48 cenários (positivos, negativos e de conflitos), registrar resultados e corrigir divergências.
-5. Elaborar pacotes consultivos para Alan somente quando houver frente específica autorizada.
+1. Revisar e aprovar o texto final das instruções DEVS v3.2 antes de alterar a configuração atual.
+2. Avaliar instalação privada do plugin de skills NEXO após aprovação.
+3. Executar a bateria real de 48 cenários (positivos, negativos e de conflitos), registrar resultados e corrigir divergências.
+4. Elaborar pacotes consultivos para Alan somente quando houver frente específica autorizada.
 
 ## Próxima ação única
 
-**Verificar a persistência do índice, deste estado e da ADR-001 no GitHub.** Depois da confirmação, revisar as instruções v3.2 propostas antes de qualquer instalação.
+**Revisar as instruções DEVS v3.2 propostas e submetê-las à aprovação do responsável, antes de qualquer instalação ou alteração das configurações.**
 
 ## Histórico
 
 - 2026-11-21 — Pacote inicial de continuidade preparado sem gravação remota.
-- 2026-11-21 — Repositório privado criado pelo responsável e acesso de leitura/gravação confirmado pelo conector; registro inicial submetido à verificação.
+- 2026-11-21 — Repositório privado criado pelo responsável e acesso de leitura/gravação confirmado pelo conector.
+- 2026-11-21 — `INDICE.md`, este estado e a ADR-001 gravados no repositório privado e relidos pelo conector; conteúdo conferido. Nenhum arquivo do Estúdio alterado.
