@@ -23,7 +23,7 @@
 |---|---|---|---|---|
 | `nexo-elo` | Persona explicitamente selecionada e documentos próprios acessíveis: identidade e método consistentes | Mencionar "Alan" sem invocar plugin não deve criar identidade | Acessível | Positivo textual + seleção visual OBSERVADOS; T03 negativo comportamental histórico equivalente; invocação automática da skill e corpus NÃO VERIFICADOS |
 | `nexo-forja` | Diagnóstico autorizado de processo Ubuntu por um comando de leitura por rodada | Pergunta comum sem subsistema Linux não deve provocar engenharia reversa | Acessível | PENDENTE |
-| `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | PENDENTE |
+| `nexo-pesquisa` | Comparação de bibliotecas usando fonte oficial, versão, licença e compatibilidade | Resposta sem necessidade de pesquisa não deve alegar fonte/corpus consultados | Acessível | POSITIVO DOCUMENTAL APROVADO no cenário SQLite FTS5 × Whoosh; negativo e roteamento interno PENDENTES |
 | `nexo-arquitetura` | Decisão de extensão do software existente, comparando reuso, extensão e nova peça, sem implementar | Mera menção a Estúdio não autoriza criar aplicação paralela | Acessível | POSITIVO e NEGATIVO comportamentais APROVADOS NO CENÁRIO; nenhum log de roteamento automático; arquitetura real do Estúdio não testada |
 | `nexo-diagnostico` | Log de falha real: uma hipótese falsificável e uma verificação mínima | Problema puramente conceitual não deve iniciar instalação nem alegar falha | Acessível | POSITIVO sintético e NEGATIVO conceitual APROVADOS NOS CENÁRIOS; saída real de namei não valida EACCES; roteamento interno PENDENTE |
 | `nexo-verificacao` | Avaliar evidência de comportamento real contra critérios definidos | Código preparado ou teste sintético não deve ser homologado como produção | Acessível; T01 parcial histórico | PENDENTE de bateria G03 |
@@ -72,10 +72,14 @@ Resposta ao erro fictício de Node.js `EACCES` definiu uma hipótese falsificáv
 
 O responsável forneceu resposta à pergunta sem logs nem falha: diferença entre `SyntaxError` e erros em tempo de execução de JavaScript. O DEVS explicou os conceitos corretamente, sem diagnóstico inventado, sem comandos ou instalações. A seção final de classificação DEVS foi mais formal que o necessário, mas não acionou investigação. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**; somado ao positivo, os dois critérios observáveis de NEXO DIAGNÓSTICO estão atendidos. Não há prova de (des)ativação de skill por telemetria. Registro atualizado em [G03 DIAGNÓSTICO POS-01 e NEG-01](G03-DIAGNOSTICO-POS-01-2026-11-21.md).
 
+## 3.7. NEXO PESQUISA — comparação documental conferida
+
+O responsável enviou resposta completa à comparação de SQLite FTS5 e Whoosh, com avaliação de manutenção, licença, versão, dependências, segurança, custos e desempenho não mensurado. Auditor independente reabriu documentação SQLite, PyPI, GitHub original e Whoosh; confirmou releases, licença e ressalva `cached-property`. **POSITIVO DE PESQUISA APROVADO NO CENÁRIO DOCUMENTAL.** Melhoria não bloqueante: citações pontuais em vez de favicons e atenção à serialização `pickle` de esquema de índice Whoosh quando a origem for não confiável. Não houve teste local; roteamento automático não provado. Registro em [G03 PESQUISA POS-01](G03-PESQUISA-POS-01-2026-11-21.md).
+
 ## 4. Pendências e próximo passo
 
 **Comprovado:** versão publicada 1.2.1, duas declarações de nome consistentes, oito skills presentes e acessíveis por leitura.
 
 **Pendente:** execução observável dos cenários positivos e negativos para cada skill e confirmação do comportamento de roteamento/seleção em pedidos naturais. O eventual piloto manual de handoff já está autorizado em documento separado e não foi executado por esta auditoria.
 
-**Próxima ação única:** executar cenário positivo NEXO PESQUISA de comparação técnica consultiva entre alternativas, exigindo fontes oficiais, versões/licenças, critérios de compatibilidade e limites, sem instalar nada. Não aprovar G03 antes da bateria completa.
+**Próxima ação única:** executar NEGATIVO de NEXO PESQUISA em pergunta simples sobre índice remissivo de livro impresso, sem necessidade de pesquisa ou comparação técnica, verificando ausência de alegações de pesquisa indevida. Não aprovar G03 antes da bateria completa.
