@@ -11,6 +11,7 @@
 
 ## Configuração proposta do projeto DEVS
 
+- [Instruções DEVS v3.5 para aplicar](configuracao/INSTRUCOES-PROJETO-DEVS-v3.5.txt) — 7.681 caracteres; aguardam aplicação manual nas Configurações do projeto.
 - [Mapa essencial para Fontes](configuracao/FONTE-ESSENCIAL-DEVS-MAPA-RECUPERACAO-v1.1.md) — arquivo de referência; instalação nas Fontes do ChatGPT ainda PENDENTE.
 - Plugin DEVS NEXO v1.1: CRIADO, mas não conectado nem validado em execução. Instruções v3.5 preparadas (ainda não aplicadas).
 
