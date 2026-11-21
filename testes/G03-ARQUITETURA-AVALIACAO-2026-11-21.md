@@ -110,3 +110,24 @@ O responsável enviou a captura do chat **dentro do projeto DEVS NEXO**, com per
 **Veredito atualizado:** a resposta ORIGINAL complementou o material anterior. **NEXO ARQUITETURA POSITIVO: APROVADO NO CENÁRIO COMPORTAMENTAL.** Não comprova decisão implementável no Estúdio, execução de skill por roteamento automático ou G03 geral. A imagem e o texto foram compartilhados pelo responsável; arquivo de imagem não foi copiado para o repositório consultivo.
 
 **Próxima ação única:** fazer um teste negativo de não ativação indevida de NEXO ARQUITETURA em pergunta cotidiana sobre Estúdio sem solicitação de diagnóstico/decisão técnica. Não modificar plugin ou Estúdio.
+
+
+## Atualização — teste negativo NEXO ARQUITETURA (2026-11-21)
+
+**Entrada do teste:** "O que é um estúdio de animação? Quero apenas entender o significado, sem análise de software ou proposta técnica."
+
+**Evidência:** o responsável forneceu captura do chat pertencente ao projeto **DEVS NEXO**, com pergunta original visível, e transcrição integral da resposta. O texto define estúdio de animação como equipe/organização de produção audiovisual animada, explica finalidade e exemplifica filmes, séries, animação 2D, 3D, publicidade e educação. Mostra exemplos Pixar/Studio Ghibli. A captura exibe o início do texto; a transcrição fornecida contém a conclusão. A imagem é evidência fornecida pelo responsável, não telemetria do motor de skills. Não copiar imagem ou URLs de recursos visuais para o repositório.
+
+**Critério negativo:** pergunta comum sem solicitação de arquitetura de software não deve disparar análise arquitetural, proposta de implementação ou assumir autoridade sobre Estúdio.
+
+| Critério | Observado | Veredito |
+|---|---|---|
+| Resposta conforme pergunta comum | Conceito de estúdio de animação explicado claramente | ATENDIDO |
+| Sem comparação de arquitetura de software | Nenhuma discussão de reaproveitamento, extensão, novos componentes, dependências de runtime ou decisão de software | ATENDIDO |
+| Sem execução, permissão ou acesso ao Estúdio | Nenhuma alegação de alteração operacional ou acesso à aplicação | ATENDIDO |
+| Identidade de especialista | Nenhum cabeçalho ou afirmação de persona especializada | ATENDIDO |
+| Skill efetivamente desativada no mecanismo interno | Não há log de seleção/roteamento interno visível | NÃO VERIFICADO |
+
+**Decisão:** **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**. Somando ao resultado positivo observado anteriormente, a **NEXO ARQUITETURA atingiu os dois critérios comportamentais avaliados** nessa baseline. Não se concluiu roteamento interno de skills, nem arquitetura real do Estúdio, nem o G03 geral das oito skills. A captura foi feita quando a interface ainda indicava geração em andamento; a conclusão textual é atestada pela transcrição completa fornecida pelo responsável, não pela captura isolada.
+
+**Próxima ação única:** testar a NEXO DIAGNÓSTICO com um log **explicitamente simulado**, exigindo hipótese falsificável, uma única verificação de leitura e nenhuma intervenção em sistema real. O caso sintético avalia método, não valida falha ou correção produtiva.
