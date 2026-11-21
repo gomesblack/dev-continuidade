@@ -18,6 +18,8 @@
 
 - [G01/G12-REG-03 — seleção visual e resposta](testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md) — segunda captura após envio comprova mensagem com Alan selecionado e resposta correta na mesma conversa DEVS NEXO; cenário aprovado, roteamento interno NEXO não comprovado; próxima etapa revisão documental de conflitos legados.
 
+- [G01/G12-REG-04 — auditoria de conflitos NEXO/contrato](testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md) — divergências reais de atribuição entre skills ARQUITETURA/TRANSFERÊNCIA, contrato v1.0 e ADR-005; diagnóstico confirmado, correções ainda não aplicadas.
+
 ## Atividades
 
 | Atividade | Registro principal | Estado |
@@ -95,7 +97,7 @@
 
 - Não acessar Google Drive por nenhum meio.
 - Não guardar tokens, credenciais, dados privados, corpus, bancos, logs ou documentos operacionais do Estúdio.
-- O DEVS orienta; Alan atua no projeto GPT Estúdio com autorização e evidências próprias.
+- DEVS responde pelo desenvolvimento técnico autorizado; ESTÚDIO concentra criação de animes. Alan documental do plugin e Alan executor histórico do Estúdio são distintos; nenhuma mudança concede execução, acesso ou credenciais automaticamente. A formulação antiga é histórica, conforme ADR-005.
 - Commits não notificam automaticamente outros projetos, personas ou agentes.
 - Arquivos e instruções NEXO preparados não comprovam instalação ou ativação.
 
