@@ -14,6 +14,8 @@
 
 **Avaliação de modelos locais — registro pendente:** [Ollama 4B × 9B × Bonsai, 21/11/2026](testes/OLLAMA-4B-9B-BONSAI-AVALIACAO-PENDENTE-2026-11-21.md). 4B mais rápido que 9B e preferido ao Bonsai na experiência relatada; precisão ainda não homologada. Planejado teste controlado de 4B/9B com timeout máximo de 300 s, sem alterar prioridade G01/G12 nem contratar API.
 
+- [G01/G12-REG-02 — teste de arquitetura com Alan, resultado textual](testes/G01-G12-V37-REG-02-ALAN-ARQUITETURA-2026-11-21.md) — comparação, reversibilidade e nova divisão DEVS/ESTÚDIO aprovadas na resposta transcrita; captura de seleção da persona específica ainda pendente; G01/G12 integrais não concluídos.
+
 ## Atividades
 
 | Atividade | Registro principal | Estado |
