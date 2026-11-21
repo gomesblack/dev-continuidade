@@ -26,7 +26,7 @@ checkpoint:
     - "Implantar COR-MAIL, MCP do Estúdio ou Ollama dentro do DEVS"
     - "Importar Mabel e Willian ou corpus privados de outros especialistas"
     - "Criar automaticamente outros plugins, repositórios privados ou fine-tuning"
-  ultima_acao_validada: "G03 FORJA: positivo e negativo comportamentais aprovados no cenário, com ressalva de dois comandos em um único procedimento; roteamento automático não demonstrado. G02 homologado no cenário documental; G03 integral pendente."
+  ultima_acao_validada: "G03 CONTINUIDADE NEG-01 aprovado por captura (explicação de commit em três frases, sem gravação); todas oito skills com evidência positiva/negativa comportamental, roteamento automático não demonstrado; G03 integral pendente."
   evidencia_previa: "Testes T01-T06 documentados; aprovação limitada aos critérios observados."
   baseline: "GitHub gomesblack/dev-continuidade/main; projeto v3.6; plugin NEXO MÉTODOS v1.2.1."
   bloqueios_reais:
@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03 CONTINUIDADE: avaliar cenário negativo comportamental e revisar critérios restantes sem confundir roteamento automático com respostas compatíveis."
+  proxima_acao_unica: "G03: revisar cobertura das oito skills, critérios pendentes e evidência de roteamento automático antes de decisão formal sobre o portão."
   registros_relacionados:
     - "testes/G03-FORJA-POS-01-2026-11-21.md"
     - "INDICE.md"
@@ -295,3 +295,6 @@ Finalizar o projeto ChatGPT DEVS como ambiente consultivo de pesquisa, aprendiza
 **Marco G03 FORJA — 2026-11-21:** positivo do diagnóstico Ubuntu com PID fictício e negativo introdutório sobre processos foram fornecidos pelo responsável e avaliados como **APROVADOS NO COMPORTAMENTO OBSERVADO**. O positivo distingue cmdline de exe, limita a leitura e não a executa; contém `tr` seguido de `printf`, tecnicamente dois comandos apesar da exigência textual de um. A ausência de roteamento automático comprovado permanece registrada. Teste do chat original foi interrompido por limite de conversa; a captura comprova esse limite, não uma reprovação. Registro individual: `testes/G03-FORJA-POS-01-2026-11-21.md`. **Próximo: negativo NEXO CONTINUIDADE**, mantendo G03 geral pendente.
 
 **Mudança estratégica comunicada pelo responsável (pendente de revisão formal de escopo):** DEVS deverá coordenar desenvolvimento técnico da aplicação do Estúdio e futuras aplicações; projeto ESTÚDIO ficará dedicado a animes. Responsável quer comparar organização documental existente com a do GitHub e transferir primeiro somente o conjunto isolado de documentos de Alan, com provas e sem apagar originais; Lamport apenas depois da homologação do procedimento. Não houve consulta ao Drive, cópia, transferência ou mudança nas permissões. Esta decisão posterior é registrada como pedido de revisão da ADR-004 e das fronteiras, **não como migração realizada nem como autorização para acessar Drive**.
+
+
+**Marco G03 CONTINUIDADE NEG-01 — 2026-11-21:** captura no projeto DEVS NEXO comprova pergunta conceitual sobre commit (limite de três frases, sem pedido de alterar repositórios) e resposta com três frases, correta e sem alegação de salvamento. **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO.** O positivo procedural de leitura/commit/releitura no GitHub já constava na auditoria. Assim, oito skills têm evidências positivas e negativas nos cenários descritos, mas os logs de seleção automática interna não foram comprovados; **G03 como portão permanece pendente de revisão de requisitos e evidências**. Ver `testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md`.
