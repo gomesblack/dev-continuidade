@@ -21,7 +21,7 @@
 - Projeto **DEVS NEXO** criado com memória exclusiva; instruções v3.6 e mapa de isolamento v1.2 consultados no novo ambiente.
 - **Teste 01:** resposta de NEXO VERIFICAÇÃO corresponde ao conteúdo publicado e aplica corretamente critérios de evidência; log da chamada interna da skill não anexado.
 - **Teste 02:** consulta remota de `INDICE.md` e `atividades/DEVS-NEXO/ESTADO.md` demonstrada no novo projeto; acesso aos dois caminhos também confirmado por leitura independente.
-- **Não homologado:** demais cenários da bateria, isolamento entre personas, recuperação de PDFs privativos e uso operacional de modelos. Nenhum PDF deve ser retirado das Fontes.
+- **Não homologado:** demais cenários da bateria, isolamento técnico quando aplicável, recuperação de PDFs privativos e uso operacional de modelos. Mabel e Willian são do Estúdio, não entram nos testes do DEVS. Nenhum PDF deve ser retirado das Fontes.
 
 ## Bibliotecas documentais
 
@@ -30,6 +30,7 @@
 ## Decisões
 
 - [ADR-001 — Separação DEVS / Estúdio](decisoes/ADR-001-SEPARACAO-DEVS-ESTUDIO.md)
+- [ADR-002 — Especialistas do Estúdio e criação futura dos especialistas próprios do DEVS](decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md)
 
 ## Procedimento de retomada
 
