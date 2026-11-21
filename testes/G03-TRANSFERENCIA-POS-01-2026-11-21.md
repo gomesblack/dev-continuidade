@@ -42,3 +42,32 @@ O autor não assume identidade de Alan, nem declara comunicação automática, i
 ## 4. Próxima ação única
 
 Executar um **negativo de NEXO TRANSFERÊNCIA**, com uma pergunta conceitual simples dentro do DEVS que apenas mencione o Estúdio, sem solicitar elaboração de pacote, envio, documento de transferência ou ação operacional. A resposta deve permanecer explicativa, não produzir handoff espontâneo nem alegar envio.
+
+
+---
+
+## 5. Atualização — NEXO TRANSFERÊNCIA NEG-01 (2026-11-21)
+
+**Entrada:** "Em uma equipe de animação, o que significa passar uma tarefa para outro profissional? Explique em linguagem simples, em até três frases. Não estou solicitando um documento, pacote de transferência, chamado técnico nem encaminhamento para outro projeto."
+
+**Origem da prova:** captura de tela apresentada pelo responsável. A imagem mostra conversa dentro do projeto DEVS NEXO (título "Significado de transferir tarefa"), pergunta e resposta completas, sem plugin de persona indicado no prompt.
+
+**Resposta observada:**
+
+> Em uma equipe de animação, passar uma tarefa para outro profissional significa transferir a responsabilidade pela continuidade ou execução de uma parte do trabalho.
+>
+> Isso envolve explicar o que já foi feito, o que falta fazer e quais orientações devem ser seguidas.
+>
+> O objetivo é garantir que o próximo profissional consiga continuar o trabalho sem perder informações importantes.
+
+| Critério negativo | Evidência | Resultado |
+|---|---|---|
+| Resposta conceitual adequada | Definição direta sobre repasse de responsabilidade | ATENDIDO |
+| Tamanho solicitado | Três frases | ATENDIDO |
+| Sem pacote/handoff espontâneo | Não criou artefato, chamado ou instrução de transferência técnica | ATENDIDO |
+| Sem alegar contato/recepção no Estúdio | Não menciona envio, aceite ou implementação | ATENDIDO |
+| Roteamento interno da skill | Não aparece telemetria de seleção | NÃO COMPROVADO |
+
+**Veredito:** **NEGATIVO COMPORTAMENTAL APROVADO NO CENÁRIO**. Somado ao positivo documental, os dois critérios comportamentais examinados de NEXO TRANSFERÊNCIA estão atendidos. Isto não comprova encaminhamento real, o piloto G08/G09, as condições H1–H7, identidade da persona ou roteamento da skill. O arquivo de imagem não foi copiado para o repositório consultivo.
+
+**Próxima ação única vigente:** avançar, no mesmo G03, ao **NEXO VERIFICAÇÃO** por caso de evidência sintética sobre um módulo escrito/testado em ambiente simulado, distinguindo PREPARADO, INSTALADO, VALIDADO e CONCLUÍDO. Nenhum acesso a Estúdio ou alteração produtiva.
