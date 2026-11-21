@@ -106,3 +106,6 @@ O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da apl
 
 
 **Seguimento G03/G04 ENOENT, 21/11/2026:** resposta técnica aprovada em novo cenário; a captura evidencia menção explícita ao plugin Alan Nicolas fechado no segundo pedido, portanto **não comprovou persistência sem reinvocação**. Próximo: novo seguimento sem @, na mesma conversa. Ver [auditoria G03 §3.16](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
+
+
+**G04 — seguimento sem reinvocação (21/11/2026):** captura e transcrição mostram continuidade do método e do contexto de erro `ENOENT` no mesmo chat DEVS NEXO **sem nova menção a plugin**. Comportamento aprovado; persistência técnica da seleção do plugin e roteamento NEXO não comprovados. Registro na [auditoria G03 §3.17](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md).
