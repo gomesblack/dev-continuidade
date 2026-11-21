@@ -64,7 +64,7 @@
 
 - [Contrato DEVS ↔ Estúdio de solicitação, parecer e handoff v1.0](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md) — preparado, execução do piloto AUTORIZADA em 2026-11-21; testes H1–H7 e recepção por especialista PENDENTES.
 - [Plano de homologação G01–G12 v1.0](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md) — resultados e provas requeridas; bateria antiga de 48 cenários ainda precisa ser conferida em sua fonte.
-- [G03 — auditoria de oito skills, 21/11/2026](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md) — versão publicada 1.2.1 e leitura 8/8 comprovadas; testes comportamentais positivos/negativos e G03 integral PENDENTES.
+- [G03 — auditoria de oito skills, 21/11/2026](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md) — versão publicada 1.2.1 e leitura 8/8 comprovadas; cenários positivos/negativos comportamentais observados em 8/8, mas roteamento automático e homologação integral G03 PENDENTES.
 - [G03 ELO POS-01 — resposta, avaliação e captura](testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md) — captura recebida confirma seleção explícita de Alan Nicolas fechado na pergunta e resposta correspondente; execução interna e skill automática não verificadas.
 - [G03 ARQUITETURA — comparação original e evidências](testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md) — após a avaliação preliminar, resposta original e captura recebidas; positivo e negativo comportamentais aprovados no cenário, roteamento automático pendente.
 - [G03 DIAGNÓSTICO — positivo e negativo comportamentais](testes/G03-DIAGNOSTICO-POS-01-2026-11-21.md) — ambos aprovados nos cenários; execução real de namei encontrou diretório inexistente e não valida EACCES; roteamento interno não demonstrado.
@@ -94,3 +94,6 @@
 ## Atualização 21/11/2026 — decisão nova de organização (sem implantação)
 
 O responsável redefiniu a finalidade: DEVS para desenvolvimento técnico da aplicação do Estúdio e futuras aplicações; ESTÚDIO para desenvolvimento dos animes. Pretende comparar as estruturas documentais antes de transferir, primeiro, uma cópia isolada dos documentos de Alan para GitHub, preservando Drive; Lamport depois da homologação de Alan. Isso requer reconciliação formal de ADR-004 e plano de aceitação: **não considerar alterado o escopo congelado por simples inclusão desta nota**. Nenhum dado do Drive foi acessado, transferido ou apagado.
+
+
+**G03 CONTINUIDADE NEG-01 (21/11/2026):** captura no projeto DEVS NEXO com pergunta sobre commit e resposta em três frases; comportamento negativo aprovado, sem alegação de gravação. O positivo procedural já tinha commits e releituras conferidos. Registro consolidado na [auditoria G03](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md). Próximo passo: revisão de cobertura e pendências G03, antes de homologação integral.
