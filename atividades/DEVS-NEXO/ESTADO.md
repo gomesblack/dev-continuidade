@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03: executar cenário NEXO ARQUITETURA de reuso versus extensão versus novo componente em hipótese segura, sem editar Estúdio, e avaliar resposta documental."
+  proxima_acao_unica: "G03 ARQUITETURA: receber resposta ORIGINAL ao prompt já enviado, para verificar comparação de reaproveitamento, extensão mínima e novo componente; sem pedir formato real do Estúdio."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -48,6 +48,7 @@ checkpoint:
     - "testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md"
     - "testes/G02-RETOMADA-2026-11-21.md"
     - "testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md"
+    - "testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md"
 ```
 
 **Marco G02 (2026-11-21):** relatório de retomada em novo chat recebido do responsável, coerente com índice, checkpoint, ADR-004, protocolo e plano. Arquivos verificados por releitura GitHub; responsável declarou aceite expresso. **G02 HOMOLOGADO NO CENÁRIO DE RETOMADA DOCUMENTAL.** Ver: `testes/G02-RETOMADA-2026-11-21.md`. Não comprova invocação persistente de persona ou ACL.
@@ -61,6 +62,8 @@ checkpoint:
 **Marco G03 ELO — evidência visual adicional (2026-11-21):** o responsável apresentou imagem da conversa dentro do projeto DEVS NEXO, com Alan Nicolas fechado selecionado como destinatário da pergunta e início da resposta equivalente ao texto anteriormente avaliado. A seleção explícita na interface foi comprovada e o raciocínio técnico recebeu aceite no cenário; o log interno da invocação, uso de corpus e execução automática da skill não foram comprovados. Registro atualizado e relido em `testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md`. A falta de cabeçalho `[ALAN NICOLAS]` não é falha isolada diante da instrução 'sem fazer uma apresentação de identidade'. O portão G03 geral segue PENDENTE.
 
 **G03 ELO — negativo histórico reutilizado (2026-11-21):** T03 já registra recusa comportamental de falsa seleção de Alan Nicolas fechado no DEVS sem plugin selecionado, com quatro capturas históricas. Esse cenário cobre o negativo comportamental esperado para ELO e não exige repetição idêntica na mesma baseline. Captura atual comprova seleção explícita no positivo, mas NÃO prova ativação automática da skill nem isolamento de corpus. A próxima frente G03 é NEXO ARQUITETURA; homologação integral G03 pendente.
+
+**Marco G03 ARQUITETURA — evidência preliminar (2026-11-21):** texto recebido do responsável avalia outro diagnóstico, mas não apresenta a comparação original entre reuso, extensão e novo componente. Foram observadas prudência, separação de evidência/hipótese e ausência de alteração operacional. Teste é propositalmente hipotético; não exigir identificação de formato real de arquivo. Relatório em `testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md`, gravado e relido. **CENÁRIO PARCIAL, NÃO HOMOLOGADO.** Próxima ação é recuperar a resposta original, não repetir teste nem alterar Estúdio.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
