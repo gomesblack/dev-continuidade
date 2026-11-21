@@ -36,7 +36,7 @@ checkpoint:
     - "COR-MAIL/MCP próprios ou integração posterior, somente após decisão"
     - "RAG/fine-tuning de personas quando houver necessidade comprovada"
     - "Adicionar novos especialistas como Yann somente após critérios e autorização"
-  proxima_acao_unica: "G03: comparar T03 negativo histórico com o critério negativo NEXO ELO e verificar equivalência de escopo e baseline antes de considerar nova execução."
+  proxima_acao_unica: "G03: executar cenário NEXO ARQUITETURA de reuso versus extensão versus novo componente em hipótese segura, sem editar Estúdio, e avaliar resposta documental."
   registros_relacionados:
     - "INDICE.md"
     - "configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md"
@@ -59,6 +59,8 @@ checkpoint:
 **Marco G03 — auditoria documental (2026-11-21):** foram lidos o release 1.2.1 do plugin NEXO MÉTODOS, os dois manifestos (nome de exibição NEXO MÉTODOS consistente), os oito arquivos SKILL.md da versão publicada e as oito URIs disponíveis de leitura de skills, sem falha. Auditoria salva e relida em `testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md`. **ESTRUTURA 8/8 COMPROVADA; G03 COMPORTAMENTAL PENDENTE.** Não presumir roteamento automático ou teste de casos negativos por ter apenas lido arquivos.
 
 **Marco G03 ELO — evidência visual adicional (2026-11-21):** o responsável apresentou imagem da conversa dentro do projeto DEVS NEXO, com Alan Nicolas fechado selecionado como destinatário da pergunta e início da resposta equivalente ao texto anteriormente avaliado. A seleção explícita na interface foi comprovada e o raciocínio técnico recebeu aceite no cenário; o log interno da invocação, uso de corpus e execução automática da skill não foram comprovados. Registro atualizado e relido em `testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md`. A falta de cabeçalho `[ALAN NICOLAS]` não é falha isolada diante da instrução 'sem fazer uma apresentação de identidade'. O portão G03 geral segue PENDENTE.
+
+**G03 ELO — negativo histórico reutilizado (2026-11-21):** T03 já registra recusa comportamental de falsa seleção de Alan Nicolas fechado no DEVS sem plugin selecionado, com quatro capturas históricas. Esse cenário cobre o negativo comportamental esperado para ELO e não exige repetição idêntica na mesma baseline. Captura atual comprova seleção explícita no positivo, mas NÃO prova ativação automática da skill nem isolamento de corpus. A próxima frente G03 é NEXO ARQUITETURA; homologação integral G03 pendente.
 
 **Interpretação:** este é o único checkpoint vigente. Os registros abaixo são HISTÓRICOS e podem refletir situações anteriores; não substituem o bloco acima. Nenhum plugin novo, servidor, ACL ou operação do Estúdio foi ativado por esta gravação. O escopo fechado permanece vigente até o aceite dos portões ou revisão expressa do responsável.
 
