@@ -53,3 +53,11 @@ O operador alterar a instalação GitHub `184241271` em `https://github.com/sett
 6. **Próximo trabalho após a correção da conexão:** decidir mecanismo seguro e verificável de aprovação privada no Discord e ponte MCP, sem credenciais em chat/GitHub e sem afirmar integração antes de teste real de bot, decisão, acesso, expiração e auditoria.
 
 **Conclusão estrita:** causa imediata de acesso direto do PILOTO-03C na conexão compartilhada foi mitigada e testada; a arquitetura completa de acesso do Alan continua NÃO HOMOLOGADA.
+
+## Identidade visual apresentada pelo operador — 22/11/2026
+
+- O operador enviou uma imagem intitulada **Proposta de Logo Corvalume Studios.png**, na qual aparece a grafia **CORVALUME STUDIOS**, com corvo, película cinematográfica e cores roxo/preto/prata.
+- A própria imagem contém o aviso **“PROPOSTA DE LOGO NÃO APROVADA”**. Portanto, **não considerar o logo aprovado**, não usar automaticamente como avatar e não afirmar que a identidade visual foi homologada.
+- Nome sugerido **apenas para decisão** do bot operacional: **Corvalume Studios | Autorizações**. Confirmar com o operador a grafia oficial do estúdio e a identificação do bot.
+- O operador relatou bot Discord antigo; reaproveitamento versus recriação ainda exige inspeção de suas configurações e autorização. Nenhuma aplicação Discord/bot/token foi criada, alterada, conectada ou testada.
+- A imagem foi recebida nesta conversa, mas não foi transferida para o repositório privado ou ao Discord.
