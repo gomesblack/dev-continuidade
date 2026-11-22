@@ -6,6 +6,10 @@
 
 **Regra de retomada:** não repetir auditorias históricas de rotina; verificar somente mudanças ou critérios ainda não comprovados. A arquitetura visual dos ambientes é tema separado e não é fixada por esse checkpoint. Preserve registros originais, não crie repositórios nem altere código/serviços sem autorização.
 
+## PROPOSTA SEPARADA — fluxo Alan / Lamport / Yann LeCun (22/11/2026)
+
+[**Proposta v0.1 — três especialistas, áreas isoladas, COR-MAIL privado e compartilhado, GitHub por Corvo, sessões numeradas e encaminhamento manual entre chats**](propostas/PROPOSTA-ORQUESTRACAO-ALAN-LAMPORT-YANN-CORMAIL-CORVO-v0.1-2026-11-22.md). **Estado: PROPOSTA PARA AVALIAÇÃO, NÃO IMPLEMENTADA/NÃO HOMOLOGADA.** Corrige a grafia do terceiro especialista para **Yann LeCun** e preserva Alan Nicolas e Lamport. O Alan do DEVS pode estudar este documento como subsídio; nenhuma leitura notifica ou ativa automaticamente uma persona. **O checkpoint técnico auditado e a arquitetura-base v1.0 permanecem separados e inalterados.**
+
 ## Arquitetura-base registrada — ambientes dos especialistas e COR-MAIL (22/11/2026)
 
 [Desenho v1.0 — espaço individual, caixa compartilhada NEXO DEVS, COR-MAIL e Corvo](arquitetura/ARQUITETURA-ESPACO-ESPECIALISTA-COR-MAIL-v1.0.md). **Estado: desenho registrado, não implantado.** O COR-MAIL é serviço único, com caixas privadas e compartilhadas por atividade; os repositórios privados de cada especialista permanecem separados. Revisões de arquitetura exigem decisão expressa do responsável e nova versão/ADR. Não substitui o checkpoint operativo do PILOTO-03C nem autoriza mudanças no Estúdio.
