@@ -10,6 +10,10 @@
 
 A regra deve orientar **todas as aplicações futuras** conduzidas pelo DEVS, incluindo o Corvo Guardião e futuras integrações com o Estúdio; jamais usar a política para mover ou apagar dados do Estúdio sem diagnóstico e autorização própria.
 
+## Fechamento de cada download solicitado pelo DEVS
+
+Para cada arquivo que o DEVS pedir ao operador que baixe, informar o destino definitivo ao entregar o download. Instalar ou organizar o conteúdo nesse destino, conferir sua integridade e homologar o comportamento previsto. Após a homologação, concluir a mesma atividade excluindo a cópia temporária exata de Downloads. O operador já autorizou essa exclusão pontual. Conferir o caminho e a identidade do temporário antes de excluir e verificar depois que o temporário saiu e o conteúdo definitivo continua íntegro. Para ZIPs, conferir o pacote de origem e os arquivos instalados correspondentes. Enquanto faltar comprovação, manter a limpeza como PENDENTE. No Ubuntu do operador, conduzir a execução por terminal e conferir a saída.
+
 ## Procedimento obrigatório, por artefato
 
 1. **Classificar o arquivo antes de agir**: temporário recebido, fonte necessária, teste em avaliação, teste reprovado/descartado, aprovado/validado, produção, corpus ou backup. Arquivo apenas PREPARADO não é VALIDADO; não confundir teste sintético com validação real.
