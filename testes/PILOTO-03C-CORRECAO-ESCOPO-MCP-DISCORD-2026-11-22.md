@@ -306,3 +306,18 @@ Saída recebida do Ubuntu: `TOKEN: VERIFICACAO FALHOU`, `IDENTIDADE: FORMATO E P
 O operador executou o comando de exclusão condicional de `$HOME/.local/share/corvo-guardiao/token.txt` e retornou **`ARQUIVO INCORRETO: EXCLUIDO`**. O descarte é confirmado pelo resultado reportado; não declarar token válido, conexão Discord ou execução do bot. A identidade local `owner-id.txt` permanece independente. A falha inicial de fluxo interativo foi causada por uso de `input()` em script enviado pelo stdin via heredoc, sem tty próprio. A próxima gravação deverá usar **`getpass.getpass()` (lê /dev/tty)** e `O_CREAT|O_EXCL` com permissão 600, sem registro da credencial no comando/histórico, sem exigir que ela fique no clipboard após a operação e sem sobrescrever arquivo existente. A validade precisa ser confirmada depois via API Discord somente de leitura, antes de iniciar `--run`.
 
 **Próxima ação única:** operador copia e executa comando que aguarda entrada secreta em /dev/tty; depois copia token do portal Discord (se não estiver visível, uma única redefinição controlada), cola com Ctrl+V no Terminal e pressiona Enter. O comando verifica apenas metadados, imprime confirmação sem segredos e limpa clipboard com mensagem não secreta quando `xclip` existir. Nenhuma alteração no Estúdio/MCP.
+
+
+## Token salvo com entrada oculta no Ubuntu — autenticação a verificar (22/11/2026)
+
+Retorno do operador após criar arquivo secreto via `getpass.getpass()` no terminal:
+
+```text
+TOKEN: SALVO
+PERMISSAO: 600
+DISCORD: AINDA NAO TESTADO
+```
+
+**Comprovado pelo retorno do Ubuntu:** `$HOME/.local/share/corvo-guardiao/token.txt` criado com proteção 600, sem exibir conteúdo; arquivo `owner-id.txt` já estava registrado. Este resultado **não é prova de token válido** no Discord.
+
+**Fonte do código preparada anteriormente examinada novamente:** `corvo-guardiao.mjs` (SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`) usa API `/users/@me` e exige que o ID do bot seja `1573911237044207646`. Não iniciar `--run` para validar credencial porque ele abre SQLite, registra comando e inicia Gateway. Primeiro realizar **somente GET autenticado** por HTTPS ao Discord com saída sanitizada e nenhum segredo no terminal, chat ou GitHub. Token não deve ser trocado nem deletado antes do resultado.
