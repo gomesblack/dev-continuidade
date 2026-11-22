@@ -413,3 +413,21 @@ DECISAO FICTICIA: APROVADO
 **VALIDADO por evidência de execução:** fluxo de aprovação no Gateway, resposta da interação, atualização da mensagem; previamente o caminho de negação havia sido validado. **AINDA NÃO VALIDADO INDEPENDENTEMENTE:** conteúdo durável do banco SQLite, bloqueio de clique duplicado, expiração após 5 min, controles contra outro usuário; e **NÃO IMPLEMENTADO**: autorização real MCP/GitHub. O protótipo `corvo-guardiao.mjs` contém um `UPDATE approvals SET status=?, decided_at=? WHERE id=? AND status='PENDING' AND expires_at>?` e busca status no banco; isso é evidência de código, não comprovação de comportamento concorrente ou persistência após reinício.
 
 **Próxima ação única:** abrir *outra* janela de Terminal no Ubuntu sem encerrar o processo Node ativo e usar conexão SQLite em **modo somente leitura** `mode=ro` para contar linhas `APPROVED`/`DENIED`/`PENDING` no banco `$HOME/.local/share/corvo-guardiao/aprovacoes.sqlite`, validando metadados e nunca abrindo em modo normal, migrando ou registrando credenciais. Esse teste lê somente resultados agregados, sem UUIDs ou segredos. Depois testar consumo único e persistência após reinício.
+
+
+## Auditoria independente SQLite: APPROVED 1, DENIED 1, PENDING 0 — 22/11/2026
+
+O operador executou auditoria SQLite em conexão `file:.../aprovacoes.sqlite?mode=ro` com `PRAGMA query_only=ON`, a partir de um segundo Terminal sem interromper o bot. Recebeu e colou esta saída:
+
+```text
+SQLITE: LEITURA CONCLUIDA
+ARQUIVO: PROTEGIDO
+APROVADOS: 1
+NEGADOS: 1
+PENDENTES: 0
+AUDITORIA: AMBAS AS DECISOES REGISTRADAS
+```
+
+**COMPROVADO:** banco SQLite privado, em leitura isolada, contém 1 `APPROVED`, 1 `DENIED`, 0 `PENDING` depois de ambas interações; persistência durante execução confirmada por leitura independente. **PENDENTE:** persistência após interrupção/reinício do processo, idempotência de clique repetido (ambos os botões são removidos na edição da DM; banco possui guarda SQL `status='PENDING'`), expiração, robustez de retomada/heartbeat e autenticação/autorização de operações MCP. Não há integração real GitHub/MCP.
+
+**Próxima ação única proposta:** encerrar **ordenadamente** a instância Node em primeiro plano usando Ctrl+C exclusivamente na janela que contém `node .../corvo-guardiao.mjs --run` (não a janela do auditor). Esse ato pausa a capacidade de responder no Discord; script possui `SIGINT` que fecha Gateway e DB. Depois reler o SQLite em modo ro e reiniciar para validar durabilidade. **Não iniciar segunda instância simultânea.**
