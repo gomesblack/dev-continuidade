@@ -271,3 +271,9 @@ DISCORD: AINDA NAO CONECTADO
 **Código reexaminado no ambiente do assistente:** `/mnt/data/corvo-guardiao.mjs` tem SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`; em `--run` carrega `owner-id.txt` e `token.txt` privados. `--self-test` não conecta à API Discord. O script em `--run` pode registrar comando global de teste, abrir Gateway e gravar SQLite: essas são ações REAIS e não realizadas até agora.
 
 **Próxima ação única:** no Discord Developer Portal > Corvo Guardião > Robô, gerar/recuperar token de bot e usar **Copiar** localmente, sem enviar token por chat, imagens ou GitHub; se apenas `Redefinir token` estiver disponível, avisar que isso invalida token anterior e só seguir se o operador confirmar que não existe serviço dependente (o bot é novo e não há serviço demonstrado). Em seguida instalar token somente no arquivo privado `token.txt` no Ubuntu sem deixar literal em shell history. Nenhuma conexão Discord/GitHub foi iniciada.
+
+## Token já existente bloqueou sobrescrita — verificação pendente (22/11/2026)
+
+O operador enviou captura do Terminal mostrando a tentativa de redirecionar a área de transferência para `$HOME/.local/share/corvo-guardiao/token.txt`, protegida com `set -C`. O shell retornou `impossível sobrescrever arquivo existente` e `ABORTADO`. **Fato comprovado:** o caminho já existe; **não está comprovado** se o arquivo contém um token válido, se está vazio ou se a primeira tentativa já gravou credencial. Não houve sobrescrita nessa segunda tentativa.
+
+**Próxima ação única:** inspeção de metadados do arquivo existente, sem exibir segredo, sem ler clipboard e sem mudar token. Para preservar a possibilidade de o token ainda estar na área de transferência, o operador deve digitar o comando curto manualmente e enviar captura do resultado; não usar um botão Copiar ou copiar a saída via xclip até saber se o token foi gravado.
