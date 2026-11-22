@@ -189,3 +189,17 @@ O responsável escolheu expressamente **executar o Corvo Guardião somente enqua
 **Arquitetura mínima proposta, ainda não implantada:** Node.js já instalado; comunicação Discord por API/Gateway de saída, se compatível; armazenamento de estado separado com permissões locais restritas; tokens guardados somente no Ubuntu fora do repositório GitHub; autorização restrita ao usuário Discord previamente validado; comandos e botões com expiração e consumo único; logs de auditoria sem segredos. A conexão MCP para recursos do Alan terá autenticação própria e será implementada/validada depois, preservando a negativa já confirmada do conector compartilhado.
 
 **Próxima ação única:** testar de modo SOMENTE LEITURA se o Node.js local oferece WebSocket/fetch/SQLite nativos e se o diretório de destino sugerido `$HOME/.local/share/corvo-guardiao` está livre; nada instalar ou iniciar nesta rodada.
+
+
+## Diretório local protegido e código de teste preparado — 22/11/2026
+
+O operador executou criação de diretório no Ubuntu com resultado `PASTA: CRIADA` e `PERMISSAO: 700` em `$HOME/.local/share/corvo-guardiao`. Criação CONFIRMADA pelo retorno do usuário, sem acesso remoto ao Ubuntu pelo assistente.
+
+O assistente preparou **fora do Ubuntu do usuário**, no ambiente da conversa, um arquivo fonte único `corvo-guardiao.mjs` (Node.js nativo, sem npm) para verificar o fluxo de Discord em modo de teste. Foram executados, no ambiente isolado do assistente, `node --check` e `node --self-test`, ambos OK. SHA-256 do arquivo **28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712**. **Não instalado nem executado no Ubuntu do operador nesta etapa.** O arquivo NÃO foi guardado no GitHub: o repositório permanece reservado a registros de continuidade. A entrega se dará por download na conversa seguido de instalação em `$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs`, com verificação de hash e permissão 600.
+
+O código foi concebido para:
+- `--self-test`: validação local de pré-requisitos sem abrir banco, conectar Discord ou ler token;
+- `--run` (NÃO EXECUTADO): ler token de arquivo privado `token.txt` e Discord ID do operador de `owner-id.txt`; registrar comando Discord `/corvo_teste`; receber interação Gateway com autenticação por ID; enviar mensagem privada com **Aprovar/Negar** por prazo de cinco minutos; registrar decisão atômica e de uso único em SQLite privado;
+- **somente teste de Discord**, sem conceder acesso a Github/MCP ou a corpus. Autorizações de recursos verdadeiros permanecem negadas até implementar fronteira MCP própria. A disponibilidade real da API do Discord, da DM para conta com User Install, e dos botões ainda exige ensaio em condições reais. Sem serviço de execução automática ou instalação de dependências.
+
+**Próxima ação única:** operador baixar o arquivo gerado na conversa para Downloads e copiar para a pasta protegida usando comando de verificação SHA-256/instalação segura; aguardar resultado Ctrl+V. Nenhuma credencial deve ser enviada por chat.
