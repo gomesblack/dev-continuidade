@@ -5,6 +5,9 @@
 
 ## RETOMADA PRIORITÁRIA — PILOTO-03C, MCP GITHUB E DISCORD — 22/11/2026
 
+**PADRÃO TRANSVERSAL DE ACESSIBILIDADE — 22/11/2026:** [Legibilidade e cópia em um clique](configuracao/PADRAO-UNIVERSAL-LEGIBILIDADE-COPIA-v1.0.md) — usuário pediu letras maiores, sobretudo em PRÓXIMA AÇÃO, e botão funcional para copiar qualquer texto pronto. Registrar como orientação de continuidade, não configuração automática universal do ChatGPT. Aplicar nas próximas interações e no procedimento Ctrl+V.
+
+
 **PILOTO-03C — STATUS DE ACESSO GITHUB VERIFICADO EM 22/11/2026:** alteração da instalação `184241271` efetuada pelo operador. A lista atual da instalação retorna somente `gomesblack/dev-continuidade`. Leitura de `INDICE.md` do DEVS **PERMITIDA**; leitura da fixture sintética de `gomesblack/alan-estudio-isolado` **NEGADA**, erro real HTTP 404 (não 403). A vulnerabilidade de leitura pelo conector compartilhado foi mitigada nesta instalação; **não há autorização por persona homologada**. Bot Discord, ponte MCP restrita e validação ponta a ponta **PENDENTES**. Ver [evidência](testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
 
 
