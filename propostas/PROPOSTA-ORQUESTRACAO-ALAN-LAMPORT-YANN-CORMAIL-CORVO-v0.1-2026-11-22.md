@@ -1,6 +1,7 @@
-# PROPOSTA v0.1 — Colaboração entre Alan, Lamport e Yann LeCun com COR-MAIL e Corvo Guardião
+# PROPOSTA v0.1 — Colaboração entre Alan, Lamport e Yann LeCun com COR-MAIL e Corvo Guardião (revisão complementar v0.1.1)
 
 **Data:** 22/11/2026  
+**Revisão:** v0.1.1 — explicitação do protocolo numerado com linha do tempo, sem alteração do estado de implementação.  
 **Destino:** estudo técnico de Alan no projeto **DEVS NEXO**.  
 **Estado:** **PROPOSTA PARA AVALIAÇÃO — NÃO APROVADA COMO ARQUITETURA FINAL; NÃO INSTALADA; NÃO HOMOLOGADA**.  
 **Autoria dos requisitos:** responsável do projeto, no diálogo de 22/11; organização e verificações conceituais pelo assistente.  
@@ -95,11 +96,54 @@ A coordenação inicial é **pelo responsável**. O COR-MAIL mantém mensagens e
 2. O cliente COR-MAIL de Alan entrega o pacote à caixa privada de Lamport **ou** à conversa de projeto compartilhada, conforme a classificação escolhida, e registra `activity_id`, `message_id`, `package_id`, remetente e destinatário.
 3. O sistema prepara uma **instrução de encaminhamento** que o responsável copia para o chat do Lamport: identificação da atividade, qual pacote buscar, objetivo, limites, critérios de entrega, destino de resposta. Não incluir segredo nem presumir que o chat tenha lido material sem consulta real.
 4. No chat Lamport, depois de confirmar identidade/cliente habilitado, o especialista consulta **somente a mensagem e os materiais aos quais tem acesso** pelo COR-MAIL. Se a integração não existir, o responsável transfere o conteúdo permitido explicitamente.
-5. Lamport informa um **plano de sessões numeradas N**, com objetivos, resultados verificáveis, riscos e um limite de trabalho coerente com a complexidade. O responsável avança com `1`, `2`, …, `N` na **mesma atividade/contexto**, e cada sessão acrescenta progresso registrado.
+5. Lamport informa **antes do primeiro número** o total previsto **N**, uma lista completa de etapas, um objetivo fixo e critérios de entrega. O responsável só envia `1`, `2`, …, `N` sequencialmente; **cada número aciona exatamente uma etapa**, associada ao mesmo `task_id`, com checkpoint e indicação do próximo número. O contrato vinculante desta proposta está na seção **5.1**.
 6. Na última sessão, Lamport revisa e devolve um pacote: resultado técnico, arquivos/anexos permitidos, lacunas, decisões, evidências, referências e **instrução para retornar ao chat Alan**.
 7. O COR-MAIL registra a entrega e disponibiliza a resposta na caixa autorizada de Alan. O responsável abre o chat de Alan e cola a instrução de retorno; Alan consulta o pacote autorizado e decide como integrar a solução.
 
 **Sessões não são um recurso de “forçar mais inteligência”**: mandar `1..10` sem objetivos, estado e revisão não aumenta necessariamente a qualidade. `N` deve ser justificado, pode ser replanejado e **não equivale a tempo de computação garantido**, nem a execução automática fora do chat. Se o chat perder contexto, o `activity_id`, resumo de estado e referências persistentes permitem retomar sem inventar memória.
+
+### 5.1. PROTOCOLO DE SESSÕES NUMERADAS — LINHA DO TEMPO DA TAREFA (revisão v0.1.1)
+
+**Requisito central do responsável que estava insuficientemente explícito:** após receber o material e o objetivo, **o especialista escolhe e informa ANTES de começar o total N de sessões que estima precisar para refletir, pesquisar o material permitido, desenvolver, verificar e revisar uma entrega concreta.** Esse N não é sempre 10: 10 é um **exemplo**; o especialista deve justificá-lo conforme a complexidade e definir claramente o que produzirá em cada sessão. O usuário não precisa criar novos prompts nem descrever novamente o problema; ele avança **somente com o numeral**, por exemplo: `1`, `2`, `3`, …, `10`.
+
+**Resposta de planejamento, ANTES do comando `1` (marco inicial / etapa 0):**
+- Identificar a atividade (`activity_id`), a tarefa (`task_id`), o especialista e o destinatário final, o objetivo que **não deve ser alterado silenciosamente**, material recebido e restrições/ACL.
+- Expor um **roteiro fechado inicialmente**: “Esta tarefa exige **10 sessões previstas**: sessão 1 fará X; sessão 2 fará Y; …; sessão 10 fará revisão e entrega para Alan”.
+- Explicar o resultado verificável esperado em cada etapa e registrar `total_previsto=10`, `proximo_numero=1`, `status=PLANEJADA`, `versao_do_plano`. Este primeiro planejamento não consome sessão numerada. Não declarar que pesquisa, leitura de fonte ou execução não realizada já aconteceu.
+- O usuário pode aprovar a sequência e disparar a sessão 1 **digitando apenas `1`**. O controle numérico só vale enquanto essa tarefa for a **tarefa ativa identificada** no chat/contexto; número isolado fora dela exige esclarecimento, não execução arbitrária.
+
+**Contrato de cada chamada `n` (n = 1…N):**
+1. Confirmar `task_id` ativo, versão do plano e que `n == proximo_numero`; verificar identidade/ACL das fontes consultadas. Se usuário digitar `4` enquanto a etapa esperada for `3`, **não pular etapas**: informar “próxima etapa: 3”.
+2. Executar **apenas a etapa n** do roteiro, de modo substantivo: consultar materiais efetivamente disponíveis, trabalhar o problema, testar/verificar quando permitido e identificar dúvidas e limites. **Não entregar automaticamente as etapas posteriores nem trocar de objetivo** por sugestão lateral.
+3. Responder com identificação “**SESSÃO n/N — [nome da etapa]**”, resultado produzido, referência/evidência, decisão ou pendência e **o próximo número que o responsável deve digitar**, sem exigir que ele redija contexto novamente.
+4. Registrar, quando o mecanismo estiver disponível e autorizado, um evento durável **append-only** `task_id + n + plan_version + resultado + status + referências + next_expected`, vinculado à mesma linha do tempo da tarefa. Persistir no COR-MAIL/workspace autorizado, **não no repositório de outro especialista**.
+5. **Somente depois de registro/verificação bem-sucedidos** avançar `proximo_numero=n+1`. Sem persistência operacional disponível, apresentar ao usuário um checkpoint textual de transição e **não fingir gravação ou retomada automática**.
+6. Se a chamada n for repetida depois de concluída, recuperar/apresentar o checkpoint da etapa n e **não duplicar operações ou entregar trabalho novamente como novo**. Se a sessão falhar, manter o número pendente e explicar o bloqueio.
+
+**O que significa “linha do tempo”:** uma única tarefa com início, **sequência crescente de sessões**, decisões registradas, checkpoints de cada etapa, revisões e desfecho. A sessão `n` recupera o progresso de `1..n-1` e avança o trabalho sobre o **mesmo objetivo original**; o usuário não precisa recontar contexto. Isso é um protocolo de organização e qualidade — **não prova tempo de reflexão oculto, execução contínua em segundo plano ou aumento garantido de inteligência**.
+
+**Exemplo demonstrativo: tarefa de Lamport planejada em exatamente dez sessões** (somente exemplo, não número fixo para todas as tarefas):
+
+| Comando do usuário | O que Lamport deve produzir na sessão correspondente |
+|---|---|
+| `1` | Delimitar a questão e validar requisitos e critérios da análise |
+| `2` | Examinar os materiais autorizados, registrar fontes e lacunas |
+| `3` | Identificar premissas, invariantes, dependências e restrições |
+| `4` | Elaborar primeira modelagem/alternativas técnicas |
+| `5` | Confrontar alternativas com requisitos, riscos e possíveis falhas |
+| `6` | Desenvolver a solução principal e suas justificativas |
+| `7` | Examinar casos adversos, inconsistências e pontos de segurança |
+| `8` | Revisar o resultado com critérios de aceite e evidências disponíveis |
+| `9` | Corrigir, consolidar e preparar o pacote para Alan |
+| `10` | Revisão final, entrega COR-MAIL autorizada e **instrução pronta para o responsável levar ao chat Alan** |
+
+**A sessão 10 só conclui o fluxo se houver entrega verificável.** O pacote final inclui `activity_id/task_id`, versão do plano, resumo de 1..10, resultado, evidências e riscos, anexos autorizados, destinatário, classificação privada/compartilhada e uma instrução de retorno **copiável** para o chat do Alan. O COR-MAIL guarda a entrega e, se houver GitHub protegido envolvido, publica ou recupera referências **somente via Corvo** e segundo as ACL. Se COR-MAIL ainda não estiver operacional, a etapa final fica como material **PREPARADO**, entregue manualmente, sem alegar envio.
+
+**Replanejamento e desvio:** o usuário pode pausar, cancelar ou mudar o objetivo expressamente; o sistema não deve impedir isso. Mas uma observação lateral, um material adicional ou um comando numérico não devem **trocar silenciosamente** a tarefa: registrar o item como pendência ou propor uma nova tarefa. Se N se mostrar insuficiente, o especialista explica por quê e solicita aprovação para `N→N'` antes de continuar; preserva o histórico das etapas já concluídas e cria nova versão do plano, sem renumerar retroativamente.
+
+**Com três especialistas:** Lamport tem sua **própria linha do tempo** `task_lamport: 1..N_L`; Yann LeCun tem outra `task_yann: 1..N_Y`; Alan coordena entregas em `activity_id` comum. O número `3` digitado no chat de Lamport **nunca** dispara a etapa 3 de Yann, nem concede acesso cruzado ao material privado. O responsável escolhe o chat correto e encaminha a instrução de retorno do COR-MAIL conforme a permissão da conversa.
+
+**Estado deste protocolo:** proposta documental revisada; **nenhum controlador de etapas, banco persistente, entrega automática entre chats ou mecanismo de confirmação foi implementado/homologado por esta revisão**.
 
 ## 6. Quando TRÊS especialistas participam da MESMA atividade
 
@@ -149,7 +193,7 @@ O SQLite real do COR-MAIL **não foi homologado** para isso; os nomes são um **
 - Concessão válida para Alan permite leitura **somente de sua área autorizada**, é revogável, sobrevive a uma nova sessão autenticada no escopo definido; Lamport e Yann não conseguem consultar arquivos privados de Alan.
 - Uma mensagem privada Alan→Lamport **não é legível por Yann**; respostas preservam a thread; uma atividade compartilhada entrega apenas materiais deliberadamente autorizados aos membros.
 - Um pacote é recuperável de modo autorizado usando `activity_id/package_id`, e a instrução para o responsável aponta para o destinatário correto; envio não afirma que o outro plugin foi executado.
-- O progresso numerado `1..N` fica associado à tarefa correta, com revisão e entrega identificável; nova etapa não vira simples texto repetido sem resultado.
+- O especialista informa **N e o roteiro completo antes de iniciar**; apenas o numeral esperado `1..N` avança **uma etapa por chamada**, vinculada à tarefa correta, sem salto, duplicação ou mudança silenciosa de objetivo; cada etapa tem resultado, checkpoint, revisão e próximo número indicado; entrega final é identificável.
 - Credenciais de GitHub não podem ser usadas diretamente pelo especialista/COR-MAIL para contornar o Corvo; aprovação de escrita é exata e auditável.
 - O serviço bloqueia acesso após revogação, falha fechada, preserva mensagens com reinício e não publica conteúdo privado no `dev-continuidade`.
 - Os testes anteriores do Corvo/Discord são **pilotos de fixture**, não validação deste cenário com três especialistas. O COR-MAIL-01 tem bloqueios B1–B5 e guarda de produção; não retirar bloqueios para dar aparência de sucesso.
