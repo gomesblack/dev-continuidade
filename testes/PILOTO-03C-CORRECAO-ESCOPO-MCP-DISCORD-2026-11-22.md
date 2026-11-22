@@ -203,3 +203,14 @@ O código foi concebido para:
 - **somente teste de Discord**, sem conceder acesso a Github/MCP ou a corpus. Autorizações de recursos verdadeiros permanecem negadas até implementar fronteira MCP própria. A disponibilidade real da API do Discord, da DM para conta com User Install, e dos botões ainda exige ensaio em condições reais. Sem serviço de execução automática ou instalação de dependências.
 
 **Próxima ação única:** operador baixar o arquivo gerado na conversa para Downloads e copiar para a pasta protegida usando comando de verificação SHA-256/instalação segura; aguardar resultado Ctrl+V. Nenhuma credencial deve ser enviada por chat.
+
+
+## Falha de download .mjs e alternativa ZIP — 22/11/2026
+
+O operador enviou captura de erro da interface ChatGPT: **“Failed to download corvo-guardiao.mjs. Please try again later.”** e painel **“Não foi possível carregar este arquivo”**. Logo, o download direto do `.mjs` não foi concluído e **não há evidência de instalação no Ubuntu**. **Não executar comando anterior de instalação supondo que o arquivo foi baixado.**
+
+No ambiente isolado do assistente, o arquivo `/mnt/data/corvo-guardiao.mjs` foi verificado como existente (10024 bytes) e SHA-256 **`28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`**; `node --check` e `node --self-test` retornaram OK, **sem conexão Discord ou GitHub**.
+
+Foi criado pacote alternativo `corvo-guardiao-pacote.zip` contendo o mesmo `corvo-guardiao.mjs` e README. Conteúdo ZIP inspecionado; SHA do script incluído corresponde ao esperado. SHA-256 ZIP **`92c1d9957f5352f6a5e72e2179b721d4632d0eb966519f2ee5d9365d5d75e5a4`**, 4570 bytes. **Download e instalação no Ubuntu ainda PENDENTES.**
+
+**Próxima ação única:** operador tentar baixar arquivo ZIP pela conversa e confirmar se aparece em `Downloads`. Se download continuar falhando, não insistir repetidamente: oferecer canal textual alternativo seguro de transferência sem segredos e sem executar código remoto diretamente.
