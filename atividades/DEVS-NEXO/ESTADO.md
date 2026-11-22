@@ -2,6 +2,9 @@
 
 ## ATUALIZAÇÃO PRIORITÁRIA — PILOTO-03C, MCP E DISCORD — 22/11/2026
 
+**HOSPEDAGEM 24 HORAS (pedido do operador, 22/11/2026):** operador deseja bot Corvo Guardião disponível mesmo com Ubuntu desligado. Avaliadas opções: Cloudflare Workers + D1 gratuito como piloto HTTP event-driven (100.000 requests/dia, até 10 ms CPU/execução; D1 com limites), Railway Hobby mínimo US$5/mês always-on e Render Free com suspensão após 15 minutos (inadequado para 3 s do Discord). [Relatório de avaliação, sem implementação](../../arquitetura/CORVO-GUARDIAO-HOSPEDAGEM-24H-AVALIACAO-2026-11-22.md). Bot está autorizado em conta Discord, mas nenhuma DM ou botão foi comprovado. **Próxima ação única:** confirmar se há conta Cloudflare do operador, sem pedir segredos. Escolha de implantação e solução da autenticação por persona ainda pendentes.
+
+
 **PADRÃO DE COMUNICAÇÃO SOLICITADO — 22/11/2026:** destacar PRÓXIMA AÇÃO com letra maior e facilitar cópia de nomes, descrições, configurações e comandos por botão funcional de um clique. Manter comando único de Ubuntu e resultado no clipboard via xclip quando já instalado. Referência: [PADRAO-UNIVERSAL-LEGIBILIDADE-COPIA-v1.0.md](../../configuracao/PADRAO-UNIVERSAL-LEGIBILIDADE-COPIA-v1.0.md). Registro é persistente para retomada, não altera automaticamente preferências globais de outros chats.
 
 
