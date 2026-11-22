@@ -385,3 +385,17 @@ O operador enviou captura Discord da DM do Corvo Guardião, horário 02:49 de 22
 **VALIDADO:** execução de comando no Discord, resposta efêmera, entrega da DM com dois componentes visíveis. **PENDENTE:** evento de clique, resposta, gravação em banco SQLite, controle de consumo único/expiração e resistência a acesso de outros usuários. Nenhum acesso GitHub/MCP foi exercido.
 
 **Próxima ação única:** com o serviço `--run` ainda aberto e dentro de 5 min de validade, operador clica **Negar** na solicitação fictícia e fornece captura da resposta do Discord e/ou Terminal; avaliar efeito observado. Caso expirada, repetir `/corvo_teste` para obter novo pedido; não apagar banco nem editar token.
+
+
+## Decisão fictícia NEGADO processada no Discord — 22/11/2026
+
+O operador enviou três capturas do Discord e do Terminal Ubuntu. O pedido fictício foi exibido com botões `Aprovar`/`Negar`. Após selecionar `Negar`, a mensagem do Discord foi editada para `🛡️ Teste NEGADO` e `Registro local confirmado. Nenhum acesso ao GitHub/MCP foi executado.`. O terminal com `--run` ativo exibiu:
+
+```text
+PEDIDO FICTICIO: ENVIADO (nenhum acesso foi concedido)
+DECISAO FICTICIA: NEGADO
+```
+
+**VALIDADO por evidência visual:** interação de negação recebida e processada no Gateway, resposta do bot e edição da mensagem da DM. **Relato do código:** `consume.run(status,...).changes` atualiza `approvals` em SQLite apenas se `status='PENDING'` e não expirou; retira componentes da mensagem após decisão, porém **consulta independente do SQLite e teste de segunda decisão ainda pendentes**. Não confundir essa prova com controle real de acesso GitHub/MCP, ainda não conectado. Sem segredos no registro.
+
+**Próxima ação única:** repetir `/corvo_teste` para produzir **novo pedido fictício** e selecionar **Aprovar** enquanto o Terminal estiver executando o serviço, em até 5 minutos; capturar resposta do Discord e linha `DECISAO FICTICIA: APROVADO` no Terminal. Nenhuma permissão real é dada pelo protótipo.
