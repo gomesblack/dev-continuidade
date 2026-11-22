@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## ATUALIZAÇÃO PRIORITÁRIA — PILOTO-03C, MCP E DISCORD — 22/11/2026
+
+**Escopo do chat de transição:** terminar a correção da leitura indevida (PILOTO-03C), manter conexão GitHub `gomesblack/dev-continuidade` via MCP já existente, preparar integração de aprovação privada pelo Discord com botões Aprovar/Negar, validar e documentar. **Não mexer no Estúdio ou recriar seu código**. Direção confirmada: DEVS será responsável pela engenharia do Estúdio; preservar o que funcionar e estudar incompatibilidades somente depois. Registro detalhado: [PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
+
+**Evidência atual:** esta conexão GitHub, instalação `184241271`, ainda oferece os dois repositórios privados. O usuário autorizou retirar o repositório Alan da instalação mantendo DEVS, mas o controle de seleção de repositórios requer ação no GitHub e não foi alterado pelo assistente. Acesso ao índice DEVS por MCP já foi observado. Discord e autorização fina não estão conectados/homologados.
+
+**Próxima ação única:** responsável realizar a mudança da instalação GitHub na URL `https://github.com/settings/installations/184241271` e responder "Alterado"; então testar DENY para fixture Alan e ALLOW para índice DEVS, sem provocar nenhuma alteração no Estúdio. Depois estudar o serviço de aprovação Discord.
+
 ## CHECKPOINT ATUAL — REVISÃO DE ESCOPO E HOMOLOGAÇÃO PENDENTE
 
 ```yaml
