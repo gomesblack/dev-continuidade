@@ -7,9 +7,9 @@
 
 **Escopo do chat de transição:** terminar a correção da leitura indevida (PILOTO-03C), manter conexão GitHub `gomesblack/dev-continuidade` via MCP já existente, preparar integração de aprovação privada pelo Discord com botões Aprovar/Negar, validar e documentar. **Não mexer no Estúdio ou recriar seu código**. Direção confirmada: DEVS será responsável pela engenharia do Estúdio; preservar o que funcionar e estudar incompatibilidades somente depois. Registro detalhado: [PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
 
-**Evidência atual:** esta conexão GitHub, instalação `184241271`, ainda oferece os dois repositórios privados. O usuário autorizou retirar o repositório Alan da instalação mantendo DEVS, mas o controle de seleção de repositórios requer ação no GitHub e não foi alterado pelo assistente. Acesso ao índice DEVS por MCP já foi observado. Discord e autorização fina não estão conectados/homologados.
+**Evidência atual:** a instalação GitHub `184241271` foi restringida pelo operador para oferecer somente `gomesblack/dev-continuidade`, conforme verificado pela lista de repositórios; leitura do índice DEVS por MCP passou, e a fixture do repositório Alan retornou HTTP 404. O assistente não alterou a instalação; verificou o resultado. Discord e autorização fina por persona não estão conectados/homologados.
 
-**Próxima ação única:** responsável realizar a mudança da instalação GitHub na URL `https://github.com/settings/installations/184241271` e responder "Alterado"; então testar DENY para fixture Alan e ALLOW para índice DEVS, sem provocar nenhuma alteração no Estúdio. Depois estudar o serviço de aprovação Discord.
+**Próxima ação única:** verificar se o operador já possui um bot Discord ou precisa configurá-lo do zero; depois implementar e testar aprovação privada com fronteira MCP restrita, sem provocar alteração no Estúdio. A restrição GitHub e os testes ALLOW/DENY desta instalação estão registrados como verificados.
 
 ## CHECKPOINT ATUAL — REVISÃO DE ESCOPO E HOMOLOGAÇÃO PENDENTE
 
