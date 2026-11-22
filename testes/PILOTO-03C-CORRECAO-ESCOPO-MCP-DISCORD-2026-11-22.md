@@ -121,3 +121,10 @@ Captura da configuração padrão de instalação da aplicação **Corvo Guardi�
 O operador mostrou duas capturas da seção Instalação > Configurações padrão de instalação do Discord, aplicação **Corvo Guardião** (`1573911237044207646`). A primeira mostra opção **robô/bot** no menu de escopos de guilda. A segunda confirma **`applications.commands` + `bot`** em Instalação de guilda; Instalação de usuário permanece `applications.commands`. Apareceu o campo **Permissões**, sem seleção de permissão específica visível. A interface exibe banner **“Você tem alterações não salvas!”** e botão **Salvar alterações**.
 
 **Próxima ação única:** operador salvar a seleção mantendo campo Permissões sem privilégios de guilda, e enviar captura da confirmação. Isso apenas configura a instalação: não prova que o bot está instalado em servidor, online, que DMs funcionem ou que o serviço de autenticação/MCP exista. Não conceder administrador nem redefinir token.
+
+
+## Escopos após salvamento, captura 22/11/2026 01:15
+
+O operador apresentou nova captura da página **Instalação** de `Corvo Guardião`, app `1573911237044207646`, após orientação para salvar. Os escopos exibidos são `applications.commands` na instalação de usuário e `applications.commands` + `bot` na instalação de guilda. Na captura **não aparece** a barra de alterações não salvas. O campo Permissões mostra o texto `ar` sem uma permissão selecionada visível; pode ser somente um filtro de busca. **Persistência no servidor Discord e bot instalado/online não foram verificados independentemente**, pois não houve releitura via API Discord nem teste de instalação. Nenhum token revelado.
+
+**Próxima ação única:** operador voltar à parte superior da página Instalação e abrir o link fornecido pelo Discord, sem concluir a autorização antes da revisão dos escopos exibidos. Instalar um bot não equivale a implementar o serviço de aprovações privadas nem o controle MCP de recursos.
