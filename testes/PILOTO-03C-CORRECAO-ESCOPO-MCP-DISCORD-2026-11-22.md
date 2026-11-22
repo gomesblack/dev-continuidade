@@ -546,3 +546,23 @@ O operador criou pedido fictício às 03:25 visível em duas abas Discord. Clico
 Foi novamente examinado o código-fonte efetivo `/mnt/data/corvo-guardiao.mjs`, SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`. O esquema SQLite declara `id TEXT PRIMARY KEY` e a atualização de decisão ocorre via `UPDATE approvals SET status=?, decided_at=? WHERE id=? AND status='PENDING' AND expires_at>?`; sucesso somente quando `.changes===1`, senão `Pedido já decidido` ou `Pedido expirado`. **Análise de código:** desenho oferece guarda atômica de consumo único; **NÃO confundir com teste concorrente real**. A edição da mensagem elimina `components` e por isso os botões desaparecem em todas as abas. Esta validação não implementa qualquer efeito MCP/GitHub.
 
 **Próxima ação única:** auditoria SQLite `mode=ro` após esse último pedido, esperando pelo histórico observado 2 APPROVED, 1 DENIED, 1 PENDING expirado, 0 PENDING válido. Esse teste confirmará registro único do último pedido e não substitui teste de concorrência. Depois, encerrar fase de testes Discord fictícios e planejar implementação do middleware de autorização MCP com guardas reais e prova negativa de acesso.
+
+
+## Auditoria final do fluxo fictício em duas abas — duas aprovações, uma negação, uma expiração (22/11/2026)
+
+O operador enviou captura de auditoria independente no Ubuntu, executada contra o arquivo `$HOME/.local/share/corvo-guardiao/aprovacoes.sqlite` usando SQLite `mode=ro` e `PRAGMA query_only=ON`. A saída foi:
+
+```text
+SQLITE: SOMENTE LEITURA
+APROVADOS: 2
+NEGADOS: 1
+PENDENTES EXPIRADOS: 1
+PENDENTES VALIDOS: 0
+ULTIMA APROVACAO REGISTRADA: SIM
+```
+
+**VALIDADO:** persistência de dois registros `APPROVED` (incluindo o pedido das 03:25), um `DENIED`, uma pendência vencida e nenhuma pendência válida. Capturas anteriores das duas abas mostram ambas exibindo `Teste APROVADO` após um único clique na primeira aba; Terminal mostra uma linha `DECISAO FICTICIA: APROVADO` para o último pedido. **NÃO VALIDADO:** dupla decisão enviada concorrentemente — o Discord atualizou a mesma mensagem e removeu botões antes de outro clique. A proteção de SQL `UPDATE ... status='PENDING' AND expires_at>?` mais `.changes===1` foi confirmada **por inspeção de código**, não por ensaio concorrente ao vivo.
+
+**MARCOS DO PROTÓTIPO CORVO GUARDIÃO CONFIRMADOS:** token privado autentica com Discord, DM entregue, `/corvo_teste` ativo, botão Aprovar, botão Negar, resposta a expiração após 5 min, DB modo 600, sobrevivência após Ctrl+C e reinício, `quick_check=ok`. Prototipo `--run` pode estar ainda ativo no terminal do operador, não há instalação como serviço de inicialização automática nem integração real MCP/GitHub. Bot é **simulador** sem poder de liberar ou bloquear chamadas ao conector GitHub do ChatGPT. Os repositórios acessíveis pelo conector permanecem restringidos na instalação GitHub como mitigação; não afirmar isolamento por seleção de persona.
+
+**PRÓXIMA FASE (sujeita à definição de escopo e autorização):** mapear onde seria aplicado controle de autorização **antes** da operação MCP/GitHub, com solicitante autenticado, recurso/ação imutáveis, nonce de uso único, expiração, auditoria, política de negação padrão e credenciais exclusivas do executor autorizado. A aprovação Discord **não pode** simplesmente autorizar uma operação no plugin GitHub que já disponha de acesso direto independente. Evitar execução produtiva ou acesso ampliado até existir um ponto único de aplicação da política e prova negativa de acesso não autorizado.
