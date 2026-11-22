@@ -131,3 +131,12 @@ O operador mostrou duas capturas da seção Instalação > Configurações padr�
 O operador apresentou nova captura da página **Instalação** de `Corvo Guardião`, app `1573911237044207646`, após orientação para salvar. Os escopos exibidos são `applications.commands` na instalação de usuário e `applications.commands` + `bot` na instalação de guilda. Na captura **não aparece** a barra de alterações não salvas. O campo Permissões mostra o texto `ar` sem uma permissão selecionada visível; pode ser somente um filtro de busca. **Persistência no servidor Discord e bot instalado/online não foram verificados independentemente**, pois não houve releitura via API Discord nem teste de instalação. Nenhum token revelado.
 
 **Próxima ação única:** operador voltar à parte superior da página Instalação e abrir o link fornecido pelo Discord, sem concluir a autorização antes da revisão dos escopos exibidos. Instalar um bot não equivale a implementar o serviço de aprovações privadas nem o controle MCP de recursos.
+
+
+## Autorização de usuário do Corvo Guardião confirmada visualmente — 22/11/2026
+
+O operador forneceu duas capturas do fluxo de autorização Discord para aplicação `Corvo Guardião` (ID `1573911237044207646`). A primeira exibe pedido de acesso à conta Discord com as ações **Criar comandos** e **Enviar para você mensagens diretas**; a segunda exibe URL `https://discord.com/oauth2/authorized` e mensagem **“Sucesso! Corvo Guardião foi autorizado e adicionado aos seus aplicativos!”**.
+
+**VALIDADO NO CENÁRIO VISUAL:** fluxo de autorização em contexto de usuário, adicionando o aplicativo à conta. **NÃO COMPROVADO:** instalação em guilda, processo de bot online, conexão real à API, entrega de DM, processamento de botões, auditoria de aprovação, identidade/ACL no MCP e fechamento completo do PILOTO-03C. A autenticação da conta Discord não prova identidade de persona selecionada no ChatGPT.
+
+**Próxima verificação técnica:** verificar, por um único comando somente de leitura no Ubuntu, disponibilidade do runtime local (Node.js/Python) para serviço independente de aprovação. Não criar aplicação paralela ao Estúdio, não modificar o Estúdio e não solicitar tokens nesta etapa. O serviço definitivo e local de execução exigirá decisão autorizada sobre onde rodar, persistência de credenciais, identidade confiável e reversão.
