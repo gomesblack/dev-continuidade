@@ -369,3 +369,10 @@ DISCORD GATEWAY: CONECTADO
 **Comprovado:** identidade do bot validada, API Discord aceitou registro de comando de teste, gateway conectou; o Terminal ainda está em execução. **A conferir:** disponibilidade do comando ao usuário, evento `INTERACTION_CREATE`, DM com botões e decisão armazenada na SQLite. A mensagem anterior sem botões já havia sido comprovada. O código em `corvo-guardiao.mjs` foi relido: `/corvo_teste` responde de forma efêmera e chama `sendDemo()`, que cria aprovação fictícia de 5 minutos e envia DM com botões. Ao clicar, confere o ID do dono e consome o registro pendente uma única vez. Isso não libera GitHub nem MCP.
 
 **Próxima ação única:** manter o Terminal aberto, entrar na DM de Corvo Guardião no Discord, digitar `/corvo_teste` e selecionar o comando do aplicativo; aguardar a DM de solicitação fictícia, sem clicar em botões ainda; enviar captura da DM e/ou Terminal para verificar a entrega antes de tomar decisão. Se comando não aparecer, não modificar repositórios/tokens e reportar comportamento.
+
+
+## Comando slash disponível nas sugestões do Discord — ainda não executado (22/11/2026)
+
+O operador enviou captura da conversa privada com Corvo Guardião mostrando o autocomplete `/corvo_teste` e a descrição **"Teste fictício de aprovação por mensagem privada"**. A sugestão visível comprova a **propagação/disponibilidade do comando para o usuário**, mas **não** sua execução. O bot havia mostrado Gateway conectado no Terminal na etapa anterior.
+
+**Próxima ação única:** operador selecionará `/corvo_teste` no menu de sugestões, enviará o comando no Discord e aguardará a DM com dois botões. Não clicar em Aprovar/Negar antes de capturar sua aparição. Continuam pendentes: mensagem de solicitação interativa, decisão do usuário, persistência, controle de acesso MCP/GitHub.
