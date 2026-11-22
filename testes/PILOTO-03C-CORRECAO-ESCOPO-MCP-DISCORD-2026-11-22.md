@@ -354,3 +354,18 @@ AUTORIZACAO REAL: NAO EXECUTADA
 A fonte do protótipo `corvo-guardiao.mjs` (hash SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`) foi relida. Em `--run`, a aplicação: (i) protege credenciais e pasta; (ii) cria `aprovacoes.sqlite` + WAL no diretório privado; (iii) autentica na API Discord; (iv) registra globalmente um comando **`/corvo_teste`** no contexto de instalação pessoal; (v) abre Gateway com intents 0; (vi) ao acionar comando pelo dono, cria registro pendente 5 min e envia uma DM com botões **Aprovar** e **Negar**; (vii) registra decisão fictícia exatamente uma vez. Nenhum recurso GitHub/MCP é tocado. Precisa execução consciente no Ubuntu (ação com efeito real: registro de comando Discord e escrita SQLite) e captura de resultado. O comando em primeiro plano é reversível parando com Ctrl+C; registro remoto do comando pode permanecer, sem autorização associada.
 
 **Próxima ação:** executar `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run` no Ubuntu em primeiro plano, observar `IDENTIDADE DO BOT: VALIDADA`, `COMANDO DE TESTE: REGISTRADO`, `DISCORD GATEWAY: CONECTADO`, executar `/corvo_teste` no Discord, conferir os botões e selecionar uma opção. Não iniciar automaticamente nem afirmar resultados futuros sem evidência.
+
+
+## Serviço Discord iniciado — Gateway conectado, botões por validar (22/11/2026)
+
+Captura fornecida pelo operador mostra `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run` ativo no Terminal Ubuntu, com saída:
+
+```text
+IDENTIDADE DO BOT: VALIDADA
+COMANDO DE TESTE: REGISTRADO (pode levar algum tempo para aparecer)
+DISCORD GATEWAY: CONECTADO
+```
+
+**Comprovado:** identidade do bot validada, API Discord aceitou registro de comando de teste, gateway conectou; o Terminal ainda está em execução. **A conferir:** disponibilidade do comando ao usuário, evento `INTERACTION_CREATE`, DM com botões e decisão armazenada na SQLite. A mensagem anterior sem botões já havia sido comprovada. O código em `corvo-guardiao.mjs` foi relido: `/corvo_teste` responde de forma efêmera e chama `sendDemo()`, que cria aprovação fictícia de 5 minutos e envia DM com botões. Ao clicar, confere o ID do dono e consome o registro pendente uma única vez. Isso não libera GitHub nem MCP.
+
+**Próxima ação única:** manter o Terminal aberto, entrar na DM de Corvo Guardião no Discord, digitar `/corvo_teste` e selecionar o comando do aplicativo; aguardar a DM de solicitação fictícia, sem clicar em botões ainda; enviar captura da DM e/ou Terminal para verificar a entrega antes de tomar decisão. Se comando não aparecer, não modificar repositórios/tokens e reportar comportamento.
