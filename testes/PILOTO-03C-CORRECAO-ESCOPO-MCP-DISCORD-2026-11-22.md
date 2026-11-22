@@ -217,3 +217,22 @@ No ambiente isolado do assistente, o arquivo `/mnt/data/corvo-guardiao.mjs` foi 
 Foi criado pacote alternativo `corvo-guardiao-pacote.zip` contendo o mesmo `corvo-guardiao.mjs` e README. Conteúdo ZIP inspecionado; SHA do script incluído corresponde ao esperado. SHA-256 ZIP **`92c1d9957f5352f6a5e72e2179b721d4632d0eb966519f2ee5d9365d5d75e5a4`**, 4570 bytes. **Download e instalação no Ubuntu ainda PENDENTES.**
 
 **Próxima ação única:** operador tentar baixar arquivo ZIP pela conversa e confirmar se aparece em `Downloads`. Se download continuar falhando, não insistir repetidamente: oferecer canal textual alternativo seguro de transferência sem segredos e sem executar código remoto diretamente.
+
+
+## Instalação local declarada concluída; ZIP temporário a limpar — 22/11/2026
+
+O operador retornou a saída do comando de instalação executado no próprio Ubuntu:
+
+```text
+CODIGO: INSTALADO
+SHA256: OK
+PERMISSAO: 600
+SINTAXE: OK
+AUTOTESTE: OK
+DISCORD: NAO CONECTADO
+ZIP DOWNLOADS: AINDA PRESENTE
+```
+
+**Evidência:** saída recebida do terminal do operador, não verificação direta do sistema pelo assistente. O código foi colocado em `$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs` segundo essa saída; SHA do script esperado `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`; arquivo com modo `600`; sintaxe e autoteste aprovados. **Não homologado o funcionamento Discord, MCP ou autorização real.**
+
+**Próxima ação única:** limpar exclusivamente `$HOME/Downloads/corvo-guardiao-pacote.zip`, depois de revalidar os dois hashes e os caminhos e confirmar cópia instalada. Não remover outros arquivos, o script instalado, nem bancos. Registrar a saída do comando e confirmar ausência posterior do ZIP.
