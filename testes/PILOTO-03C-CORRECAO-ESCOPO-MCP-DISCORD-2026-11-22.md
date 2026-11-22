@@ -140,3 +140,10 @@ O operador forneceu duas capturas do fluxo de autorização Discord para aplica�
 **VALIDADO NO CENÁRIO VISUAL:** fluxo de autorização em contexto de usuário, adicionando o aplicativo à conta. **NÃO COMPROVADO:** instalação em guilda, processo de bot online, conexão real à API, entrega de DM, processamento de botões, auditoria de aprovação, identidade/ACL no MCP e fechamento completo do PILOTO-03C. A autenticação da conta Discord não prova identidade de persona selecionada no ChatGPT.
 
 **Próxima verificação técnica:** verificar, por um único comando somente de leitura no Ubuntu, disponibilidade do runtime local (Node.js/Python) para serviço independente de aprovação. Não criar aplicação paralela ao Estúdio, não modificar o Estúdio e não solicitar tokens nesta etapa. O serviço definitivo e local de execução exigirá decisão autorizada sobre onde rodar, persistência de credenciais, identidade confiável e reversão.
+
+
+## Ambiente local para o Corvo Guardião — 22/11/2026
+
+O operador executou uma verificação somente de leitura no Ubuntu e retornou: `node: DISPONIVEL - v24.21.0`, `npm: DISPONIVEL`, `python3: DISPONIVEL`, `xclip: DISPONIVEL`. Assim, não é necessário instalar Node/Python para a próxima inspeção. Essa saída não demonstra dependências de bot já instaladas, execução de serviço, entrega de DM nem operação do MCP.
+
+**Próxima ação única:** verificar, somente por listagem de nomes de arquivos, se já existem componentes `discord`, `mcp` ou manifesto de runtime na pasta `/home/gomes/Documentos/ChatGPT/dev`, separada do código do Estúdio. Não imprimir segredos, instalar pacotes ou iniciar servidores.
