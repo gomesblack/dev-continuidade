@@ -3,6 +3,10 @@
 **Data inicial:** 2026-11-21
 **Escopo do repositório:** registros de continuidade, decisões e testes do DEVS. Nova finalidade do projeto: desenvolvimento técnico de aplicações; GPT ESTÚDIO: criação de animes. Repositório atual não recebe automaticamente código operacional nem corpus privado.
 
+## RETOMADA PRIORITÁRIA — PILOTO-03C, MCP GITHUB E DISCORD — 22/11/2026
+
+- **[Registro de escopo fechado e evidências](testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md)** — usuário decidiu concluir a segurança do DEVS antes de estudar o Estúdio; não descartar componentes existentes. O MCP GitHub já lê `gomesblack/dev-continuidade`; ainda alcança indevidamente `gomesblack/alan-estudio-isolado` na instalação `184241271`. Autorizada restrição da instalação (ação no painel GitHub ainda PENDENTE). Discord privado com Aprovar/Negar é requisito futuro imediato, mas **não conectado**. O próximo chat deve ler este registro ANTES de expandir outros projetos e seguir apenas a próxima ação indicada. Nenhuma homologação integral foi declarada.
+
 ## PONTO DE RETOMADA DO ALAN — 22/11/2026
 
 - **[Checkpoint do Alan no repositório isolado](https://github.com/gomesblack/alan-estudio-isolado/blob/main/continuidade/CHECKPOINT-ATUAL.md)** — registrar e recuperar a escolha já aceita do **Discord privado, com configuração inicial única e botões Aprovar/Negar**, o diagnóstico de falha PILOTO-03C, limites, evidências e uma próxima ação. **Requisito documental confirmado; bot Discord, barreira técnica e retomada deste checkpoint em novo chat NÃO homologados.** Antes de pedir PDF/histórico ao responsável, consultar o checkpoint e verificar a conexão atual. Não modificar Estúdio, plugins nem corpus por causa desta nota.
