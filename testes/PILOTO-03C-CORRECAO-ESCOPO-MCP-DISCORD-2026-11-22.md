@@ -80,3 +80,7 @@ O operador enviou cinco capturas da seção **Robô** da aplicação Discord exi
 **Direção técnica:** preferir reaproveitar e restringir a aplicação existente, sujeito à análise de uso/impacto; para piloto de DMs com botões, interações não exigem, por si só, intenções privilegiadas de presença/membros/conteúdo. Não redefinir token nem expor segredos. Identidade de corvo solicitada para o bot; avatar gerado como proposta visual não aprovada nem instalado.
 
 **Próxima verificação:** confirmar se o bot `Neo_matriz` já serve algum sistema ativo ou se está disponível exclusivamente para o piloto, antes de modificar qualquer opção no portal.
+
+## Bot Neo_matriz — decisão de substituição em 22/11/2026
+
+O operador informou expressamente que o bot Discord `Neo_matriz` **não funciona** e manifestou intenção de **apagá-lo** para substituí-lo. Essa é uma informação relatada pelo operador, não um diagnóstico técnico obtido por testes. Capturas anteriores demonstraram que a aplicação Discord e o usuário bot existem no Developer Portal, mas não comprovaram serviço online ou recebimento de interações. Excluir a aplicação não corrige, por si, a ausência de código/serviço e elimina seu ID e credenciais; antes da exclusão definitiva, verificar se há outros usos, dependências ou reversão necessária. **Exclusão ainda NÃO realizada.** O objetivo continua restrito a um bot Discord privado de aprovação vinculado a uma fronteira MCP segura, sem modificar o Estúdio ou seu corpus.
