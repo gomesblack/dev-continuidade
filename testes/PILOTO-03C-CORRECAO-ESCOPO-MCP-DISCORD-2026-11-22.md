@@ -473,3 +473,23 @@ DISCORD GATEWAY: CONECTADO
 **VALIDADO:** instância do bot reiniciou e reconectou ao Gateway com as credenciais existentes, após encerramento anterior por Ctrl+C. **VALIDADO SEPARADAMENTE ANTES DA REINICIALIZAÇÃO:** banco SQLite permaneceu com APPROVED=1, DENIED=1, PENDING=0 após encerramento e `PRAGMA quick_check=ok`. **PENDENTE:** auditoria do mesmo banco em leitura somente (`mode=ro`) enquanto a instância reiniciada está ativa para confirmar registros acessíveis após reabertura; idempotência e expiração; autorização de recursos MCP/GitHub não integrada.
 
 **Próxima ação única:** manter processo Node ativo em seu Terminal e abrir outro Terminal para consultar `aprovacoes.sqlite` exclusivamente com `mode=ro`, `PRAGMA query_only=ON`, contagens APPROVED/DENIED/PENDING e quick_check; não expor IDs/token, não criar banco nem acionar comandos novos Discord.
+
+
+## SQLite após reinício: APPROVED 1, DENIED 1, PENDING 0 e quick_check OK (22/11/2026)
+
+Operador retornou de leitura SQLite somente de consulta com instância reiniciada e Gateway Discord conectado:
+
+```text
+SQLITE: LEITURA APOS REINICIO
+APROVADOS: 1
+NEGADOS: 1
+PENDENTES: 0
+INTEGRIDADE: OK
+PERSISTENCIA: VALIDADA
+```
+
+**VALIDADO com evidência operacional:** o SQLite preservou e disponibilizou as duas decisões através de encerramento e reinício do processo Node; `PRAGMA quick_check` retornou `ok`. Bot `--run` permaneceu ligado. **PENDENTE:** duplo processamento, pedido expirado, autorização real MCP/GitHub.
+
+**Inspeção do código original instalada (fonte SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`):** a transição é SQL atômica `UPDATE approvals SET status=?, decided_at=? WHERE id=? AND status='PENDING' AND expires_at>?`; atualização só deve ter `changes===1` na primeira decisão. O handler edita a mensagem retirando botões via `components:[]`. A verificação de expiração usa `expires_at` em milissegundos, TTL 5 minutos. **Limitação do protótipo:** um pedido expirado permanece marcado `PENDING` na tabela, sem limpeza ou coluna de estado `EXPIRED`; sua contagem agregada inclui pendências expiradas. Nada disso comprova controle de permissões em MCP/GitHub.
+
+**Próxima ação única recomendada:** criar outro pedido fictício com `/corvo_teste`, não decidir por pelo menos 6 minutos, depois clicar em um botão antigo para observar resposta privada `Pedido expirado. Nenhuma nova autorização.`. Não usar esse teste como autorização real. Em seguida auditar a ausência de nova linha aprovada/negada e discutir limpeza segura de expirados sem alterar dados prematuramente.
