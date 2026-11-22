@@ -1,5 +1,10 @@
 # Índice de continuidade — DEVS
 
+## Checkpoint vigente de 22/11/2026 — Discord ↔ Gateway Core
+
+Aprovação e recusa da leitura fictícia via DM validadas no Ubuntu. Ambas as decisões e os eventos de auditoria foram relidos em `gateway-piloto.sqlite`, com integridade OK. Próxima ação: iniciar o pedido por um cliente MCP e conferir o mesmo ID na DM e no SQLite. OAuth, túnel e executor GitHub seguem pendentes. [Registro principal](testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
+
+
 ## STATUS ATUAL DO PILOTO-03C — 22/11/2026, APÓS GATEWAY CORE v0.1
 
 O Corvo Guardião foi instalado e validado no Discord (DM, slash, Aprovar/Negar, expiração e SQLite durável). O Gateway Core v0.1 foi **instalado no Ubuntu**, SHA e permissões 600 conferidos, sintaxe e autoteste offline OK, bot original preservado. O servidor MCP, OAuth, Tunnel e executor GitHub NÃO estão integrados e NÃO foram validados. A instalação GitHub 184241271 lista somente dev-continuidade; tentativa de leitura do Alan isolado retornou HTTP 404. Ação seguinte: planejar e preparar os adaptadores confiáveis do Gateway sem credencial GitHub nem mudanças no Estúdio. [Histórico atualizado](testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md) e [contrato](contratos/PILOTO-03C-GATEWAY-MCP-AUTORIZACAO-v0.1.md). Descrições históricas abaixo podem estar desatualizadas.

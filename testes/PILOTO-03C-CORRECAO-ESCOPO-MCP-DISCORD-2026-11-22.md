@@ -1,5 +1,19 @@
 # PILOTO-03C — Correção de escopo, MCP e Discord (22/11/2026)
 
+## Checkpoint vigente de 22/11/2026 — Discord ↔ Gateway Core validado no piloto
+
+O operador instalou a entrada e o adaptador no Ubuntu com Node v24.21.0. A saída confirmou SHA-256, sintaxe e hashes do bot original e do Core. O piloto usou `gateway-piloto.sqlite` separado de `aprovacoes.sqlite`. O Corvo conectou ao Discord e entregou em DM dois pedidos de leitura fictícia de `pilot/fixture/fixture.txt`, iniciados por `/corvo_teste`.
+
+| Pedido | Decisão no Discord | Estado e eventos relidos no SQLite |
+|---|---|---|
+| `ba8a3760-312b-4610-8730-baee48de8cbf` | Aprovar | `APPROVED` · `REQUESTED` → `APPROVED` |
+| `2888309c-bbae-446a-846f-0cd36dca4f19` | Negar | `DENIED` · `REQUESTED` → `DENIED` |
+
+As capturas do operador mostram os mesmos IDs no terminal, nas confirmações do Discord e na consulta em modo de leitura. O processo do piloto foi encerrado com Ctrl+C. O banco retornou `INTEGRIDADE: OK` e `PERSISTÊNCIA DO PILOTO: OK`.
+
+**Próxima ação:** iniciar a mesma solicitação fictícia por um cliente MCP e correlacionar seu ID com a DM e a auditoria no SQLite. OAuth, túnel, autorização por persona e execução no GitHub seguem pendentes. O PILOTO-03C global continua em andamento.
+
+
 **Estado deste registro:** EM ANDAMENTO; não homologado.
 **Responsável pela decisão:** operador do projeto. **Escopo autorizado:** corrigir falha PILOTO-03C, aproveitar integração GitHub existente, estudar/configurar fluxo de aprovação Discord apenas com acesso e permissão reais, validar e registrar histórico. Não desenvolver o Estúdio nesta etapa.
 

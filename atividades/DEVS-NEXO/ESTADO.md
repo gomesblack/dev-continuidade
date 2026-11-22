@@ -1,5 +1,10 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## Checkpoint vigente de 22/11/2026 — Discord ↔ Gateway Core
+
+Aprovação e recusa da leitura fictícia via DM validadas no Ubuntu. Ambas as decisões e os eventos de auditoria foram relidos em `gateway-piloto.sqlite`, com integridade OK. Próxima ação: iniciar o pedido por um cliente MCP e conferir o mesmo ID na DM e no SQLite. OAuth, túnel e executor GitHub seguem pendentes. [Registro principal](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
+
+
 ## CHECKPOINT MAIS RECENTE — GATEWAY CORE INSTALADO EM 22/11/2026
 
 O operador confirmou **GATEWAY CORE: INSTALADO; HASH: OK; PERMISSAO: 600; SINTAXE: OK; AUTOTESTE OFFLINE: OK; BOT ORIGINAL: INTACTO; MCP/GITHUB: AINDA NAO INTEGRADOS**. A funcionalidade de aprovação Discord fictícia e SQLite durável foi demonstrada anteriormente; não se converteu em autorização GitHub real. OpenAI Platform mostrou sem túneis criados e ChatGPT exibiu opção Tunnel, mas OAuth, Gateway MCP HTTP e adaptadores Discord/GitHub ainda não existem. Ponto de retomada e provas completas: [PILOTO-03C](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md). Próxima ação de engenharia: projetar adaptadores confiáveis preservando script original e bancadas, com política default-deny, sem tocar no Estúdio. Estados antigos abaixo são históricos.
