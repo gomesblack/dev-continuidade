@@ -84,3 +84,10 @@ O operador enviou cinco capturas da seção **Robô** da aplicação Discord exi
 ## Bot Neo_matriz — decisão de substituição em 22/11/2026
 
 O operador informou expressamente que o bot Discord `Neo_matriz` **não funciona** e manifestou intenção de **apagá-lo** para substituí-lo. Essa é uma informação relatada pelo operador, não um diagnóstico técnico obtido por testes. Capturas anteriores demonstraram que a aplicação Discord e o usuário bot existem no Developer Portal, mas não comprovaram serviço online ou recebimento de interações. Excluir a aplicação não corrige, por si, a ausência de código/serviço e elimina seu ID e credenciais; antes da exclusão definitiva, verificar se há outros usos, dependências ou reversão necessária. **Exclusão ainda NÃO realizada.** O objetivo continua restrito a um bot Discord privado de aprovação vinculado a uma fronteira MCP segura, sem modificar o Estúdio ou seu corpus.
+
+
+## Evidência de remoção de aplicativo Discord — 22/11/2026
+
+O operador apresentou captura do **Discord Developer Portal > Aplicativos** após manifestar intenção de excluir o bot antigo `Neo_matriz`. A lista aparece vazia com a mensagem **“Você ainda não tem nenhum aplicativo. :(”**. Isso sustenta que a aplicação antiga não está mais listada na conta exibida. **A captura não é um comprovante independente da API de exclusão**, e a exclusão foi ação do operador, não do assistente. Não presumir recuperação do token ou reutilização do antigo ID.
+
+**Próxima ação única:** operador selecionar **Novo aplicativo**, para configurar novo bot destinado a solicitar aprovações privadas, mantendo o nome oficial do estúdio **Corvalume Studios** separado do nome do bot. Avatar de corvo é identidade desejada para o bot, não aprovação do logo institucional. Serviço de interação, MCP de autorização e teste de funcionamento continuam pendentes. Não guardar tokens em chat nem GitHub.
