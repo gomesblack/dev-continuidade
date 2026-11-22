@@ -253,3 +253,21 @@ OUTROS DOWNLOADS: NAO ALTERADOS
 **Verificação do script-fonte no ambiente do assistente:** fonte SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712` prevê `owner-id.txt` e `token.txt` no diretório privado com permissão 600; ambos serão necessários à execução real e NÃO foram declarados criados. Nenhum token deve ser colado em conversa, GitHub ou comando gravado no histórico de shell. Antes de rodar, definir ID autorizado do operador e inserir token de forma local oculta, validando opções e riscos. Prototipagem autoriza apenas teste fictício de botões; não autoriza GitHub/MCP.
 
 **Próxima ação única:** obter o ID numérico da conta Discord que vai aprovar decisões, pelo recurso Copiar ID do Discord (Developer Mode), sem credenciais; confirmar para preparar o arquivo privado `owner-id.txt` no Ubuntu. Após criar a identidade local, configurar token de forma segura e só então iniciar teste sintético real de DM.
+
+
+## Conta autorizadora registrada em arquivo privado — 22/11/2026
+
+O operador retornou ao chat após executar o comando de criação do arquivo local de identificação do responsável:
+
+```text
+IDENTIDADE: REGISTRADA
+PERMISSAO: 600
+CONTEUDO: VERIFICADO
+DISCORD: AINDA NAO CONECTADO
+```
+
+**Comprovado por retorno do Ubuntu:** arquivo `$HOME/.local/share/corvo-guardiao/owner-id.txt` criado e verificado com permissão 600. O número completo não é repetido neste registro. Não inferir autenticação no Discord a partir de dado local não comprovado.
+
+**Código reexaminado no ambiente do assistente:** `/mnt/data/corvo-guardiao.mjs` tem SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`; em `--run` carrega `owner-id.txt` e `token.txt` privados. `--self-test` não conecta à API Discord. O script em `--run` pode registrar comando global de teste, abrir Gateway e gravar SQLite: essas são ações REAIS e não realizadas até agora.
+
+**Próxima ação única:** no Discord Developer Portal > Corvo Guardião > Robô, gerar/recuperar token de bot e usar **Copiar** localmente, sem enviar token por chat, imagens ou GitHub; se apenas `Redefinir token` estiver disponível, avisar que isso invalida token anterior e só seguir se o operador confirmar que não existe serviço dependente (o bot é novo e não há serviço demonstrado). Em seguida instalar token somente no arquivo privado `token.txt` no Ubuntu sem deixar literal em shell history. Nenhuma conexão Discord/GitHub foi iniciada.
