@@ -376,3 +376,12 @@ DISCORD GATEWAY: CONECTADO
 O operador enviou captura da conversa privada com Corvo Guardião mostrando o autocomplete `/corvo_teste` e a descrição **"Teste fictício de aprovação por mensagem privada"**. A sugestão visível comprova a **propagação/disponibilidade do comando para o usuário**, mas **não** sua execução. O bot havia mostrado Gateway conectado no Terminal na etapa anterior.
 
 **Próxima ação única:** operador selecionará `/corvo_teste` no menu de sugestões, enviará o comando no Discord e aguardará a DM com dois botões. Não clicar em Aprovar/Negar antes de capturar sua aparição. Continuam pendentes: mensagem de solicitação interativa, decisão do usuário, persistência, controle de acesso MCP/GitHub.
+
+
+## Comando executado — DM com Aprovar/Negar exibidos (22/11/2026)
+
+O operador enviou captura Discord da DM do Corvo Guardião, horário 02:49 de 22/11/2026, confirmando que `/corvo_teste` foi **executado** e o bot devolveu uma resposta efêmera `Teste iniciado. Verifique a mensagem privada do Corvo Guardião.` Na mesma captura há mensagem privada **`Corvo Guardião — teste sem acesso real`** com solicitante `teste local`, ação `simular autorização`, recurso `nenhum`, validade `5 minutos`, botões visualmente presentes **Aprovar** (verde) e **Negar** (vermelho).
+
+**VALIDADO:** execução de comando no Discord, resposta efêmera, entrega da DM com dois componentes visíveis. **PENDENTE:** evento de clique, resposta, gravação em banco SQLite, controle de consumo único/expiração e resistência a acesso de outros usuários. Nenhum acesso GitHub/MCP foi exercido.
+
+**Próxima ação única:** com o serviço `--run` ainda aberto e dentro de 5 min de validade, operador clica **Negar** na solicitação fictícia e fornece captura da resposta do Discord e/ou Terminal; avaliar efeito observado. Caso expirada, repetir `/corvo_teste` para obter novo pedido; não apagar banco nem editar token.
