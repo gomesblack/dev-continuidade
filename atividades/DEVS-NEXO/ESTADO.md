@@ -2,6 +2,9 @@
 
 ## ATUALIZAÇÃO PRIORITÁRIA — PILOTO-03C, MCP E DISCORD — 22/11/2026
 
+**REGRA OPERACIONAL TRANSVERSAL DE ARQUIVOS — APROVADA EM 22/11/2026:** Downloads apenas como área temporária. Todo artefato validado deve ser instalado/guardado no diretório correto, com integridade e permissões verificadas. Testes reprovados ou abandonados devem ser removidos do computador após identificação, salvamento da evidência mínima e autorização de exclusão pontual. Não apagar Downloads em massa, backups, corpus ou arquivos do Estúdio sem verificação e consentimento específico. Arquivo [REGRA-OPERACIONAL-ARQUIVOS-LOCAIS-v1.0.md](../../configuracao/REGRA-OPERACIONAL-ARQUIVOS-LOCAIS-v1.0.md). A versão ZIP do Corvo Guardião continua aguardando verificação e destinação definitiva; não foi excluída.
+
+
 **HOSPEDAGEM 24 HORAS (pedido do operador, 22/11/2026):** operador deseja bot Corvo Guardião disponível mesmo com Ubuntu desligado. Avaliadas opções: Cloudflare Workers + D1 gratuito como piloto HTTP event-driven (100.000 requests/dia, até 10 ms CPU/execução; D1 com limites), Railway Hobby mínimo US$5/mês always-on e Render Free com suspensão após 15 minutos (inadequado para 3 s do Discord). [Relatório de avaliação, sem implementação](../../arquitetura/CORVO-GUARDIAO-HOSPEDAGEM-24H-AVALIACAO-2026-11-22.md). Bot está autorizado em conta Discord, mas nenhuma DM ou botão foi comprovado. **Próxima ação única:** confirmar se há conta Cloudflare do operador, sem pedir segredos. Escolha de implantação e solução da autenticação por persona ainda pendentes.
 
 
