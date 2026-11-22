@@ -277,3 +277,18 @@ DISCORD: AINDA NAO CONECTADO
 O operador enviou captura do Terminal mostrando a tentativa de redirecionar a área de transferência para `$HOME/.local/share/corvo-guardiao/token.txt`, protegida com `set -C`. O shell retornou `impossível sobrescrever arquivo existente` e `ABORTADO`. **Fato comprovado:** o caminho já existe; **não está comprovado** se o arquivo contém um token válido, se está vazio ou se a primeira tentativa já gravou credencial. Não houve sobrescrita nessa segunda tentativa.
 
 **Próxima ação única:** inspeção de metadados do arquivo existente, sem exibir segredo, sem ler clipboard e sem mudar token. Para preservar a possibilidade de o token ainda estar na área de transferência, o operador deve digitar o comando curto manualmente e enviar captura do resultado; não usar um botão Copiar ou copiar a saída via xclip até saber se o token foi gravado.
+
+
+## Token local existente com 139 bytes e modo 600 — captura do Ubuntu (22/11/2026)
+
+O operador forneceu captura do Terminal mostrando:
+
+```text
+bash: .../token.txt: impossível sobrescrever arquivo existente
+ABORTADO
+TAMANHO=139 PERMISSAO=600 TIPO=arquivo comum
+```
+
+**Comprovado:** `$HOME/.local/share/corvo-guardiao/token.txt` já existe, com 139 bytes, modo 600 e tipo arquivo regular. O comando com `set -C` impediu sobrescrita. **Não está comprovado** se a credencial contém token de bot no formato esperado ou se autentica no Discord. O conteúdo e o próprio token não foram lidos pelo assistente, não foram gravados no GitHub, nem devem ser mostrados.
+
+**Próxima ação única:** verificar *offline* formato textual, permissões e proprietário do arquivo existente e do ID da conta, com script que só imprime estados resumidos, sem token e sem rede. Em seguida, somente mediante retorno OK, testar autenticação Discord com chamada API controlada, sem iniciar serviço `--run` (que registra comandos e abre SQLite/Gateway).
