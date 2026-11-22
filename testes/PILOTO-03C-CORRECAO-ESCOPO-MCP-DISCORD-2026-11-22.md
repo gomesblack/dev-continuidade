@@ -521,3 +521,12 @@ PENDENTES VALIDOS: 0
 **Inspeção da fonte original `/mnt/data/corvo-guardiao.mjs` (SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`)**: o processamento realiza `UPDATE approvals SET status=?, decided_at=? WHERE id=? AND status='PENDING' AND expires_at>?` e confere `.changes===1`. Isso cria guarda SQL atômica para consumo único, mas ainda não comprova concorrência real. A interface remove os botões quando uma decisão é aceita e não os remove quando recusa expirada. A ausência de status `EXPIRED` no CHECK do esquema impede reclassificação simples; mudanças exigem migração planejada, backup e autorização expressa, sem alterar SQLite produtivo nesta fase.
 
 **Próxima ação única sugerida:** abrir a DM Corvo Guardião em uma segunda aba do navegador para permitir ensaio controlado de tentativa repetida na *mesma solicitação fictícia*. Não clicar nem criar novo comando nesta rodada. Depois enviar orientação sequencial para novo `/corvo_teste` e clique de duas abas, sem acesso real. Não iniciar mais de um processo Node.
+
+
+## Segunda aba do Discord abriu pedido expirado — não constitui teste de duplo consumo (22/11/2026)
+
+O operador abriu corretamente **duas abas do Chrome** para a mesma DM do Corvo Guardião. Em vez de criar novo pedido, clicou em `Negar` no pedido antigo criado às 03:08, que já havia vencido. As capturas de 03:21 mostram dois retornos efêmeros `Pedido expirado. Nenhuma nova autorização.` (às 03:16 e 03:20) e o pedido de 03:08 ainda exibe botões `Aprovar`/`Negar`.
+
+**Validado:** a segunda aba abre a DM correta e o bot repete a recusa ao clicar em botão de pedido vencido. **NÃO validado:** consumo único de pedido já aprovado/negado (isto não é uma duplicação de decisão autorizada), nem concorrência entre duas decisões. **Problema de interface:** botões de pedidos vencidos persistem na mensagem original, causando confusão, ainda que o processamento negue a ação. Nenhuma autorização de MCP/GitHub ocorreu.
+
+**Próxima ação única:** manter Node `--run` em execução, usar apenas uma aba do Discord para criar **novo** pedido `/corvo_teste`, não clicar ainda e confirmar a aparição do pedido novo e hora. A segunda aba permanece aberta para fase posterior do teste; evitar repetição de cliques nos pedidos das 03:08. Teste de consumo único somente numa solicitação ainda válida.
