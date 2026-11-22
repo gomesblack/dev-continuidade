@@ -61,3 +61,9 @@ O operador alterar a instalação GitHub `184241271` em `https://github.com/sett
 - Nome sugerido **apenas para decisão** do bot operacional: **Corvalume Studios | Autorizações**. Confirmar com o operador a grafia oficial do estúdio e a identificação do bot.
 - O operador relatou bot Discord antigo; reaproveitamento versus recriação ainda exige inspeção de suas configurações e autorização. Nenhuma aplicação Discord/bot/token foi criada, alterada, conectada ou testada.
 - A imagem foi recebida nesta conversa, mas não foi transferida para o repositório privado ou ao Discord.
+
+## Correção de identidade — decisão do operador (22/11/2026)
+
+- **Corvalume Studios é o nome oficial do ESTÚDIO**, confirmado pelo operador; **NÃO é o nome do bot Discord**.
+- O bot Discord **já existe**, mas seu nome, identificador, permissões, configuração e estado de conexão ainda não foram examinados. Não recriar, renomear, excluir ou redefinir token sem inventário, impacto, autorização e possibilidade de reversão.
+- Próxima verificação: localizar o bot existente no Discord Developer Portal e inspecionar somente metadados não secretos, preferencialmente por captura de tela. Não solicitar ou exibir token/segredo de cliente.
