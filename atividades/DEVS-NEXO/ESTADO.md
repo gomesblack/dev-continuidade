@@ -1,5 +1,10 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT MAIS RECENTE — GATEWAY CORE INSTALADO EM 22/11/2026
+
+O operador confirmou **GATEWAY CORE: INSTALADO; HASH: OK; PERMISSAO: 600; SINTAXE: OK; AUTOTESTE OFFLINE: OK; BOT ORIGINAL: INTACTO; MCP/GITHUB: AINDA NAO INTEGRADOS**. A funcionalidade de aprovação Discord fictícia e SQLite durável foi demonstrada anteriormente; não se converteu em autorização GitHub real. OpenAI Platform mostrou sem túneis criados e ChatGPT exibiu opção Tunnel, mas OAuth, Gateway MCP HTTP e adaptadores Discord/GitHub ainda não existem. Ponto de retomada e provas completas: [PILOTO-03C](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md). Próxima ação de engenharia: projetar adaptadores confiáveis preservando script original e bancadas, com política default-deny, sem tocar no Estúdio. Estados antigos abaixo são históricos.
+
+
 ## ATUALIZAÇÃO PRIORITÁRIA — PILOTO-03C, MCP E DISCORD — 22/11/2026
 
 **REGRA OPERACIONAL TRANSVERSAL DE ARQUIVOS — APROVADA EM 22/11/2026:** Downloads apenas como área temporária. Todo artefato validado deve ser instalado/guardado no diretório correto, com integridade e permissões verificadas. Testes reprovados ou abandonados devem ser removidos do computador após identificação, salvamento da evidência mínima e autorização de exclusão pontual. Não apagar Downloads em massa, backups, corpus ou arquivos do Estúdio sem verificação e consentimento específico. Arquivo [REGRA-OPERACIONAL-ARQUIVOS-LOCAIS-v1.0.md](../../configuracao/REGRA-OPERACIONAL-ARQUIVOS-LOCAIS-v1.0.md). A versão ZIP do Corvo Guardião continua aguardando verificação e destinação definitiva; não foi excluída.
