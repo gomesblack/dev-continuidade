@@ -670,3 +670,26 @@ printf '%s  %s\\n' '8b855f55ff75ec44a0a73eed31b682cab4da8f0ceff0f402812af7868b60
 ```
 
 Voltar ao chat com **Ctrl+V** da saída resumida. **Não declarar INSTALADO** antes de confirmação Ubuntu. O módulo ainda não é integração MCP operacional. Não editar secrets, servidor/SQLite/túnel ou Estúdio nesta rodada. Em novo chat: consultar este registro e seus SHA-256, baixar novamente se necessário; nunca reutilizar ZIP de hash provisório como o final.
+
+
+## Ubuntu: Gateway Core v0.1 instalado e autoteste offline aprovado (04:14) — 22/11/2026
+
+O operador invocou explicitamente o plugin `Alan Nicolas fechado` e retornou após executar o instalador do pacote Gateway v0.1 no Ubuntu:
+
+```text
+GATEWAY CORE: INSTALADO
+HASH: OK
+PERMISSAO: 600
+SINTAXE: OK
+AUTOTESTE OFFLINE: OK
+BOT ORIGINAL: INTACTO
+MCP/GITHUB: AINDA NAO INTEGRADOS
+```
+
+A captura mostra `corvo-gateway-modulo-v0.1.zip` baixado no Chrome (8,2 KB, concluído); o resultado textual acima foi apresentado pelo operador, não por execução remota do assistente no computador. O pacote final no ambiente desta conversa foi revalidado com `SHA256=8b855f55ff75ec44a0a73eed31b682cab4da8f0ceff0f402812af7868b60ac2e`; o `corvo-guardiao.mjs` original local deste ambiente apresenta `SHA256=28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`. No pacote, o módulo `corvo-gateway-core.mjs` foi inspecionado: exporta `initializeGateway`, sem adaptadores de OAuth/Discord/GitHub por padrão; não inicia servidor MCP nem realiza chamadas de rede no próprio módulo.
+
+**Estado deste marco: INSTALADO e autoteste OFFLINE validado pelo resultado do Ubuntu. NÃO INTEGRADO nem VALIDADO ponta a ponta como MCP/GitHub.** A pasta permanente é `$HOME/.local/share/corvo-guardiao/`; módulo instalado `corvo-gateway-core.mjs` com modo 600; bot original preservado. O ZIP em Downloads é apenas arquivo temporário de instalação e só deve ser retirado posteriormente com verificação segura.
+
+**Não confundir com operação real:** os testes offline exercitam classes de decisão, expiração, acesso negado, idempotência e executor sintético em SQLite em memória, não o cliente ChatGPT, OAuth, Tunnel ou API GitHub. A limitação da instalação GitHub 184241271 continua como mitigação: só repo `gomesblack/dev-continuidade`, Alan isolado HTTP 404.
+
+**Ponto seguro de retomada:** verificar o mecanismo para integrar adaptadores confiáveis de autenticação/OAuth, eventos Discord e transport MCP na mesma aplicação, inicialmente SEM credencial GitHub e SEM iniciar servidor; desenhar alteração mínima preservando `corvo-guardiao.mjs` e `aprovacoes.sqlite`. Só chamar integrado após testes em Ubuntu e cliente ChatGPT. Procedimento Ubuntu: um comando por rodada, botão Copiar, resultado Ctrl+V; não acessar Google Drive nem alterar Estúdio. Manter registro principal deste PILOTO-03C.
