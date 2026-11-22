@@ -599,3 +599,10 @@ Análise documental autorizada pelo operador (pedido `OK`). A documentação ofi
 Foi criado e relido o contrato proposto [PILOTO-03C-GATEWAY-MCP-AUTORIZACAO-v0.1.md](../contratos/PILOTO-03C-GATEWAY-MCP-AUTORIZACAO-v0.1.md), commit **632639751afa06f256d68bec273c195e414e6806**. Documento define OAuth/identidade técnica, operações congeladas, escopo credencial/repo, aprovação discord única, falha fechada, auditoria, testes negativos e limites. **Estado PREPARADO, NÃO INSTALADO/NÃO VALIDADO**. Nenhum código do Estúdio, plugin, bot, instalação GitHub ou token foi modificado.
 
 **Próxima ação única:** conferir na interface ChatGPT Plugins se o operador dispõe de `Add custom MCP server` e `Tunnel` — sem criar/instalar nem informar credenciais — para selecionar caminho realista de implementação.
+
+
+## Inspeção da interface Plugins: busca de Secure MCP Tunnel não verifica disponibilidade (22/11/2026)
+
+O operador apresentou captura da página ChatGPT > Plugins com a busca textual `Secure MCP Tunnel`, que retornou `Nenhum plugin encontrado`; aparece botão **Adicionar** com menu suspenso no canto superior direito. **Comprovado apenas:** ausência de resultado na busca do catálogo para esse termo. **Não comprovado:** indisponibilidade de `Add custom MCP server` ou da opção `Tunnel`, pois o menu **Adicionar** não foi aberto na captura.
+
+**Próxima ação única:** limpar o texto da pesquisa, abrir menu **Adicionar**, fotografar opções, sem instalar ou cadastrar servidor. Usar o resultado real da interface para decidir caminho. O contrato `contratos/PILOTO-03C-GATEWAY-MCP-AUTORIZACAO-v0.1.md` permanece PREPARADO, sem implantação. Não modificar Ubuntu, GitHub, plugin ou Estúdio.
