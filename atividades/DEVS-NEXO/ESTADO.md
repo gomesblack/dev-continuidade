@@ -2,6 +2,9 @@
 
 ## ATUALIZAÇÃO PRIORITÁRIA — PILOTO-03C, MCP E DISCORD — 22/11/2026
 
+**PILOTO-03C — STATUS DE ACESSO GITHUB VERIFICADO EM 22/11/2026:** alteração da instalação `184241271` efetuada pelo operador. A lista atual da instalação retorna somente `gomesblack/dev-continuidade`. Leitura de `INDICE.md` do DEVS **PERMITIDA**; leitura da fixture sintética de `gomesblack/alan-estudio-isolado` **NEGADA**, erro real HTTP 404 (não 403). A vulnerabilidade de leitura pelo conector compartilhado foi mitigada nesta instalação; **não há autorização por persona homologada**. Bot Discord, ponte MCP restrita e validação ponta a ponta **PENDENTES**. Ver [evidência](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
+
+
 **Escopo do chat de transição:** terminar a correção da leitura indevida (PILOTO-03C), manter conexão GitHub `gomesblack/dev-continuidade` via MCP já existente, preparar integração de aprovação privada pelo Discord com botões Aprovar/Negar, validar e documentar. **Não mexer no Estúdio ou recriar seu código**. Direção confirmada: DEVS será responsável pela engenharia do Estúdio; preservar o que funcionar e estudar incompatibilidades somente depois. Registro detalhado: [PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
 
 **Evidência atual:** esta conexão GitHub, instalação `184241271`, ainda oferece os dois repositórios privados. O usuário autorizou retirar o repositório Alan da instalação mantendo DEVS, mas o controle de seleção de repositórios requer ação no GitHub e não foi alterado pelo assistente. Acesso ao índice DEVS por MCP já foi observado. Discord e autorização fina não estão conectados/homologados.
