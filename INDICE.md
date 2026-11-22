@@ -1,5 +1,10 @@
 # Índice de continuidade — DEVS
 
+## STATUS ATUAL DO PILOTO-03C — 22/11/2026, APÓS GATEWAY CORE v0.1
+
+O Corvo Guardião foi instalado e validado no Discord (DM, slash, Aprovar/Negar, expiração e SQLite durável). O Gateway Core v0.1 foi **instalado no Ubuntu**, SHA e permissões 600 conferidos, sintaxe e autoteste offline OK, bot original preservado. O servidor MCP, OAuth, Tunnel e executor GitHub NÃO estão integrados e NÃO foram validados. A instalação GitHub 184241271 lista somente dev-continuidade; tentativa de leitura do Alan isolado retornou HTTP 404. Ação seguinte: planejar e preparar os adaptadores confiáveis do Gateway sem credencial GitHub nem mudanças no Estúdio. [Histórico atualizado](testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md) e [contrato](contratos/PILOTO-03C-GATEWAY-MCP-AUTORIZACAO-v0.1.md). Descrições históricas abaixo podem estar desatualizadas.
+
+
 **Data inicial:** 2026-11-21
 **Escopo do repositório:** registros de continuidade, decisões e testes do DEVS. Nova finalidade do projeto: desenvolvimento técnico de aplicações; GPT ESTÚDIO: criação de animes. Repositório atual não recebe automaticamente código operacional nem corpus privado.
 
