@@ -125,6 +125,9 @@ O operador mostrou duas capturas da seção Instalação > Configurações padr�
 
 ## Escopos após salvamento, captura 22/11/2026 01:15
 
+**TELA OAUTH DISCORD — 22/11/2026:** captura do fluxo do Corvo Guardião apresenta “quer acessar sua conta Discord”, com permissões visíveis “Criar comandos” e “Enviar para você mensagens diretas” e botão **Autorizar**. Apesar do passo anterior “Adicionar ao servidor”, a tela corrente refere-se a autorizar na **conta Discord do usuário**; nenhuma guilda/servidor está identificada nessa captura. Não afirmar instalação em servidor, integração ativa nem segurança MCP. O usuário também solicitou instruções com letras maiores e botões reais para copiar textos sem seleção manual, como padrão transversal; referência [padrão v1.0](../configuracao/PADRAO-UNIVERSAL-LEGIBILIDADE-COPIA-v1.0.md).
+
+
 O operador apresentou nova captura da página **Instalação** de `Corvo Guardião`, app `1573911237044207646`, após orientação para salvar. Os escopos exibidos são `applications.commands` na instalação de usuário e `applications.commands` + `bot` na instalação de guilda. Na captura **não aparece** a barra de alterações não salvas. O campo Permissões mostra o texto `ar` sem uma permissão selecionada visível; pode ser somente um filtro de busca. **Persistência no servidor Discord e bot instalado/online não foram verificados independentemente**, pois não houve releitura via API Discord nem teste de instalação. Nenhum token revelado.
 
 **Próxima ação única:** operador voltar à parte superior da página Instalação e abrir o link fornecido pelo Discord, sem concluir a autorização antes da revisão dos escopos exibidos. Instalar um bot não equivale a implementar o serviço de aprovações privadas nem o controle MCP de recursos.
