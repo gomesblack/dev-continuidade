@@ -399,3 +399,17 @@ DECISAO FICTICIA: NEGADO
 **VALIDADO por evidência visual:** interação de negação recebida e processada no Gateway, resposta do bot e edição da mensagem da DM. **Relato do código:** `consume.run(status,...).changes` atualiza `approvals` em SQLite apenas se `status='PENDING'` e não expirou; retira componentes da mensagem após decisão, porém **consulta independente do SQLite e teste de segunda decisão ainda pendentes**. Não confundir essa prova com controle real de acesso GitHub/MCP, ainda não conectado. Sem segredos no registro.
 
 **Próxima ação única:** repetir `/corvo_teste` para produzir **novo pedido fictício** e selecionar **Aprovar** enquanto o Terminal estiver executando o serviço, em até 5 minutos; capturar resposta do Discord e linha `DECISAO FICTICIA: APROVADO` no Terminal. Nenhuma permissão real é dada pelo protótipo.
+
+
+## Decisão fictícia APROVADA validada visualmente e no Terminal — 22/11/2026
+
+O operador apresentou três capturas (Discord e Ubuntu) do segundo teste, por volta das 02:57–02:58 em 22/11/2026. No Discord, `/corvo_teste` foi executado outra vez, uma segunda DM com os botões `Aprovar`/`Negar` apareceu e, após clique em `Aprovar`, a mensagem foi editada para **`Teste APROVADO`** acompanhada de `Registro local confirmado. Nenhum acesso ao GitHub/MCP foi executado.` O Terminal com processo Node `--run` ativo mostrou:
+
+```text
+PEDIDO FICTICIO: ENVIADO (nenhum acesso foi concedido)
+DECISAO FICTICIA: APROVADO
+```
+
+**VALIDADO por evidência de execução:** fluxo de aprovação no Gateway, resposta da interação, atualização da mensagem; previamente o caminho de negação havia sido validado. **AINDA NÃO VALIDADO INDEPENDENTEMENTE:** conteúdo durável do banco SQLite, bloqueio de clique duplicado, expiração após 5 min, controles contra outro usuário; e **NÃO IMPLEMENTADO**: autorização real MCP/GitHub. O protótipo `corvo-guardiao.mjs` contém um `UPDATE approvals SET status=?, decided_at=? WHERE id=? AND status='PENDING' AND expires_at>?` e busca status no banco; isso é evidência de código, não comprovação de comportamento concorrente ou persistência após reinício.
+
+**Próxima ação única:** abrir *outra* janela de Terminal no Ubuntu sem encerrar o processo Node ativo e usar conexão SQLite em **modo somente leitura** `mode=ro` para contar linhas `APPROVED`/`DENIED`/`PENDING` no banco `$HOME/.local/share/corvo-guardiao/aprovacoes.sqlite`, validando metadados e nunca abrindo em modo normal, migrando ou registrando credenciais. Esse teste lê somente resultados agregados, sem UUIDs ou segredos. Depois testar consumo único e persistência após reinício.
