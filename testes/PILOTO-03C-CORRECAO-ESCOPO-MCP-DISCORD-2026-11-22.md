@@ -653,3 +653,20 @@ O operador compartilhou captura de `https://platform.openai.com/settings/organiz
 **Estado operacional:** PREPARADO no chat; **NÃO INSTALADO** no Ubuntu; **NÃO INTEGRADO** ao `corvo-guardiao.mjs` em execução; não há servidor MCP, autenticação OAuth real, tunnel-client, túnel Platform, token de GitHub ou executor remoto. NÃO DECLARAR PILOTO-03C CONCLUÍDO.
 
 **Próxima ação única:** operador baixar `corvo-gateway-modulo-v0.1.zip` pelo link fornecido nesta conversa para `$HOME/Downloads`. Na rodada seguinte, realizar UM comando Ubuntu que antes de escrever valide SHA ZIP, conteúdo do módulo, ausência de destino e modo da pasta, integridade do script do bot original, então instale somente `corvo-gateway-core.mjs` em `$HOME/.local/share/corvo-guardiao` com permissão 600, sem editar `aprovacoes.sqlite`, token ou script original. Conferir resultado e autoteste local. Não apagar ZIP antes de confirmar instalação. Regras Downloads como staging. Se o chat acabar, este checkpoint é referência para retomada, não pedir histórico PDF antes de ler GitHub.
+
+
+## PACOTE FINAL PARA INSTALAÇÃO CONTROLADA — ZIP executável com verificação SHA (22/11/2026)
+
+**Importante: ESTA VERSÃO FINAL SUBSTITUI O SHA DO ZIP PROVISÓRIO REGISTRADO ANTES.** Depois da primeira preparação do módulo, foi incorporado instalador Python `__main__.py` diretamente ao ZIP. O módulo fonte `corvo-gateway-core.mjs` permaneceu idêntico. Artefato final foi criado/verificado em `/mnt/data/corvo-gateway-modulo-v0.1.zip`, acessível como anexo da conversa.
+
+**SHA-256 do pacote ZIP FINAL: `8b855f55ff75ec44a0a73eed31b682cab4da8f0ceff0f402812af7868b60ac2e`** (8.419 bytes). **SHA-256 do módulo: `80a7af5c88c9f3bf0f4d7d2940196f4776b8acfe3a7ffc1d0eb0f02ea4cf1263`** (17.183 bytes).
+
+Conteúdo do ZIP validado (sem erros): `corvo-gateway-core.mjs`, `LEIA-ME-CORVO-GATEWAY-v0.1.txt`, `__main__.py`. O instalador, executado via `python3 ~/Downloads/corvo-gateway-modulo-v0.1.zip` **após validação SHA externa**, examina UID não-root, proprietário/modo 700 da pasta, modo 600 e SHA-256 original `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712` do script `corvo-guardiao.mjs`, exige Node 24+, recusa se destino já existir, valida ZIP/módulo, grava **somente** `~/.local/share/corvo-guardiao/corvo-gateway-core.mjs` com `O_EXCL` e modo 600, verifica SHA, `node --check` e `node ... --self-test`, copia **somente status** via xclip. Não lê token, não abre SQLite real, não inicia bot/servidor, não altera `corvo-guardiao.mjs` nem Downloads. O instalador foi analisado por `python3 -m py_compile`; invocação no container de execução resultou `NAO_EXECUTE_COMO_ROOT` sem instalação, comprovando bloqueio de root. Módulo passou `node --check` e `--self-test` com Node 22 experimental no ambiente de criação. **Instalação real Ubuntu permanece PENDENTE.**
+
+**ÚNICA AÇÃO AGORA:** responsável baixa arquivo ZIP final no ChatGPT para Downloads e, na mesma rodada se desejar, executa um comando Ubuntu: 
+
+```bash
+printf '%s  %s\\n' '8b855f55ff75ec44a0a73eed31b682cab4da8f0ceff0f402812af7868b60ac2e' "$HOME/Downloads/corvo-gateway-modulo-v0.1.zip" | sha256sum -c - && python3 "$HOME/Downloads/corvo-gateway-modulo-v0.1.zip"
+```
+
+Voltar ao chat com **Ctrl+V** da saída resumida. **Não declarar INSTALADO** antes de confirmação Ubuntu. O módulo ainda não é integração MCP operacional. Não editar secrets, servidor/SQLite/túnel ou Estúdio nesta rodada. Em novo chat: consultar este registro e seus SHA-256, baixar novamente se necessário; nunca reutilizar ZIP de hash provisório como o final.
