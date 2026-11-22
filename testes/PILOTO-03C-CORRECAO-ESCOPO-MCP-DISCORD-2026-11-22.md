@@ -431,3 +431,10 @@ AUDITORIA: AMBAS AS DECISOES REGISTRADAS
 **COMPROVADO:** banco SQLite privado, em leitura isolada, contém 1 `APPROVED`, 1 `DENIED`, 0 `PENDING` depois de ambas interações; persistência durante execução confirmada por leitura independente. **PENDENTE:** persistência após interrupção/reinício do processo, idempotência de clique repetido (ambos os botões são removidos na edição da DM; banco possui guarda SQL `status='PENDING'`), expiração, robustez de retomada/heartbeat e autenticação/autorização de operações MCP. Não há integração real GitHub/MCP.
 
 **Próxima ação única proposta:** encerrar **ordenadamente** a instância Node em primeiro plano usando Ctrl+C exclusivamente na janela que contém `node .../corvo-guardiao.mjs --run` (não a janela do auditor). Esse ato pausa a capacidade de responder no Discord; script possui `SIGINT` que fecha Gateway e DB. Depois reler o SQLite em modo ro e reiniciar para validar durabilidade. **Não iniciar segunda instância simultânea.**
+
+
+## Encerramento controlado de --run confirmado — 22/11/2026
+
+Operador forneceu captura do Terminal com a linha `^Cgomes@gomes:~$` após `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run`. O processo em primeiro plano devolveu o prompt após Ctrl+C. **CONFIRMADO:** instância iniciada foi interrompida; não equivale a confirmar ausência de qualquer processo paralelo ou o fechamento físico do arquivo do banco. A auditoria anterior (durante execução) mostrou `APPROVED=1`, `DENIED=1`, `PENDING=0`. **PENDENTE:** leitura independente do banco após o encerramento e reinicialização.
+
+**Próxima ação única:** executar no Terminal Ubuntu leitura SQLite URI `mode=ro` e `PRAGMA query_only=ON`, consultar contagens de `APPROVED`, `DENIED`, `PENDING` e `PRAGMA integrity_check` (todas operações de leitura), sem iniciar bot nem abrir SQLite em modo normal. Produzir apenas resumo sem segredos e copiar saída resumida via xclip.
