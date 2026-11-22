@@ -147,3 +147,21 @@ O operador forneceu duas capturas do fluxo de autorização Discord para aplica�
 O operador executou uma verificação somente de leitura no Ubuntu e retornou: `node: DISPONIVEL - v24.21.0`, `npm: DISPONIVEL`, `python3: DISPONIVEL`, `xclip: DISPONIVEL`. Assim, não é necessário instalar Node/Python para a próxima inspeção. Essa saída não demonstra dependências de bot já instaladas, execução de serviço, entrega de DM nem operação do MCP.
 
 **Próxima ação única:** verificar, somente por listagem de nomes de arquivos, se já existem componentes `discord`, `mcp` ou manifesto de runtime na pasta `/home/gomes/Documentos/ChatGPT/dev`, separada do código do Estúdio. Não imprimir segredos, instalar pacotes ou iniciar servidores.
+
+
+## Inspeção da pasta local de continuidade — 22/11/2026
+
+O operador executou o comando de listagem, com saída:
+
+```text
+=== PASTAS DO DEVS ===
+
+=== INDICADORES DE APLICACAO ===
+package.json: NAO ENCONTRADO NA RAIZ
+pyproject.toml: NAO ENCONTRADO NA RAIZ
+requirements.txt: NAO ENCONTRADO NA RAIZ
+```
+
+Interpretação delimitada: em `/home/gomes/Documentos/ChatGPT/dev` não há subpastas de primeiro nível nem manifestos `package.json`, `pyproject.toml` ou `requirements.txt` na raiz. O comando **não listou arquivos genéricos soltos na raiz**, logo não comprova que o diretório esteja vazio. O MCP GitHub é uma integração externa já comprovada para a continuidade, e **não** um processo local neste diretório. Node.js, npm, Python e xclip estão disponíveis no Ubuntu, mas não há evidência de serviço Discord/MCP instalado ou em execução. Não foi criado código, pasta, servidor ou token.
+
+**Próxima decisão técnica única:** identificar a necessidade de disponibilidade do bot (somente Ubuntu ligado ou continuamente, inclusive desligado) antes de escolher hospedagem, conexões autenticadas e destino de implementação. Não criar serviço em pasta documental ou no Estúdio antes de aprovar arquitetura de execução.
