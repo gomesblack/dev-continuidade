@@ -1,5 +1,10 @@
 # Índice de continuidade — DEVS
 
+## RETOMADA PRINCIPAL — CORVO / COR-MAIL / ÁREAS ISOLADAS (22/11/2026)
+
+**[ABRIR PRIMEIRO: checkpoint consolidado para próximo chat ou Gemini/Notebook](atividades/NEXO-INTEGRACAO-CORVO-CORMAIL/RETOMADA-CONSOLIDADA-2026-11-22.md).** Reúne evidências Discord, MCP, Gateway, limitação do conector GitHub, correção local de linha vazia, situação do COR-MAIL B1–B5 e decisões/questões em aberto sobre área isolada, terminal, workspace e caixas compartilhadas. **Não repetir auditorias/testes de rotina** já documentados; verificar somente mudanças relevantes ao próximo trabalho. Marco: CORVO e COR-MAIL integrados globalmente **NÃO HOMOLOGADOS**; arquitetura v1.0 preservada; responsável vai elaborar nova proposta conceitual no Gemini/Notebook antes de autorizar implementação. Nenhum novo acesso/servidor/repositório concedido por este registro.
+
+
 ## Arquitetura-base registrada — ambientes dos especialistas e COR-MAIL (22/11/2026)
 
 [Desenho v1.0 — espaço individual, caixa compartilhada NEXO DEVS, COR-MAIL e Corvo](arquitetura/ARQUITETURA-ESPACO-ESPECIALISTA-COR-MAIL-v1.0.md). **Estado: desenho registrado, não implantado.** O COR-MAIL é serviço único, com caixas privadas e compartilhadas por atividade; os repositórios privados de cada especialista permanecem separados. Revisões de arquitetura exigem decisão expressa do responsável e nova versão/ADR. Não substitui o checkpoint operativo do PILOTO-03C nem autoriza mudanças no Estúdio.
