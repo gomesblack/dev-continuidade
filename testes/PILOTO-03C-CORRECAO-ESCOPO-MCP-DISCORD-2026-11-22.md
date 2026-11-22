@@ -458,3 +458,18 @@ REGISTROS PRESERVADOS: SIM
 **Fonte verificada:** arquivo do protótipo `corvo-guardiao.mjs`, SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`; seu `--run` reabre `aprovacoes.sqlite`, aplica `PRAGMA journal_mode=WAL`, `CREATE TABLE IF NOT EXISTS approvals`, valida bot pelo Discord, faz `POST /applications/<APP_ID>/commands` e conecta Gateway. `SIGINT` fecha WebSocket/SQLite. Reexecutar tem efeito real de rede e no banco e não deve ser descrito como leitura somente.
 
 **Próxima ação única:** reiniciar o protótipo na mesma janela Ubuntu com `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run`, esperar linhas de identidade, comando registrado e gateway conectado. Não repetir pedidos ainda. Depois, em segunda rodada, auditar banco em `mode=ro` para verificar as mesmas contagens enquanto o serviço reiniciado está ativo.
+
+
+## Reinicialização do Corvo Guardião após encerramento — 22/11/2026
+
+O operador enviou captura Ubuntu após executar novamente `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run`. A saída confirma:
+
+```text
+IDENTIDADE DO BOT: VALIDADA
+COMANDO DE TESTE: REGISTRADO (pode levar algum tempo para aparecer)
+DISCORD GATEWAY: CONECTADO
+```
+
+**VALIDADO:** instância do bot reiniciou e reconectou ao Gateway com as credenciais existentes, após encerramento anterior por Ctrl+C. **VALIDADO SEPARADAMENTE ANTES DA REINICIALIZAÇÃO:** banco SQLite permaneceu com APPROVED=1, DENIED=1, PENDING=0 após encerramento e `PRAGMA quick_check=ok`. **PENDENTE:** auditoria do mesmo banco em leitura somente (`mode=ro`) enquanto a instância reiniciada está ativa para confirmar registros acessíveis após reabertura; idempotência e expiração; autorização de recursos MCP/GitHub não integrada.
+
+**Próxima ação única:** manter processo Node ativo em seu Terminal e abrir outro Terminal para consultar `aprovacoes.sqlite` exclusivamente com `mode=ro`, `PRAGMA query_only=ON`, contagens APPROVED/DENIED/PENDING e quick_check; não expor IDs/token, não criar banco nem acionar comandos novos Discord.
