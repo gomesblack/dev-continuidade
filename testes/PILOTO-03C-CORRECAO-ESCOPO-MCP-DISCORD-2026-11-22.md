@@ -590,3 +590,12 @@ ULTIMA APROVACAO REGISTRADA: SIM
 **Limites:** O bot atual valida apenas decisões fictícias Discord e persistência SQLite; operação concorrente real ainda não ensaiada, limpeza de status `PENDING` expirado pendente. Nenhum serviço Gateway MCP foi implementado ou colocado em produção.
 
 **Próxima ação única de orientação:** decidir a fronteira de credencial para o **repositório protegido de persona**: especificar contrato mínimo do Gateway e mapear qual plugin/servidor MCP do ChatGPT poderia chamá-lo, sem desproteger a instalação GitHub atual, alterar plugins ou instalar serviços até autorização específica. Um servidor Ubuntu local isolado não é automaticamente acessível do ChatGPT remoto; este ponto precisa de um canal autenticado real antes de prometer integração.
+
+
+## Contrato v0.1 do Gateway MCP preparado — viabilidade OpenAI verificada (22/11/2026)
+
+Análise documental autorizada pelo operador (pedido `OK`). A documentação oficial OpenAI confirmou: plugin custom MCP com endpoint remoto HTTP(S) e OAuth; alternativa Secure MCP Tunnel para MCP privado/local sem portas de entrada, condicionada às permissões e associação de workspace/Platform. O Tunnel depende de Ubuntu ligado e tunnel-client disponível; hospedagem HTTPS externa é a rota para autonomia de uptime.
+
+Foi criado e relido o contrato proposto [PILOTO-03C-GATEWAY-MCP-AUTORIZACAO-v0.1.md](../contratos/PILOTO-03C-GATEWAY-MCP-AUTORIZACAO-v0.1.md), commit **632639751afa06f256d68bec273c195e414e6806**. Documento define OAuth/identidade técnica, operações congeladas, escopo credencial/repo, aprovação discord única, falha fechada, auditoria, testes negativos e limites. **Estado PREPARADO, NÃO INSTALADO/NÃO VALIDADO**. Nenhum código do Estúdio, plugin, bot, instalação GitHub ou token foi modificado.
+
+**Próxima ação única:** conferir na interface ChatGPT Plugins se o operador dispõe de `Add custom MCP server` e `Tunnel` — sem criar/instalar nem informar credenciais — para selecionar caminho realista de implementação.
