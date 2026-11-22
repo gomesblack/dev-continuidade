@@ -105,3 +105,12 @@ O operador apresentou captura da seção **Robô** do Discord Developer Portal p
 Captura enviada pelo operador da página **Instalação** da aplicação Discord **Corvo Guardião** (`1573911237044207646`). Na seção **Seleção de contextos**, **Instalação de usuário** e **Instalação de guilda** estão ambas marcadas. A opção **Link fornecido pelo Discord** aparece selecionada. A seção **Configurações padrão de instalação** aparece apenas parcialmente na captura, portanto **escopos e permissões detalhados ainda NÃO foram verificados**.
 
 **Próxima ação única:** rolar a página até a seção das configurações padrão de instalação e enviar captura com escopos/permissões de usuário e de guilda antes de alterar qualquer opção. A existência do link não comprova instalação, bot online, DMs ou integração MCP.
+
+
+## Escopos atuais visíveis no Discord — 22/11/2026
+
+Captura da configuração padrão de instalação da aplicação **Corvo Guardião** ID `1573911237044207646`: tanto **Instalação de usuário** quanto **Instalação de guilda** exibem apenas o escopo `applications.commands` (traduzido na interface como “comandos de aplicativos”). Menu de escopos da instalação de usuário aberto com “Nenhum resultado encontrado”; nenhum dado comprova falha. Permissões adicionais não exibidas, instalação em guilda e execução ainda não verificadas.
+
+**Verificação documental:** o guia oficial do Discord para instalação de bot em servidor orienta adicionar `bot` e `applications.commands` ao contexto Guild Install, com permissões mínimas justificadas; para User Install, `applications.commands` permanece padrão. Fonte pública: `https://github.com/discord/discord-api-docs/blob/main/developers/quick-start/getting-started.mdx`.
+
+**Próxima ação única:** no campo de **Escopos** sob **Instalação de guilda**, selecionar **bot** mantendo `applications.commands`, sem salvar nem conceder poderes administrativos até conferir a nova seção de permissões por captura. Não modificar a instalação de usuário nesta rodada. O objetivo de DMs de aprovação ainda exige serviço bot com token protegido, interação validada, confirmação de identidade do usuário e barreira independente de acesso ao GitHub.
