@@ -67,3 +67,16 @@ O operador alterar a instalação GitHub `184241271` em `https://github.com/sett
 - **Corvalume Studios é o nome oficial do ESTÚDIO**, confirmado pelo operador; **NÃO é o nome do bot Discord**.
 - O bot Discord **já existe**, mas seu nome, identificador, permissões, configuração e estado de conexão ainda não foram examinados. Não recriar, renomear, excluir ou redefinir token sem inventário, impacto, autorização e possibilidade de reversão.
 - Próxima verificação: localizar o bot existente no Discord Developer Portal e inspecionar somente metadados não secretos, preferencialmente por captura de tela. Não solicitar ou exibir token/segredo de cliente.
+
+
+## Inspeção do bot existente — capturas de 22/11/2026
+
+O operador enviou cinco capturas da seção **Robô** da aplicação Discord existente `Neo_matriz` (ID de aplicação visível no portal: `1471214040570269767`).
+
+**Observações visuais:** usuário de bot existente `Neo_matriz`; avatar padrão do Discord; botão **Redefinir token** visível (não acionado); opção **Bot público** ativada; opção **Exigir concessão de código OAuth2** desativada; intenções privilegiadas de **presença**, **membros do servidor** e **conteúdo de mensagens** ativadas; calculadora **Permissões Inteiro = 0**, com caixas visíveis desmarcadas.
+
+**Limites:** as imagens não comprovam instalação em servidor, processo de bot ativo, token válido, recebimento de DMs ou botões, escopos reais já concedidos, nem integração com GitHub/MCP. O inteiro de permissões é exibido no calculador e não equivale a auditoria de permissões efetivas do bot. Não há comprovação de que as intenções privilegiadas sejam necessárias; antes de desativá-las, verificar uso atual do bot.
+
+**Direção técnica:** preferir reaproveitar e restringir a aplicação existente, sujeito à análise de uso/impacto; para piloto de DMs com botões, interações não exigem, por si só, intenções privilegiadas de presença/membros/conteúdo. Não redefinir token nem expor segredos. Identidade de corvo solicitada para o bot; avatar gerado como proposta visual não aprovada nem instalado.
+
+**Próxima verificação:** confirmar se o bot `Neo_matriz` já serve algum sistema ativo ou se está disponível exclusivamente para o piloto, antes de modificar qualquer opção no portal.
