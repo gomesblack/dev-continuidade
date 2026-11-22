@@ -1,5 +1,10 @@
 # Índice de continuidade — DEVS
 
+## Arquitetura-base registrada — ambientes dos especialistas e COR-MAIL (22/11/2026)
+
+[Desenho v1.0 — espaço individual, caixa compartilhada NEXO DEVS, COR-MAIL e Corvo](arquitetura/ARQUITETURA-ESPACO-ESPECIALISTA-COR-MAIL-v1.0.md). **Estado: desenho registrado, não implantado.** O COR-MAIL é serviço único, com caixas privadas e compartilhadas por atividade; os repositórios privados de cada especialista permanecem separados. Revisões de arquitetura exigem decisão expressa do responsável e nova versão/ADR. Não substitui o checkpoint operativo do PILOTO-03C nem autoriza mudanças no Estúdio.
+
+
 ## Checkpoint vigente de 22/11/2026 — Discord ↔ Gateway Core
 
 Aprovação e recusa da leitura fictícia via DM validadas no Ubuntu. Ambas as decisões e os eventos de auditoria foram relidos em `gateway-piloto.sqlite`, com integridade OK. Próxima ação: iniciar o pedido por um cliente MCP e conferir o mesmo ID na DM e no SQLite. OAuth, túnel e executor GitHub seguem pendentes. [Registro principal](testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
