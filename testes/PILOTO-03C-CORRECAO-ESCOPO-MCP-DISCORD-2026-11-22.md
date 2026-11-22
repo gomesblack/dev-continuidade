@@ -1,0 +1,41 @@
+# PILOTO-03C — Correção de escopo, MCP e Discord (22/11/2026)
+
+**Estado deste registro:** EM ANDAMENTO; não homologado.
+**Responsável pela decisão:** operador do projeto. **Escopo autorizado:** corrigir falha PILOTO-03C, aproveitar integração GitHub existente, estudar/configurar fluxo de aprovação Discord apenas com acesso e permissão reais, validar e registrar histórico. Não desenvolver o Estúdio nesta etapa.
+
+## Decisão expressa do operador em 22/11/2026
+
+- **DEVS é a prioridade de engenharia:** construir e homologar sua arquitetura primeiro. O chat atual é de transição/fechamento; posteriormente o responsável continuará pelo chat correto do DEVS.
+- **ESTÚDIO existente não deve ser descartado ou reconstruído automaticamente.** Existem componentes em Ubuntu, mas os resultados apresentados até agora são em grande parte sintéticos. Depois, o DEVS estudará a estrutura do Estúdio, manterá o que funcionar e adaptará ou reconstruirá somente o incompatível, com autorização e testes.
+- **Tarefa deste chat estritamente limitada:** resolver PILOTO-03C; manter MCP GitHub associado a `gomesblack/dev-continuidade`; integrar Discord privado para pedidos de Aprovar/Negar com descrição clara; validar operação de ponta a ponta; documentar e encerrar chat. Sem migração de corpus, alterações no Estúdio ou execução produtiva por inferência.
+- **Fluxo de terminal:** um comando por rodada, só após explicação; saída resumida e sem segredos, cópia automática por `xclip -selection clipboard` se disponível, para o operador enviar com Ctrl+V.
+- **Autorização concedida:** retirar temporariamente `gomesblack/alan-estudio-isolado` da instalação GitHub compartilhada, preservando `gomesblack/dev-continuidade`. O operador ainda precisa efetivar a seleção no painel do GitHub: nenhuma ferramenta disponível nesta conversa altera a seleção de repositórios.
+
+## Evidências observadas
+
+1. PILOTO-03C anterior: conversa independente, sem persona selecionada, conseguiu ler fixture sintética do repositório Alan. Ver `testes/PILOTO-03C-ALAN-ISOLAMENTO-INDEPENDENTE-2026-11-21.md`.
+2. Conector GitHub instalado na conta `gomesblack`: instalação `184241271`, modo `selected`. Consulta atual em 22/11/2026 por `list_installations` e `list_repositories_by_installation` ainda retornou **dois** repositórios privados: `gomesblack/dev-continuidade` e `gomesblack/alan-estudio-isolado`.
+3. `INDICE.md` e `atividades/DEVS-NEXO/ESTADO.md` foram efetivamente lidos com `mcp__GitHub__fetch_file`, comprovando funcionamento de leitura da continuidade por MCP GitHub existente. Não é um MCP por persona.
+4. Ubuntu: usuário executou somente verificações de leitura e enviou saída. Código localizado em `/home/gomes/Documentos/Estudio/app/driver`. `src/app.mjs` não tem referência direta ao `SyntheticApprovalHost`; componentes específicos (`src/anime-worker.mjs`, `src/ollama-runner.mjs`, `src/synthetic-specialist-host.ts`, `src/approval-host.ts`) fazem referência. Teste `tests/approval-host.test.mjs` usa SQLite `:memory:`. **Nenhum teste foi executado nesta fase, nenhuma integração real comprovada e nenhuma alteração local feita.**
+5. Histórico enviado em PDF `Retomar aplicação existente.pdf`, pp. 144–148: operador preferiu **Discord privado**, uma configuração inicial e futuras mensagens com descrição, **Aprovar/Negar**. A escolha é requisito, não prova de bot configurado.
+6. Busca de plugins disponíveis pelo nome Discord não retornou integração Discord apropriada para essa operação; disponibilidade de integração nativa não comprovada.
+
+## Limite técnico essencial
+
+O MCP GitHub compartilhado já recupera registros do DEVS; **criar outro MCP apontando às mesmas credenciais não elimina a falha 03C**. A primeira barreira é retirar o repositório Alan da instalação compartilhada e testar que a leitura da fixture falha. Depois, um serviço de acesso restrito deve controlar credenciais de leitura somente para os recursos necessários, autenticar o solicitante, solicitar confirmação humana privada (Discord), negar por padrão, exigir identificação da ação e dar autorizações de uso único/curta duração, com logs e testes positivo/negativo. O Discord é canal de aprovação, não a barreira sozinho. Não guardar tokens no GitHub, prompts ou chat. Não afirmar que a seleção da persona é uma identidade confiável por si.
+
+## Estados
+
+- Continuidade GitHub por MCP existente: **VALIDADA para leitura**.
+- Restrição da instalação GitHub compartilhada: **AUTORIZADA, PENDENTE de execução pelo operador e verificação**.
+- Negativa do PILOTO-03C depois da restrição: **PENDENTE**.
+- Serviço MCP personalizado com autorização por recurso: **NÃO INSTALADO / PENDENTE de desenho mínimo e validação do ambiente-alvo**.
+- Bot Discord e botões Aprovar/Negar: **NÃO CONECTADOS / NÃO VALIDADOS**.
+- Integração com o Estúdio: **FORA DESTE ESCOPO**, a estudar futuramente.
+- Encerramento/homologação deste chat: **PENDENTE**.
+
+## Próxima ação única
+
+O operador alterar a instalação GitHub `184241271` em `https://github.com/settings/installations/184241271`: manter **Only select repositories** e somente `gomesblack/dev-continuidade`; retirar `gomesblack/alan-estudio-isolado`, sem apagar repositório. Depois informar "Alterado". O assistente deverá reler lista de repositórios, testar acesso **negado** à fixture do Alan e acesso **permitido** ao `INDICE.md` do DEVS, registrar resultados; somente então avançar ao Discord/MCP restrito.
+
+**Nota sobre continuidade:** este registro registra decisões e observações, não garante integração, implantação ou execução futura. Preservar o histórico e jamais declarar homologação sem prova.
