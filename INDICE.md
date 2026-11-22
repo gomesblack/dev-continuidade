@@ -3,6 +3,10 @@
 **Data inicial:** 2026-11-21
 **Escopo do repositório:** registros de continuidade, decisões e testes do DEVS. Nova finalidade do projeto: desenvolvimento técnico de aplicações; GPT ESTÚDIO: criação de animes. Repositório atual não recebe automaticamente código operacional nem corpus privado.
 
+## PONTO DE RETOMADA DO ALAN — 22/11/2026
+
+- **[Checkpoint do Alan no repositório isolado](https://github.com/gomesblack/alan-estudio-isolado/blob/main/continuidade/CHECKPOINT-ATUAL.md)** — registrar e recuperar a escolha já aceita do **Discord privado, com configuração inicial única e botões Aprovar/Negar**, o diagnóstico de falha PILOTO-03C, limites, evidências e uma próxima ação. **Requisito documental confirmado; bot Discord, barreira técnica e retomada deste checkpoint em novo chat NÃO homologados.** Antes de pedir PDF/histórico ao responsável, consultar o checkpoint e verificar a conexão atual. Não modificar Estúdio, plugins nem corpus por causa desta nota.
+
 ## PRIORIDADE ATUAL — REVISÃO DE ESCOPO E HOMOLOGAÇÃO
 
 - **ADR-005 registra a mudança expressa de finalidade:** DEVS desenvolve aplicações, GPT ESTÚDIO produz animes. Instruções v3.7 mostradas na interface e aprovadas em primeiro cenário de regressão; persistência integral e homologação completa ainda pendentes; nenhuma migração ou alteração produtiva concluída. ADR-004 é histórico do escopo original e a homologação G01–G12 ainda demanda revisão.
