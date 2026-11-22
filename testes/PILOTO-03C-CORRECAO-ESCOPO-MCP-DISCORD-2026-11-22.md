@@ -236,3 +236,20 @@ ZIP DOWNLOADS: AINDA PRESENTE
 **Evidência:** saída recebida do terminal do operador, não verificação direta do sistema pelo assistente. O código foi colocado em `$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs` segundo essa saída; SHA do script esperado `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`; arquivo com modo `600`; sintaxe e autoteste aprovados. **Não homologado o funcionamento Discord, MCP ou autorização real.**
 
 **Próxima ação única:** limpar exclusivamente `$HOME/Downloads/corvo-guardiao-pacote.zip`, depois de revalidar os dois hashes e os caminhos e confirmar cópia instalada. Não remover outros arquivos, o script instalado, nem bancos. Registrar a saída do comando e confirmar ausência posterior do ZIP.
+
+
+## ZIP temporário removido após instalação verificada — 22/11/2026
+
+Saída enviada pelo operador após execução do comando de limpeza pontual, com revalidação de hashes do arquivo instalado e do ZIP:
+
+```text
+ZIP TEMPORARIO: EXCLUIDO
+CODIGO INSTALADO: PRESERVADO
+OUTROS DOWNLOADS: NAO ALTERADOS
+```
+
+**Comprovado pelo retorno do Ubuntu:** o arquivo temporário `$HOME/Downloads/corvo-guardiao-pacote.zip` foi removido e a cópia `$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs` foi preservada; nenhum outro arquivo de Downloads foi alvo do comando. **Não dizer que o bot está funcionando:** testes sintáticos e sintéticos anteriores não conectaram ao Discord nem habilitaram o MCP.
+
+**Verificação do script-fonte no ambiente do assistente:** fonte SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712` prevê `owner-id.txt` e `token.txt` no diretório privado com permissão 600; ambos serão necessários à execução real e NÃO foram declarados criados. Nenhum token deve ser colado em conversa, GitHub ou comando gravado no histórico de shell. Antes de rodar, definir ID autorizado do operador e inserir token de forma local oculta, validando opções e riscos. Prototipagem autoriza apenas teste fictício de botões; não autoriza GitHub/MCP.
+
+**Próxima ação única:** obter o ID numérico da conta Discord que vai aprovar decisões, pelo recurso Copiar ID do Discord (Developer Mode), sem credenciais; confirmar para preparar o arquivo privado `owner-id.txt` no Ubuntu. Após criar a identidade local, configurar token de forma segura e só então iniciar teste sintético real de DM.
