@@ -91,3 +91,10 @@ O operador informou expressamente que o bot Discord `Neo_matriz` **não funciona
 O operador apresentou captura do **Discord Developer Portal > Aplicativos** após manifestar intenção de excluir o bot antigo `Neo_matriz`. A lista aparece vazia com a mensagem **“Você ainda não tem nenhum aplicativo. :(”**. Isso sustenta que a aplicação antiga não está mais listada na conta exibida. **A captura não é um comprovante independente da API de exclusão**, e a exclusão foi ação do operador, não do assistente. Não presumir recuperação do token ou reutilização do antigo ID.
 
 **Próxima ação única:** operador selecionar **Novo aplicativo**, para configurar novo bot destinado a solicitar aprovações privadas, mantendo o nome oficial do estúdio **Corvalume Studios** separado do nome do bot. Avatar de corvo é identidade desejada para o bot, não aprovação do logo institucional. Serviço de interação, MCP de autorização e teste de funcionamento continuam pendentes. Não guardar tokens em chat nem GitHub.
+
+
+## Novo bot Discord criado e salvo — evidência visual de 22/11/2026
+
+O operador apresentou captura da seção **Robô** do Discord Developer Portal para a nova aplicação **Corvo Guardião**, ID `1573911237044207646`. Há banner verde **“Bot com sucesso!”**, nome de usuário **Corvo Guardião** e avatar de corvo visível. Evidência de sucesso de salvamento de configuração no painel, não de execução de serviço, envio de DM, botões, escopos instalados ou autorização MCP. O nome oficial do estúdio segue **Corvalume Studios**, distinto do nome do bot. A versão visual exibida é avatar do bot e não logotipo oficial do estúdio.
+
+**Próxima ação única:** inspecionar seção **Instalação** da aplicação para entender escopos e contexto de instalação, sem alterar permissões, revelar segredos ou usar token no chat. Configuração e homologação do serviço operacional permanecem PENDENTES.
