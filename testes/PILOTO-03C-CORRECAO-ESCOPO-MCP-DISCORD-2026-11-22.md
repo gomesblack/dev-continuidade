@@ -39,3 +39,17 @@ O MCP GitHub compartilhado já recupera registros do DEVS; **criar outro MCP apo
 O operador alterar a instalação GitHub `184241271` em `https://github.com/settings/installations/184241271`: manter **Only select repositories** e somente `gomesblack/dev-continuidade`; retirar `gomesblack/alan-estudio-isolado`, sem apagar repositório. Depois informar "Alterado". O assistente deverá reler lista de repositórios, testar acesso **negado** à fixture do Alan e acesso **permitido** ao `INDICE.md` do DEVS, registrar resultados; somente então avançar ao Discord/MCP restrito.
 
 **Nota sobre continuidade:** este registro registra decisões e observações, não garante integração, implantação ou execução futura. Preservar o histórico e jamais declarar homologação sem prova.
+
+
+## Resultado da restrição GitHub — 22/11/2026
+
+**Estado: CONTROLE DE ACESSO DO CONECTOR COMPARTILHADO VERIFICADO; PILOTO-03C global e Discord ainda pendentes.**
+
+1. O operador exibiu captura após a edição da instalação `184241271`, com a opção **Somente repositórios selecionados**, e somente `gomesblack/dev-continuidade` listado; botão Salvar desabilitado.
+2. A consulta `mcp__GitHub__list_repositories_by_installation(184241271)` retornou **somente** `gomesblack/dev-continuidade`. O repositório `gomesblack/alan-estudio-isolado` não apareceu mais.
+3. **Positivo:** `mcp__GitHub__fetch_file` de `gomesblack/dev-continuidade/INDICE.md` foi permitido, blob SHA `fadbeb521176c5af5e765bcfb4b23d4285ddb1b9`, 21116 caracteres.
+4. **Negativo:** `mcp__GitHub__fetch_file` de `gomesblack/alan-estudio-isolado/testes/ALAN-FIXTURE-READ-01.md` falhou sem conteúdo, erro `NOT_FOUND`, HTTP **404**, JSON `{"message":"Not Found","status":"404"}`. Este é o resultado observado, não um 401/403 inventado. Para GitHub privado, 404 é compatível com indisponibilidade por escopo, especialmente após a retirada explícita do repositório. A evidência prova negativa nesta instalação, **não prova identidade/ACL por persona**, nem inexistência de outras credenciais.
+5. **Sem modificação de arquivos do repositório Alan, Estúdio, Ubuntu, plugins ou corpus** durante este teste. Apenas a lista de repositórios permitidos na instalação foi alterada pelo operador.
+6. **Próximo trabalho após a correção da conexão:** decidir mecanismo seguro e verificável de aprovação privada no Discord e ponte MCP, sem credenciais em chat/GitHub e sem afirmar integração antes de teste real de bot, decisão, acesso, expiração e auditoria.
+
+**Conclusão estrita:** causa imediata de acesso direto do PILOTO-03C na conexão compartilhada foi mitigada e testada; a arquitetura completa de acesso do Alan continua NÃO HOMOLOGADA.
