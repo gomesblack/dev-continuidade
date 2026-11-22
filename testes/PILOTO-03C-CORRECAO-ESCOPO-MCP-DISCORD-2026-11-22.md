@@ -337,3 +337,20 @@ O comando comparou o campo `id` retornado com o ID da aplicação `1573911237044
 **Análise do código preparado (fonte `corvo-guardiao.mjs`):** `--run` cria SQLite local, registra o comando global `/corvo_teste` por POST e abre Gateway WebSocket; não iniciar sem informar os efeitos. Para o próximo ensaio recomenda-se primeiro testar somente a entrega de uma mensagem privada fictícia ao dono com `POST /users/@me/channels` e `POST /channels/{id}/messages`, sem botões (porque o serviço ainda não está online para receber interações), sem iniciar Gateway, sem abrir SQLite e sem qualquer autorização de recurso. Enviar apenas conteúdo fictício e sem segredos.
 
 **Próxima ação única:** comando de teste controlado do envio de DM Discord para o ID já guardado em `owner-id.txt`, com verificação de arquivo 600, duração limitada e saída sanitizada. O operador deverá conferir se a mensagem aparece nas DMs do Discord e colar o resultado no chat. Até lá DM continua PENDENTE.
+
+
+## Discord DM real recebida e validada — preparação para teste dos botões (22/11/2026)
+
+O operador enviou captura do Discord com conversa privada **Corvo Guardião** mostrando a mensagem do bot recebida em 22/11/2026 às 02:42 e colou retorno do teste:
+
+```text
+DISCORD: MENSAGEM PRIVADA ENVIADA
+BOT: CORVO GUARDIAO
+AUTORIZACAO REAL: NAO EXECUTADA
+```
+
+**VALIDADO:** token autentica como bot de aplicativo `1573911237044207646`; Discord aceitou envio e operador confirmou recebimento visível de DM. **PENDENTE:** entrega de botões interativos, processamento da escolha no gateway e persistência SQLite; autenticação de executor, vinculação aprovação a pedido real e autorização via MCP permanecem **NÃO IMPLEMENTADAS/VALIDADAS**.
+
+A fonte do protótipo `corvo-guardiao.mjs` (hash SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`) foi relida. Em `--run`, a aplicação: (i) protege credenciais e pasta; (ii) cria `aprovacoes.sqlite` + WAL no diretório privado; (iii) autentica na API Discord; (iv) registra globalmente um comando **`/corvo_teste`** no contexto de instalação pessoal; (v) abre Gateway com intents 0; (vi) ao acionar comando pelo dono, cria registro pendente 5 min e envia uma DM com botões **Aprovar** e **Negar**; (vii) registra decisão fictícia exatamente uma vez. Nenhum recurso GitHub/MCP é tocado. Precisa execução consciente no Ubuntu (ação com efeito real: registro de comando Discord e escrita SQLite) e captura de resultado. O comando em primeiro plano é reversível parando com Ctrl+C; registro remoto do comando pode permanecer, sem autorização associada.
+
+**Próxima ação:** executar `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run` no Ubuntu em primeiro plano, observar `IDENTIDADE DO BOT: VALIDADA`, `COMANDO DE TESTE: REGISTRADO`, `DISCORD GATEWAY: CONECTADO`, executar `/corvo_teste` no Discord, conferir os botões e selecionar uma opção. Não iniciar automaticamente nem afirmar resultados futuros sem evidência.
