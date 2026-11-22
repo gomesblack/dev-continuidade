@@ -56,6 +56,8 @@
 
 ## Bibliotecas documentais
 
+- **BACKLOG — curadoria Ollama/RAG do Alan (21/11/2026):** [requisito registrado no repositório privado do Alan](https://github.com/gomesblack/alan-estudio-isolado/blob/main/biblioteca/REQUISITO-FUTURO-CURADORIA-OLLAMA-RAG-2026-11-21.md). Inclui seis âncoras conceituais do catálogo, fontes públicas datadas, histórico NIST, critérios de curadoria, versões e testes 4B × 9B (até 300 s), direitos de uso, isolamento por autorização e reversão do índice. **Somente documentação:** não implementado, não homologado, sem corpus real ou mudança no Ubuntu. O checkpoint atual e a homologação DEVS/PILOTO-03C continuam prioritários.
+
 - [Aviso de descontinuação do índice de PDFs do DEVS](biblioteca/INDICE.md) — PDFs do especialista NÃO pertencem ao acervo geral DEVS. Não mover ou excluir antes de confirmar o isolamento.
 
 ## Decisões
