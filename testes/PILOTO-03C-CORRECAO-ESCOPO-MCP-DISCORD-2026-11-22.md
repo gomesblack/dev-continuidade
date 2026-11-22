@@ -98,3 +98,10 @@ O operador apresentou captura do **Discord Developer Portal > Aplicativos** apó
 O operador apresentou captura da seção **Robô** do Discord Developer Portal para a nova aplicação **Corvo Guardião**, ID `1573911237044207646`. Há banner verde **“Bot com sucesso!”**, nome de usuário **Corvo Guardião** e avatar de corvo visível. Evidência de sucesso de salvamento de configuração no painel, não de execução de serviço, envio de DM, botões, escopos instalados ou autorização MCP. O nome oficial do estúdio segue **Corvalume Studios**, distinto do nome do bot. A versão visual exibida é avatar do bot e não logotipo oficial do estúdio.
 
 **Próxima ação única:** inspecionar seção **Instalação** da aplicação para entender escopos e contexto de instalação, sem alterar permissões, revelar segredos ou usar token no chat. Configuração e homologação do serviço operacional permanecem PENDENTES.
+
+
+## Tela Instalação do Corvo Guardião — 22/11/2026
+
+Captura enviada pelo operador da página **Instalação** da aplicação Discord **Corvo Guardião** (`1573911237044207646`). Na seção **Seleção de contextos**, **Instalação de usuário** e **Instalação de guilda** estão ambas marcadas. A opção **Link fornecido pelo Discord** aparece selecionada. A seção **Configurações padrão de instalação** aparece apenas parcialmente na captura, portanto **escopos e permissões detalhados ainda NÃO foram verificados**.
+
+**Próxima ação única:** rolar a página até a seção das configurações padrão de instalação e enviar captura com escopos/permissões de usuário e de guilda antes de alterar qualquer opção. A existência do link não comprova instalação, bot online, DMs ou integração MCP.
