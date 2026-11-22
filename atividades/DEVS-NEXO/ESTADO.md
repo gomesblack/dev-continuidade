@@ -2,6 +2,9 @@
 
 ## ATUALIZAÇÃO PRIORITÁRIA — PILOTO-03C, MCP E DISCORD — 22/11/2026
 
+**PADRÃO DE COMUNICAÇÃO SOLICITADO — 22/11/2026:** destacar PRÓXIMA AÇÃO com letra maior e facilitar cópia de nomes, descrições, configurações e comandos por botão funcional de um clique. Manter comando único de Ubuntu e resultado no clipboard via xclip quando já instalado. Referência: [PADRAO-UNIVERSAL-LEGIBILIDADE-COPIA-v1.0.md](../../configuracao/PADRAO-UNIVERSAL-LEGIBILIDADE-COPIA-v1.0.md). Registro é persistente para retomada, não altera automaticamente preferências globais de outros chats.
+
+
 **PILOTO-03C — STATUS DE ACESSO GITHUB VERIFICADO EM 22/11/2026:** alteração da instalação `184241271` efetuada pelo operador. A lista atual da instalação retorna somente `gomesblack/dev-continuidade`. Leitura de `INDICE.md` do DEVS **PERMITIDA**; leitura da fixture sintética de `gomesblack/alan-estudio-isolado` **NEGADA**, erro real HTTP 404 (não 403). A vulnerabilidade de leitura pelo conector compartilhado foi mitigada nesta instalação; **não há autorização por persona homologada**. Bot Discord, ponte MCP restrita e validação ponta a ponta **PENDENTES**. Ver [evidência](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
 
 
