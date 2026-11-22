@@ -25,3 +25,18 @@ No Discord Developer Portal, durante a autorização do aplicativo `Corvo Guardi
 ## Continuidade
 
 Ler este padrão junto ao `INDICE.md`, ao estado principal e ao registro atual do PILOTO-03C. Aplicar daqui em diante onde houver suporte de interface; não modificar o Estúdio nem dar como concluída autorização Discord ou isolamento por persona.
+
+
+## Correção de desvio observado na retomada do PILOTO-03C — 22/11/2026
+
+O operador relatou que a outra conversa do especialista Alan Nicolas não estava cumprindo o protocolo de **botão funcional para copiar**, **títulos e textos maiores nas próximas ações**, e **saída do terminal automaticamente preparada para Ctrl+V**. O trecho exibido instruiu repetir `sha256sum -c && python3 ZIP` após falha de arquivo ausente, mas não providenciou mecanismo de cópia da saída por xclip; repetição sem diagnosticar presença/nome do arquivo é ineficaz.
+
+**Aplicação operacional obrigatória em atendimento que consultar esta referência:**
+- Título grande e legível `PRÓXIMA AÇÃO — ...`; explicar claramente uma ação por vez, finalidade, arquivo/caminho, leitura/modificação, risco e prova esperada.
+- Mostrar comando completo em único bloco copiável e um botão REAL `Copiar comando`, ligado à string exata sem exigir seleção manual. Nunca decorar botão sem ação de cópia.
+- Antes de comando que gere resultado, planejar retorno: se `xclip` já estiver instalado, comando deve registrar **resumo de status sem segredos** e copiá-lo via `xclip -selection clipboard`; depois instruir operador a voltar ao chat e apertar **Ctrl+V** (não selecionar texto ou usar Ctrl+Shift+C). Não instalar xclip sem autorização. Se indisponível, ensinar cópia pelo menu de contexto.
+- Se arquivo estiver ausente em Downloads, não repetir o mesmo instalador até confirmar arquivo exato; indicar download e validar nome, depois proceder. Não misturar cópia de comandos e cópia de token secreto sem proteger clipboard.
+- Aguardar retorno do operador em cada rodada; comparar prova com resultado esperado. Não atribuir sucesso sem resposta, nem confundir autoteste offline com Discord/MCP real.
+- Sempre verificar estado atual no registro principal e não recriar/alterar código original, banco ou Estúdio por comodidade. Downloads é área temporária; limpeza só pontual depois de confirmar instalação e autorização.
+
+**Limite:** este acréscimo é documentação de continuidade e não modifica automaticamente as Instructions do plugin Alan Nicolas nem a UI do outro chat. O operador pode copiar este protocolo para a conversa ativa; mudança permanente no plugin depende de edição própria autorizada e verificação.
