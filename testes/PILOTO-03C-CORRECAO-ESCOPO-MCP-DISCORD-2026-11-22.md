@@ -165,3 +165,18 @@ requirements.txt: NAO ENCONTRADO NA RAIZ
 Interpretação delimitada: em `/home/gomes/Documentos/ChatGPT/dev` não há subpastas de primeiro nível nem manifestos `package.json`, `pyproject.toml` ou `requirements.txt` na raiz. O comando **não listou arquivos genéricos soltos na raiz**, logo não comprova que o diretório esteja vazio. O MCP GitHub é uma integração externa já comprovada para a continuidade, e **não** um processo local neste diretório. Node.js, npm, Python e xclip estão disponíveis no Ubuntu, mas não há evidência de serviço Discord/MCP instalado ou em execução. Não foi criado código, pasta, servidor ou token.
 
 **Próxima decisão técnica única:** identificar a necessidade de disponibilidade do bot (somente Ubuntu ligado ou continuamente, inclusive desligado) antes de escolher hospedagem, conexões autenticadas e destino de implementação. Não criar serviço em pasta documental ou no Estúdio antes de aprovar arquitetura de execução.
+
+
+## Inspeção da pasta local de continuidade DEVS — 22/11/2026
+
+O operador executou comandos exclusivamente de leitura, com resultado copiado por xclip/Ctrl+V:
+
+- Pasta `$HOME/Documentos/ChatGPT/dev`: **EXISTE**.
+- Procura até profundidade 3 por arquivos de nome contendo `discord`, `mcp`, `package.json` ou `pyproject.toml`: **nenhuma correspondência**.
+- Pastas diretamente dentro de `dev`: **nenhuma listada**.
+- Na raiz `dev`: `package.json`, `pyproject.toml`, `requirements.txt`: **NÃO ENCONTRADOS**.
+- Ambiente já confirmado: Node.js v24.21.0, npm, Python3 e xclip disponíveis.
+
+**Interpretação limitada:** não foi identificada aplicação executável preparada para o bot dentro dessa pasta; não afirmar que todo o sistema ou todas as máquinas foram auditados. Não modificar o código do Estúdio por causa da ausência de arquivos.
+
+**Decisão de menor impacto:** o DEVS é principalmente ambiente de engenharia/continuidade, e não precisa ser recriado como aplicativo local. Um serviço isolado e mínimo para Discord só deve ser criado com escopo explícito, credenciais locais protegidas e comprovação da comunicação, sem confundir Discord com controle MCP. A escolha entre execução enquanto o Ubuntu estiver ligado ou disponibilidade 24h afeta a hospedagem e precisa ser definida antes de instalar ou configurar o processo.
