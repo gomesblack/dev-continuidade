@@ -5,6 +5,9 @@
 
 ## RETOMADA PRIORITÁRIA — PILOTO-03C, MCP GITHUB E DISCORD — 22/11/2026
 
+**AVALIAÇÃO DE HOSPEDAGEM 24H — SEM IMPLEMENTAÇÃO:** [Corvo Guardião: Cloudflare Workers + D1, Railway e Render](arquitetura/CORVO-GUARDIAO-HOSPEDAGEM-24H-AVALIACAO-2026-11-22.md). Cloudflare Workers Free recomendado para ensaio HTTP, com limites de CPU/cotas a testar; bot não comprovado online, DM/Discord/MCP ainda pendentes. Próxima pergunta: operador já possui conta Cloudflare? Não implantar/contratar sem novo aceite.
+
+
 **PADRÃO TRANSVERSAL DE ACESSIBILIDADE — 22/11/2026:** [Legibilidade e cópia em um clique](configuracao/PADRAO-UNIVERSAL-LEGIBILIDADE-COPIA-v1.0.md) — usuário pediu letras maiores, sobretudo em PRÓXIMA AÇÃO, e botão funcional para copiar qualquer texto pronto. Registrar como orientação de continuidade, não configuração automática universal do ChatGPT. Aplicar nas próximas interações e no procedimento Ctrl+V.
 
 
