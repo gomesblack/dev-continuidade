@@ -180,3 +180,12 @@ O operador executou comandos exclusivamente de leitura, com resultado copiado po
 **Interpretação limitada:** não foi identificada aplicação executável preparada para o bot dentro dessa pasta; não afirmar que todo o sistema ou todas as máquinas foram auditados. Não modificar o código do Estúdio por causa da ausência de arquivos.
 
 **Decisão de menor impacto:** o DEVS é principalmente ambiente de engenharia/continuidade, e não precisa ser recriado como aplicativo local. Um serviço isolado e mínimo para Discord só deve ser criado com escopo explícito, credenciais locais protegidas e comprovação da comunicação, sem confundir Discord com controle MCP. A escolha entre execução enquanto o Ubuntu estiver ligado ou disponibilidade 24h afeta a hospedagem e precisa ser definida antes de instalar ou configurar o processo.
+
+
+## Decisão de hospedagem do Corvo Guardião — 22/11/2026
+
+O responsável escolheu expressamente **executar o Corvo Guardião somente enquanto o Ubuntu estiver ligado**, sem contratar serviço ou exigir funcionamento 24 horas com o computador desligado. Essa decisão autoriza avançar na **configuração mínima local do serviço dedicado de autorização**, separado do código do Estúdio e da credencial GitHub compartilhada. Não implica autorização para executar modificações no Estúdio, transferir corpus, iniciar servidor em produção, criar contas pagas ou salvar tokens no GitHub.
+
+**Arquitetura mínima proposta, ainda não implantada:** Node.js já instalado; comunicação Discord por API/Gateway de saída, se compatível; armazenamento de estado separado com permissões locais restritas; tokens guardados somente no Ubuntu fora do repositório GitHub; autorização restrita ao usuário Discord previamente validado; comandos e botões com expiração e consumo único; logs de auditoria sem segredos. A conexão MCP para recursos do Alan terá autenticação própria e será implementada/validada depois, preservando a negativa já confirmada do conector compartilhado.
+
+**Próxima ação única:** testar de modo SOMENTE LEITURA se o Node.js local oferece WebSocket/fetch/SQLite nativos e se o diretório de destino sugerido `$HOME/.local/share/corvo-guardiao` está livre; nada instalar ou iniciar nesta rodada.
