@@ -502,3 +502,22 @@ O operador enviou duas capturas do Discord e do Terminal às 03:16 (horário mos
 **VALIDADO COM EVIDÊNCIA VISUAL:** o botão de uma solicitação fictícia vencida respondeu recusando a nova decisão no Discord. **NÃO CONFIRMADO INDEPENDENTEMENTE:** contagem SQLite após vencimento e se a linha continua `PENDING`. Pelas instruções do protótipo examinadas anteriormente, `UPDATE` condiciona a transição a `expires_at>now`; pendências vencidas continuam no status `PENDING` sem atualização automática. A DM original permaneceu com botões visíveis após vencimento (limitação de UX, mas o endpoint recusou uma interação). Nenhum acesso GitHub/MCP esteve envolvido.
 
 **Próxima ação única:** em **outra janela de Terminal** enquanto o bot segue rodando, executar consulta SQLite exclusivamente de leitura para confirmar contagens atuais por status e distinguir `PENDING` vencido de válido usando `expires_at`. Esperado: `APPROVED=1`, `DENIED=1`, `PENDING=1`, `PENDING_EXPIRADO=1`, `PENDING_VALIDO=0` se só houve esses três testes. Não modificar banco nem reiniciar bot nesta rodada. Depois avaliar teste de consumo único com novo pedido e requisitos para fechamento da integração real de autorização.
+
+
+## Expiração auditada no SQLite — 1 pendente vencida, 0 válidas (22/11/2026)
+
+O operador executou consulta em `aprovacoes.sqlite` usando URI `mode=ro` e `PRAGMA query_only=ON` enquanto o bot continuava executando. Relatou saída:
+
+```text
+SQLITE: SOMENTE LEITURA
+APROVADOS: 1
+NEGADOS: 1
+PENDENTES EXPIRADOS: 1
+PENDENTES VALIDOS: 0
+```
+
+**VALIDADO:** após o clique feito às 03:16 na solicitação das 03:08 (resposta Discord `Pedido expirado. Nenhuma nova autorização.`), o banco contém uma pendência vencida, sem nova aprovação/negação; os estados anteriores `APPROVED` e `DENIED` permanecem. **PENDENTE:** teste real de concorrência/duplo clique; política de limpeza segura dos registros expirados; integração real MCP/GitHub NÃO implementada. Não confundir `PENDING EXPIRADO` com um direito de acesso.
+
+**Inspeção da fonte original `/mnt/data/corvo-guardiao.mjs` (SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`)**: o processamento realiza `UPDATE approvals SET status=?, decided_at=? WHERE id=? AND status='PENDING' AND expires_at>?` e confere `.changes===1`. Isso cria guarda SQL atômica para consumo único, mas ainda não comprova concorrência real. A interface remove os botões quando uma decisão é aceita e não os remove quando recusa expirada. A ausência de status `EXPIRED` no CHECK do esquema impede reclassificação simples; mudanças exigem migração planejada, backup e autorização expressa, sem alterar SQLite produtivo nesta fase.
+
+**Próxima ação única sugerida:** abrir a DM Corvo Guardião em uma segunda aba do navegador para permitir ensaio controlado de tentativa repetida na *mesma solicitação fictícia*. Não clicar nem criar novo comando nesta rodada. Depois enviar orientação sequencial para novo `/corvo_teste` e clique de duas abas, sem acesso real. Não iniciar mais de um processo Node.
