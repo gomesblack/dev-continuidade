@@ -566,3 +566,27 @@ ULTIMA APROVACAO REGISTRADA: SIM
 **MARCOS DO PROTÓTIPO CORVO GUARDIÃO CONFIRMADOS:** token privado autentica com Discord, DM entregue, `/corvo_teste` ativo, botão Aprovar, botão Negar, resposta a expiração após 5 min, DB modo 600, sobrevivência após Ctrl+C e reinício, `quick_check=ok`. Prototipo `--run` pode estar ainda ativo no terminal do operador, não há instalação como serviço de inicialização automática nem integração real MCP/GitHub. Bot é **simulador** sem poder de liberar ou bloquear chamadas ao conector GitHub do ChatGPT. Os repositórios acessíveis pelo conector permanecem restringidos na instalação GitHub como mitigação; não afirmar isolamento por seleção de persona.
 
 **PRÓXIMA FASE (sujeita à definição de escopo e autorização):** mapear onde seria aplicado controle de autorização **antes** da operação MCP/GitHub, com solicitante autenticado, recurso/ação imutáveis, nonce de uso único, expiração, auditoria, política de negação padrão e credenciais exclusivas do executor autorizado. A aprovação Discord **não pode** simplesmente autorizar uma operação no plugin GitHub que já disponha de acesso direto independente. Evitar execução produtiva ou acesso ampliado até existir um ponto único de aplicação da política e prova negativa de acesso não autorizado.
+
+
+## Diagnóstico autorizado da fronteira MCP: conector GitHub direto contorna aprovação Discord — 22/11/2026
+
+**Autorização do operador:** `SIM SEM ENROLACAO` para análise técnica de fronteira MCP/GitHub; **somente inspeção**, sem alterações no Estúdio, plugins, instalação GitHub ou Ubuntu.
+
+**Evidências inspecionadas:**
+- Código fonte do protótipo Corvo Guardião `/mnt/data/corvo-guardiao.mjs`, SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`: a solicitação criada em `sendDemo()` possui `action='APROVACAO_FICTICIA'`, `resource='SEM_RECURSO_REAL'`; a transição do botão apenas executa UPDATE no banco; **não existe qualquer ferramenta, credencial GitHub, endpoint MCP ou chamada de execução de recurso**. Bot autenticado no Discord é distinto da camada de autorização de chamadas.
+- Instalação GitHub `184241271` consultada nesta etapa: retorna exclusivamente `gomesblack/dev-continuidade` como repo privado disponível. Consulta adicional à fixture `gomesblack/alan-estudio-isolado/testes/ALAN-FIXTURE-READ-01.md` **falhou com HTTP 404 NOT_FOUND**, confirmando leitura de Alan inacessível por esse conector neste momento. Esta prova não comprova ACL por persona e não implica negação de outros caminhos de acesso.
+- Índice `INDICE.md` e estado do DEVS lidos no repositório de continuidade. Observação: seus títulos antigos contêm descrições históricas desatualizadas da implementação do bot; **este registro de execução prevalece como evidência atual**, sem falsificar histórico.
+
+**Diagnóstico:** para repositórios alcançáveis diretamente pelo plugin GitHub, a aprovação Discord não tem efeito sobre a chamada (bypass). O nome da persona ou seleção UI não constitui identidade de segurança; autenticar executor efetivo, escopo, sessão e credencial é necessário. A restrição de instalação por repo mitiga acesso ao conteúdo isolado mas não é granular a ações ou documentos.
+
+**Arquitetura mínima para recursos protegidos (PROPOSTA, NÃO INSTALADA):**
+1. Excluir o recurso protegido do conector GitHub direto compartilhado; manter continuidade `dev-continuidade` com escopo de uso próprio ou submeter também a um gateway caso precise de aprovação. Não conceder duas rotas de acesso ao mesmo recurso.
+2. Gateway MCP de autorização próprio antes da API GitHub, com identidade técnica autenticada do solicitante/executor, ação precisa, repositório, caminho/ref, justificativa, hash/ID de pedido imutável, prazo e política `deny-by-default`.
+3. Gateway guarda credencial GitHub própria de menor privilégio **somente no serviço protegido**; usuário/persona não recebe token bruto. Não confiar na mensagem textual `sou Alan` ou no ID de persona sem prova de vínculo confiável.
+4. Aprovação Discord cria/atualiza estado do pedido e tem de ser consumida **atomicamente** para a operação exata; exigir correspondência de autor, ação, recurso, estado, expiração, integridade, revalidação de políticas e auditoria. Negar, expirar, erro, ausência da sessão ou indisponibilidade => não executar.
+5. Guardar auditoria local durável de eventos de solicitação, decisão e efetiva operação; correlacionar ID da chamada API GitHub e resultado. Evitar credenciais/corpus nos logs e no repo de continuidade.
+6. Homologar casos **ALLOW**, **DENY**, **EXPIRADO**, **REPLAY**, **EXECUTOR ERRADO**, **RECURSO ERRADO**, **TENTATIVA DE ACESSO DIRETO**, **GATEWAY INDISPONÍVEL**. Deve existir prova negativa real do acesso que contorne o gateway; `404` na instalação atual valida apenas a restrição desse conector.
+
+**Limites:** O bot atual valida apenas decisões fictícias Discord e persistência SQLite; operação concorrente real ainda não ensaiada, limpeza de status `PENDING` expirado pendente. Nenhum serviço Gateway MCP foi implementado ou colocado em produção.
+
+**Próxima ação única de orientação:** decidir a fronteira de credencial para o **repositório protegido de persona**: especificar contrato mínimo do Gateway e mapear qual plugin/servidor MCP do ChatGPT poderia chamá-lo, sem desproteger a instalação GitHub atual, alterar plugins ou instalar serviços até autorização específica. Um servidor Ubuntu local isolado não é automaticamente acessível do ChatGPT remoto; este ponto precisa de um canal autenticado real antes de prometer integração.
