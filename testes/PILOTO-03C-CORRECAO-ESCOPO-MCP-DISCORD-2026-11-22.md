@@ -114,3 +114,10 @@ Captura da configuração padrão de instalação da aplicação **Corvo Guardi�
 **Verificação documental:** o guia oficial do Discord para instalação de bot em servidor orienta adicionar `bot` e `applications.commands` ao contexto Guild Install, com permissões mínimas justificadas; para User Install, `applications.commands` permanece padrão. Fonte pública: `https://github.com/discord/discord-api-docs/blob/main/developers/quick-start/getting-started.mdx`.
 
 **Próxima ação única:** no campo de **Escopos** sob **Instalação de guilda**, selecionar **bot** mantendo `applications.commands`, sem salvar nem conceder poderes administrativos até conferir a nova seção de permissões por captura. Não modificar a instalação de usuário nesta rodada. O objetivo de DMs de aprovação ainda exige serviço bot com token protegido, interação validada, confirmação de identidade do usuário e barreira independente de acesso ao GitHub.
+
+
+## Escopo bot selecionado para instalação de guilda — 22/11/2026
+
+O operador mostrou duas capturas da seção Instalação > Configurações padrão de instalação do Discord, aplicação **Corvo Guardião** (`1573911237044207646`). A primeira mostra opção **robô/bot** no menu de escopos de guilda. A segunda confirma **`applications.commands` + `bot`** em Instalação de guilda; Instalação de usuário permanece `applications.commands`. Apareceu o campo **Permissões**, sem seleção de permissão específica visível. A interface exibe banner **“Você tem alterações não salvas!”** e botão **Salvar alterações**.
+
+**Próxima ação única:** operador salvar a seleção mantendo campo Permissões sem privilégios de guilda, e enviar captura da confirmação. Isso apenas configura a instalação: não prova que o bot está instalado em servidor, online, que DMs funcionem ou que o serviço de autenticação/MCP exista. Não conceder administrador nem redefinir token.
