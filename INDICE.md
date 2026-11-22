@@ -5,6 +5,9 @@
 
 ## RETOMADA PRIORITÁRIA — PILOTO-03C, MCP GITHUB E DISCORD — 22/11/2026
 
+**REGRA UNIVERSAL DE ARQUIVOS LOCAIS — APROVADA EM 22/11/2026:** [Política operacional para Downloads, artefatos validados e testes descartados](configuracao/REGRA-OPERACIONAL-ARQUIVOS-LOCAIS-v1.0.md). Downloads é temporária; arquivos validados ficam em diretórios definitivos; reprovados/abandonados devem ser descartados após registro, identificação exata, avaliação de dependências e autorização de exclusão. Proibida limpeza indiscriminada; verificar integridade, permissões e resultado. ZIP do Corvo Guardião ainda temporário em Downloads, sem instalação comprovada.
+
+
 **AVALIAÇÃO DE HOSPEDAGEM 24H — SEM IMPLEMENTAÇÃO:** [Corvo Guardião: Cloudflare Workers + D1, Railway e Render](arquitetura/CORVO-GUARDIAO-HOSPEDAGEM-24H-AVALIACAO-2026-11-22.md). Cloudflare Workers Free recomendado para ensaio HTTP, com limites de CPU/cotas a testar; bot não comprovado online, DM/Discord/MCP ainda pendentes. Próxima pergunta: operador já possui conta Cloudflare? Não implantar/contratar sem novo aceite.
 
 
