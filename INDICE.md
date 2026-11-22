@@ -8,7 +8,7 @@
 
 ## PROPOSTA SEPARADA — fluxo Alan / Lamport / Yann LeCun (22/11/2026)
 
-[**Proposta v0.1 — três especialistas, áreas isoladas, COR-MAIL privado e compartilhado, GitHub por Corvo, sessões numeradas e encaminhamento manual entre chats**](propostas/PROPOSTA-ORQUESTRACAO-ALAN-LAMPORT-YANN-CORMAIL-CORVO-v0.1-2026-11-22.md). **Estado: PROPOSTA PARA AVALIAÇÃO, NÃO IMPLEMENTADA/NÃO HOMOLOGADA.** Corrige a grafia do terceiro especialista para **Yann LeCun** e preserva Alan Nicolas e Lamport. O Alan do DEVS pode estudar este documento como subsídio; nenhuma leitura notifica ou ativa automaticamente uma persona. **O checkpoint técnico auditado e a arquitetura-base v1.0 permanecem separados e inalterados.**
+[**Proposta v0.1 (revisão v0.1.1) — três especialistas, áreas isoladas, COR-MAIL, GitHub por Corvo e protocolo de sessões numeradas como linha do tempo**](propostas/PROPOSTA-ORQUESTRACAO-ALAN-LAMPORT-YANN-CORMAIL-CORVO-v0.1-2026-11-22.md). **Estado: PROPOSTA PARA AVALIAÇÃO, NÃO IMPLEMENTADA/NÃO HOMOLOGADA.** Corrige a grafia do terceiro especialista para **Yann LeCun** e preserva Alan Nicolas e Lamport. **Revisão v0.1.1:** antes da execução o especialista informa o total N e plano completo; o responsável digita apenas `1`, `2`, …, `N` para avançar **uma etapa por chamada**, com escopo preservado, checkpoint cronológico e instrução final de retorno ao outro chat; cada tarefa tem sua sequência independente. O Alan do DEVS pode estudar este documento como subsídio; nenhuma leitura notifica ou ativa automaticamente uma persona. **O checkpoint técnico auditado e a arquitetura-base v1.0 permanecem separados e inalterados.**
 
 ## Arquitetura-base registrada — ambientes dos especialistas e COR-MAIL (22/11/2026)
 
