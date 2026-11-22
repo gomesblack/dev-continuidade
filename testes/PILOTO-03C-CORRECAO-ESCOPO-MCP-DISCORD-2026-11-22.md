@@ -438,3 +438,23 @@ AUDITORIA: AMBAS AS DECISOES REGISTRADAS
 Operador forneceu captura do Terminal com a linha `^Cgomes@gomes:~$` após `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run`. O processo em primeiro plano devolveu o prompt após Ctrl+C. **CONFIRMADO:** instância iniciada foi interrompida; não equivale a confirmar ausência de qualquer processo paralelo ou o fechamento físico do arquivo do banco. A auditoria anterior (durante execução) mostrou `APPROVED=1`, `DENIED=1`, `PENDING=0`. **PENDENTE:** leitura independente do banco após o encerramento e reinicialização.
 
 **Próxima ação única:** executar no Terminal Ubuntu leitura SQLite URI `mode=ro` e `PRAGMA query_only=ON`, consultar contagens de `APPROVED`, `DENIED`, `PENDING` e `PRAGMA integrity_check` (todas operações de leitura), sem iniciar bot nem abrir SQLite em modo normal. Produzir apenas resumo sem segredos e copiar saída resumida via xclip.
+
+
+## Auditoria do banco após Ctrl+C: decisões preservadas — 22/11/2026
+
+Após encerramento controlado (`Ctrl+C`) da instância em primeiro plano `node .../corvo-guardiao.mjs --run`, o operador executou no próprio Ubuntu leitura SQLite somente de consulta e retornou:
+
+```text
+SQLITE: LEITURA APOS ENCERRAMENTO
+APROVADOS: 1
+NEGADOS: 1
+PENDENTES: 0
+INTEGRIDADE: OK
+REGISTROS PRESERVADOS: SIM
+```
+
+**VALIDADO:** registros `APPROVED` e `DENIED` persistiram após parar o processo; o teste executou `PRAGMA quick_check` e retornou `ok` (não confundir com `integrity_check` completo). Nenhuma credencial foi lida em claro na saída nem incluída aqui. **NÃO VALIDADO:** leitura da mesma base depois de reiniciar a instância, comportamento de clique duplo, tempo de expiração de pedidos e controle real MCP/GitHub.
+
+**Fonte verificada:** arquivo do protótipo `corvo-guardiao.mjs`, SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`; seu `--run` reabre `aprovacoes.sqlite`, aplica `PRAGMA journal_mode=WAL`, `CREATE TABLE IF NOT EXISTS approvals`, valida bot pelo Discord, faz `POST /applications/<APP_ID>/commands` e conecta Gateway. `SIGINT` fecha WebSocket/SQLite. Reexecutar tem efeito real de rede e no banco e não deve ser descrito como leitura somente.
+
+**Próxima ação única:** reiniciar o protótipo na mesma janela Ubuntu com `node "$HOME/.local/share/corvo-guardiao/corvo-guardiao.mjs" --run`, esperar linhas de identidade, comando registrado e gateway conectado. Não repetir pedidos ainda. Depois, em segunda rodada, auditar banco em `mode=ro` para verificar as mesmas contagens enquanto o serviço reiniciado está ativo.
