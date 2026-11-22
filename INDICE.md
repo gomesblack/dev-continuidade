@@ -4,6 +4,8 @@
 
 Aprovação e recusa da leitura fictícia via DM validadas no Ubuntu. Ambas as decisões e os eventos de auditoria foram relidos em `gateway-piloto.sqlite`, com integridade OK. Próxima ação: iniciar o pedido por um cliente MCP e conferir o mesmo ID na DM e no SQLite. OAuth, túnel e executor GitHub seguem pendentes. [Registro principal](testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
 
+**CONTINUIDADE SEPARADA — COR-MAIL-01, 22/11/2026:** [Estado técnico e evidências](atividades/COR-MAIL-01/ESTADO.md). Correio interno do Estúdio, não homologado; Stage 05 sintético com SQLite em memória, autoridade produtiva bloqueada e B1–B5 ainda sem encerramento formal. Registrar/retomar sem refazer auditorias já documentadas; não muda a prioridade do Discord/Gateway Core nem autoriza alterações no Estúdio.
+
 
 ## STATUS ATUAL DO PILOTO-03C — 22/11/2026, APÓS GATEWAY CORE v0.1
 
