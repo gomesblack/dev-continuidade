@@ -321,3 +321,19 @@ DISCORD: AINDA NAO TESTADO
 **Comprovado pelo retorno do Ubuntu:** `$HOME/.local/share/corvo-guardiao/token.txt` criado com proteção 600, sem exibir conteúdo; arquivo `owner-id.txt` já estava registrado. Este resultado **não é prova de token válido** no Discord.
 
 **Fonte do código preparada anteriormente examinada novamente:** `corvo-guardiao.mjs` (SHA-256 `28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`) usa API `/users/@me` e exige que o ID do bot seja `1573911237044207646`. Não iniciar `--run` para validar credencial porque ele abre SQLite, registra comando e inicia Gateway. Primeiro realizar **somente GET autenticado** por HTTPS ao Discord com saída sanitizada e nenhum segredo no terminal, chat ou GitHub. Token não deve ser trocado nem deletado antes do resultado.
+
+
+## Autenticação real do token — Discord HTTP API validado (22/11/2026)
+
+O operador executou no próprio Ubuntu uma consulta autenticada somente de leitura `GET https://discord.com/api/v10/users/@me` com token armazenado localmente e trouxe exatamente o resultado:
+
+```text
+DISCORD: AUTENTICADO
+BOT: CORVO GUARDIAO CONFIRMADO
+```
+
+O comando comparou o campo `id` retornado com o ID da aplicação `1573911237044207646` e conferiu `bot === true`. Isso é **evidência de autenticação real** na API Discord com a identidade esperada, **não** evidência de serviço online, mensagem entregue, processamento de botões, autorização MCP ou leitura de GitHub. Nenhuma credencial foi inserida no GitHub ou divulgada no chat.
+
+**Análise do código preparado (fonte `corvo-guardiao.mjs`):** `--run` cria SQLite local, registra o comando global `/corvo_teste` por POST e abre Gateway WebSocket; não iniciar sem informar os efeitos. Para o próximo ensaio recomenda-se primeiro testar somente a entrega de uma mensagem privada fictícia ao dono com `POST /users/@me/channels` e `POST /channels/{id}/messages`, sem botões (porque o serviço ainda não está online para receber interações), sem iniciar Gateway, sem abrir SQLite e sem qualquer autorização de recurso. Enviar apenas conteúdo fictício e sem segredos.
+
+**Próxima ação única:** comando de teste controlado do envio de DM Discord para o ID já guardado em `owner-id.txt`, com verificação de arquivo 600, duração limitada e saída sanitizada. O operador deverá conferir se a mensagem aparece nas DMs do Discord e colar o resultado no chat. Até lá DM continua PENDENTE.
