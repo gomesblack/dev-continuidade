@@ -706,3 +706,14 @@ O ZIP foi localizado diretamente na Biblioteca do operador como `libfile_437f56c
 printf '%s  %s\\n' 'ec17a6c1d834c58d9c9661012031c31adc70ce68dd53a3e8cf3face90361b68c' "$HOME/Downloads/corvo-piloto-03c-discord.zip" | sha256sum -c - && python3 "$HOME/Downloads/corvo-piloto-03c-discord.zip"
 ```
 Aguardar saída `PILOTO-03C: ENTRADA E ADAPTADOR PRONTOS` e copiar resultado por Ctrl+V. A execução não inicia bot; depois verificar estado antes de `--run`. Não afirmar resultado antes do retorno Ubuntu. Hash de ZIP verifica integridade do arquivo, não autenticidade de fornecedor por si só; inspeção já realizada, pacote proveniente do operador.
+
+
+## Falha de pré-instalação: ZIP ausente em Downloads, instalador não executado — 22/11/2026
+
+O operador compartilhou captura de Terminal com a mesma instrução executada duas vezes:
+`printf '%s  %s\\n' 'ec17a6c1d834c58d9c9661012031c31adc70ce68dd53a3e8cf3face90361b68c' "$HOME/Downloads/corvo-piloto-03c-discord.zip" | sha256sum -c - && python3 "$HOME/Downloads/corvo-piloto-03c-discord.zip"`.
+Em ambas as execuções, `sha256sum` respondeu `Arquivo ou diretório inexistente` / `FALHA na abertura ou na leitura`. Como a cadeia utiliza `&&`, o instalador Python não rodou nessas tentativas; **nenhum sucesso de instalação PILOTO foi observado**.
+
+A assistência anterior sugeriu repetir a execução sem garantir que o arquivo estivesse em Downloads. Foi localizado e verificado no ambiente do chat o ZIP da Biblioteca `libfile_437f56c2533c81918b6812cfa56d9644`, materializado em `/mnt/data/inspect_corvo_piloto/corvo-piloto-03c-discord.zip`, SHA-256 `ec17a6c1d834c58d9c9661012031c31adc70ce68dd53a3e8cf3face90361b68c`, com 3 arquivos esperados. Foi fornecido ao operador **link direto sandbox dessa cópia verificada** para baixar, evitando ambiguidade da página de Library.
+
+**Próxima ação ÚNICA:** operador baixa o ZIP, garante que chegou em Downloads com nome exato, sem extrair; volta e informa `Baixado`. Só em rodada seguinte fornecer comando Ubuntu de SHA + instalação com botão real Copiar e **saída resumida automática ao clipboard via xclip quando existente**, para colar de volta por Ctrl+V. Não repetir instalador antes de resolver ausência do arquivo. Não alterar outros arquivos.
