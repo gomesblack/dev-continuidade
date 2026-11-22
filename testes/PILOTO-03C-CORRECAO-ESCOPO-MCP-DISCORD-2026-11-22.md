@@ -530,3 +530,10 @@ O operador abriu corretamente **duas abas do Chrome** para a mesma DM do Corvo G
 **Validado:** a segunda aba abre a DM correta e o bot repete a recusa ao clicar em botão de pedido vencido. **NÃO validado:** consumo único de pedido já aprovado/negado (isto não é uma duplicação de decisão autorizada), nem concorrência entre duas decisões. **Problema de interface:** botões de pedidos vencidos persistem na mensagem original, causando confusão, ainda que o processamento negue a ação. Nenhuma autorização de MCP/GitHub ocorreu.
 
 **Próxima ação única:** manter Node `--run` em execução, usar apenas uma aba do Discord para criar **novo** pedido `/corvo_teste`, não clicar ainda e confirmar a aparição do pedido novo e hora. A segunda aba permanece aberta para fase posterior do teste; evitar repetição de cliques nos pedidos das 03:08. Teste de consumo único somente numa solicitação ainda válida.
+
+
+## Duas abas mostram novo pedido das 03:25 — duplo consumo ainda pendente (22/11/2026)
+
+O operador enviou duas capturas do Chrome com duas abas da mesma DM do bot Corvo Guardião. Ambas exibem uma nova execução de `/corvo_teste` às **03:25**, resposta efêmera `Teste iniciado` e nova mensagem com `Aprovar`/`Negar`, enquanto o pedido antigo das 03:08 continua com botões apesar de expirado.
+
+**VALIDADO:** novo pedido interativo foi criado e está visível em ambas as abas; **NÃO VALIDADO:** decisão dupla ou recusa de segunda decisão. **Próxima ação única:** operador usa a primeira aba para clicar **Aprovar** *somente no novo pedido* enquanto válido (antes de 03:30), mantém segunda aba sem cliques e envia captura. Depois inspecionar estado da segunda aba e o SQLite para planejar teste de repetição, lembrando que atualização Discord pode remover botões em ambas as abas e impedir teste de interface — não alegar consumo único com base apenas nessa remoção visual. Nenhum efeito de autorização MCP/GitHub.
