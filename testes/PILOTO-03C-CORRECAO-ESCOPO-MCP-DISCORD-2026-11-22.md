@@ -292,3 +292,10 @@ TAMANHO=139 PERMISSAO=600 TIPO=arquivo comum
 **Comprovado:** `$HOME/.local/share/corvo-guardiao/token.txt` já existe, com 139 bytes, modo 600 e tipo arquivo regular. O comando com `set -C` impediu sobrescrita. **Não está comprovado** se a credencial contém token de bot no formato esperado ou se autentica no Discord. O conteúdo e o próprio token não foram lidos pelo assistente, não foram gravados no GitHub, nem devem ser mostrados.
 
 **Próxima ação única:** verificar *offline* formato textual, permissões e proprietário do arquivo existente e do ID da conta, com script que só imprime estados resumidos, sem token e sem rede. Em seguida, somente mediante retorno OK, testar autenticação Discord com chamada API controlada, sem iniciar serviço `--run` (que registra comandos e abre SQLite/Gateway).
+
+
+## Validador offline de token rejeitou formato — 22/11/2026
+
+Saída recebida do Ubuntu: `TOKEN: VERIFICACAO FALHOU`, `IDENTIDADE: FORMATO E PERMISSAO OK`, `DISCORD: AINDA NAO TESTADO`, `RESULTADO: CORRECAO NECESSARIA`. No teste anterior, o regex de token exigia **três segmentos separados por pontos**. Isso é mais restritivo que a regra real do código instalado `corvo-guardiao.mjs`, que exige apenas token não vazio e comprimento mínimo de 35 caracteres antes de validar na API. Portanto, a falha offline **não prova token inválido**. Não editar nem redefinir credencial sem verificar.
+
+**Próxima ação única:** verificar proteção e caracteres básicos do `token.txt` e efetuar requisição autenticada **somente de leitura** à API Discord `GET https://discord.com/api/v10/users/@me`, sem logar token/corpo completo, sem inicializar bot, registrar comandos, abrir SQLite ou executar GitHub/MCP. Resultado esperado: HTTP 200 e ID do bot correspondente ao app `1573911237044207646`. Outros resultados devem ser investigados antes de alterar a credencial.
