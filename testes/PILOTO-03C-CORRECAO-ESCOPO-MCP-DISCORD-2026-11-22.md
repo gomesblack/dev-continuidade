@@ -207,6 +207,9 @@ O código foi concebido para:
 
 ## Falha de download .mjs e alternativa ZIP — 22/11/2026
 
+**REGRA NOVA DO OPERADOR PARA TODOS OS TRABALHOS LOCAIS (22/11/2026):** Downloads não pode ser destino permanente; arquivos validados devem ir ao diretório correspondente e artefatos de teste reprovados/descartados devem ser excluídos após verificações e autorização pontual. É proibido apagar indiscriminadamente a pasta Downloads. O arquivo `corvo-guardiao-pacote.zip` apareceu como baixado na captura, mas ainda aguarda verificação de hash, destino e limpeza posterior. Política [v1.0](../configuracao/REGRA-OPERACIONAL-ARQUIVOS-LOCAIS-v1.0.md). Nenhum arquivo local foi movido, instalado ou excluído pelo assistente nesta etapa.
+
+
 O operador enviou captura de erro da interface ChatGPT: **“Failed to download corvo-guardiao.mjs. Please try again later.”** e painel **“Não foi possível carregar este arquivo”**. Logo, o download direto do `.mjs` não foi concluído e **não há evidência de instalação no Ubuntu**. **Não executar comando anterior de instalação supondo que o arquivo foi baixado.**
 
 No ambiente isolado do assistente, o arquivo `/mnt/data/corvo-guardiao.mjs` foi verificado como existente (10024 bytes) e SHA-256 **`28de4f72cf3e779a508d1db318faf68bcf481c70c86a09f6ef2f0b00ffbae712`**; `node --check` e `node --self-test` retornaram OK, **sem conexão Discord ou GitHub**.
