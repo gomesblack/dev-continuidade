@@ -1,7 +1,7 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
 ## CHECKPOINT ATUAL — 25/11/2026
-**Versão:** 1.1 — parecer Chat 1 v0.1 preservado; regra comum de continuidade acrescentada.
+**Versão:** 1.2 — parecer Chat 1 v0.1 e regra comum preservados; localização permanente do pacote Chat 3 registrada.
 **Versão anterior:** 1.0, commit e1e389c628062d816b9167f7b1c50d8417eef4ea.
 **Estado:** PROPOSTA — NÃO HOMOLOGADA. Fase M-A (consolidação documental). Implantação bloqueada.
 **Escopo:** decisões e metadados consultivos; não é cópia do corpus, das fontes privadas ou do código operacional.
@@ -24,7 +24,9 @@
 - Chat 3: CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md, 25/11/2026, recebido e aceito como base para consolidação, sem autorização de implantação.
 - Comparação programática dos dois arquivos disponíveis nesta conversa: as 26 linhas AG-01–26 e as 23 linhas V01–23 do Chat 2 estão presentes textualmente no Chat 3; SHA-256 do pacote Chat 2: 8f6f94d31ba29c544734246ec24366a2971f8a00620931ccba613ddba16b3e26, correspondente ao declarado pelo Chat 3. Os 12 componentes, oito decisões e 11 critérios recuperados da matriz foram preservados na revisão documental. Os 90 IDs históricos constituem agrupamento conceitual, não execução nem equivalência integral comprovada.
 - Avaliação tecnológica: 1 DOCUMENTADA em alcance delimitado (AG-04, mecanismos de contexto), 25 CONDICIONAIS. Nenhum novo teste operacional realizado nesta etapa. Fontes públicas oficiais, versões, preços, plano e ambiente Ubuntu não reconferidos integralmente pelo Chat 1; revalidar antes de implantação.
-- Os pacotes integrais permanecem nos materiais compartilhados das conversas; não foram copiados ao repositório comum. Caso um trecho indispensável não esteja acessível em nova sessão, solicitar apenas esse trecho.
+- Chat 3: [pacote técnico integral v0.1](CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md), gravação expressamente autorizada pelo responsável em 25/11/2026, commit [6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc](https://github.com/gomesblack/dev-continuidade/commit/6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc), blob 5635397a357b3a2cbcb594c998a49bb679e636b9. Releitura integral idêntica ao original de 92.912 bytes; SHA-256 5c7d031cbc37f6a9698dac09fe3a6978197bf242d4e44684136b5fd77a3ab796. Documento consultivo, não homologado. O texto de estado interno do pacote descreve o momento anterior à gravação e permanece intacto. O recebimento e a apreciação preliminar já registrados pelo Chat 1 permanecem válidos; esta gravação não constitui novo aceite nem autoriza implantação.
+- Chat 2: o pacote integral permanece nos materiais compartilhados das conversas; não foi copiado nesta operação. Caso um trecho indispensável não esteja acessível em nova sessão, solicitar apenas esse trecho.
+- Revisão 1.2 limitada ao registro de localização e integridade do pacote Chat 3; preservar a decisão e a próxima ação da coordenação na seção 6. Versão 1.1 preservada no histórico Git (blob 18f7ba9a6e7567d04a77fd1aaa39c717e6f516e0).
 - Histórico anterior: [checkpoint de 24/11](CHECKPOINT-TRANSICAO-4-CHATS-2026-11-24.md), commit e96272d94bc13c071386d11a6d6a5697322c8eb9, blob 6958a8173075f462df7dacc1bb30aa8df2820a13. Arquivo existe e foi relido; o texto antigo “SALVAMENTO PENDENTE” não descreve seu estado real. Preservado sem alteração.
 - [Retomada dos pilotos Guardião e COR-MAIL](../NEXO-INTEGRACAO-CORVO-CORMAIL/RETOMADA-CONSOLIDADA-2026-11-22.md); [estado COR-MAIL-01](../COR-MAIL-01/ESTADO.md); [estado DEVS NEXO](../DEVS-NEXO/ESTADO.md). São frentes históricas distintas; não reabrir testes sem lacuna/mudança. Prioridade G01/G12 permanece até revisão explícita.
 
