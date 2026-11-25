@@ -1,10 +1,22 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
 ## CHECKPOINT ATUAL — 25/11/2026
-**Versão:** 1.0 — registro de continuidade do parecer Chat 1 v0.1.
+**Versão:** 1.1 — parecer Chat 1 v0.1 preservado; regra comum de continuidade acrescentada.
+**Versão anterior:** 1.0, commit e1e389c628062d816b9167f7b1c50d8417eef4ea.
 **Estado:** PROPOSTA — NÃO HOMOLOGADA. Fase M-A (consolidação documental). Implantação bloqueada.
 **Escopo:** decisões e metadados consultivos; não é cópia do corpus, das fontes privadas ou do código operacional.
 **Autorização:** responsável solicitou expressamente gravar o parecer e a continuidade no GitHub após sua apresentação.
+
+## 0. Regra comum de continuidade — quatro chats
+
+**Diretriz do responsável:** os quatro chats devem trabalhar sobre a mesma continuidade documental e preservar todo trabalho autorizado, evitando que o operador tenha de procurar e reapresentar registros a cada retomada.
+
+- Fonte comum de estado: este ESTADO.md, localizado pelo INDICE.md. Ao iniciar, retomar ou receber encaminhamento CORVO DEVS, consultar o índice e o checkpoint vigentes, comparar versões e seguir somente a missão e a próxima ação aplicáveis. Não repetir pesquisa, configuração ou teste já comprovado sem motivo documentado.
+- Chat 1 coordena e consolida; Chat 2 especifica agentes; Chat 3 investiga tecnologias; Chat 4 verifica, implementa e testa somente quando especificamente autorizado. Preservar as entregas, decisões e responsabilidades de cada etapa.
+- A cada marco substantivo, decisão, entrega, falha, transferência ou interrupção, registrar objetivo, trabalho concluído, resultados e evidências compartilháveis, fontes e versões, localização dos artefatos, pendências, bloqueios, autorizações, estado dos testes e próxima ação. Preservar histórico por commits e referências; não sobrescrever conclusões anteriores silenciosamente. Se o registro principal ficar extenso, manter resumo atual e referências a registros autorizados, sem duplicação.
+- A autorização atual abrange o registro de continuidade documental do CORVO DEVS no repositório comum, dentro dos limites já estabelecidos. Não equivale a autorização irrestrita para gravar conteúdos privados, alterar sistemas ou permissões. Guardar decisões e metadados consultivos e referências recuperáveis; documentos privados integrais, corpus, datasets, credenciais e código operacional permanecem em seus destinos autorizados. Se uma fonte indispensável não estiver acessível, solicitar somente o material faltante.
+- Antes de gravar, reler versão e SHA atuais, reconciliar contribuições e preservar histórico. Após gravar, confirmar commit e reler o conteúdo. Se não houver acesso, autorização aplicável ou verificação, declarar SALVAMENTO PENDENTE e entregar o registro preparado. Não alegar comunicação, sincronização de chats, ativação de plugins ou salvamento automáticos. Cada chat precisa efetivamente consultar e atualizar o checkpoint com o conector disponível e no escopo autorizado.
+- O responsável atua como operador de interface apenas quando necessário. A coordenação prepara encaminhamentos e mantém uma próxima ação única; nenhuma retomada deve reiniciar a atividade por conveniência.
 
 ## 1. Entregas e evidências
 - Chat 1 recuperou a Matriz de Rastreabilidade do Mapa CORVO DEVS v0.1, por texto copiado do NotebookLM; confronto independente com todos os originais ainda pendente.
