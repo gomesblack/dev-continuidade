@@ -1,5 +1,9 @@
 # Índice de continuidade — DEVS
 
+## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
+
+**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. Fase M-A, consolidação documental; D05/D06/D07 bloqueiam implantação. Próxima ação: recuperar a Especificação 01 — Contrato de Pacote COR-MAIL (REVISADA) no NotebookLM. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
+
 ## RETOMADA PRIORITÁRIA — CORVO GUARDIÃO E COR-MAIL-01 (22/11/2026)
 
 **[ABRIR PRIMEIRO: checkpoint auditado das duas frentes — começo, evidências, parada e pendências](atividades/NEXO-INTEGRACAO-CORVO-CORMAIL/RETOMADA-CONSOLIDADA-2026-11-22.md).** Corvo: falha de isolamento PILOTO-03C, restrição GitHub e negativa HTTP 404, piloto Discord real com decisões de operações fictícias e auditoria SQLite, Gateway Core instalado com autoteste offline, pedido MCP de fixture com PENDING/APPROVED e correção de linha vazia com sintaxe OK. **Ponto de parada Corvo:** após essa correção, antes de autenticação por executor, aplicação obrigatória de ACL GitHub e fluxo produtivo homologado. COR-MAIL: código e Stage 05 sintético já analisados, autoridade produtiva bloqueada por `MAIL_VERIFIED_AUTHORITY_REQUIRED`, pendências B1–B5; **ponto de parada COR-MAIL:** antes de validação bilateral autenticada e ativação produtiva. **Ambos NÃO HOMOLOGADOS.**
