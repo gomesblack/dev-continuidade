@@ -1,7 +1,8 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
 ## CHECKPOINT ATUAL — 25/11/2026
-**Versão:** 1.2 — parecer Chat 1 v0.1 e regra comum preservados; localização permanente do pacote Chat 3 registrada.
+**Versão:** 1.3 — conferência O09 e próxima ação atualizada; decisões anteriores preservadas.
+**Versão imediatamente anterior:** 1.2, blob d6efbd4c61b002de4c590c454c91a4f3d38b0e7b.
 **Versão anterior:** 1.0, commit e1e389c628062d816b9167f7b1c50d8417eef4ea.
 **Estado:** PROPOSTA — NÃO HOMOLOGADA. Fase M-A (consolidação documental). Implantação bloqueada.
 **Escopo:** decisões e metadados consultivos; não é cópia do corpus, das fontes privadas ou do código operacional.
@@ -59,13 +60,21 @@ Manter todos os AG-01–26 e V01–23 dos pacotes v0.1 com IDs e condições ori
 
 ## 5. Lacunas e limites
 L01: onze enunciados recuperados da matriz, seção 10 Mestre pendente. L02: confronto dos originais O01–O10 e P00/P01 pendente. L03: identidades/D01 aguardam aprovação. L04: bibliografia/taxonomia com ressalvas. L05: investigação 26/26 entregue, viabilidade operacional pendente. L06: D01–D08 decisões definitivas pendentes. L07: evidências reais pendentes. L08: recebimentos confirmados; salvamento deste registro somente comprovado por commit e releitura.
-Quatro fontes prioritárias antes de autorizar implantação: Especificação 01 — Contrato de Pacote COR-MAIL (REVISADA); Especificação 02 — Estados e Confirmação COR-MAIL; Documento Mestre v0.1 seção 10; Especificação Funcional do Porta-Voz v0.3. As demais fontes originais permanecem preservadas.
+Fontes prioritárias antes de autorizar implantação: Especificação 01 — recebida e comparada (ver 5.1); Especificação 02 — Estados e Confirmação COR-MAIL; Documento Mestre v0.1 seção 10; Especificação Funcional do Porta-Voz v0.3. As demais fontes originais permanecem preservadas.
 Não acessar Google Drive; não alterar fontes do NotebookLM, plugins, repositórios isolados, credenciais, permissões, corpus, modelos ou Ubuntu. Nenhuma implantação/teste operacional autorizado por este registro.
 
+## 5.1 Conferência O09 — ESPECIFICAÇÃO 01 — Contrato de Pacote COR-MAIL (REVISADA)
+25/11/2026. Fonte: texto das seções 1–5 fornecido integralmente pelo responsável no Chat 1, após solicitação da fonte original no NotebookLM; status PROPOSTA — NÃO HOMOLOGADA. Versão numérica/data próprias não fornecidas; a especificação declara substituir versão anterior. Não houve abertura direta da fonte no NotebookLM nem confirmação independente de fidelidade literal. Conferência delimitada ao texto recebido contra pacote Chat 3 v0.1, blob 5635397a357b3a2cbcb594c998a49bb679e636b9. Resultado: compatibilidade conceitual, com refinamentos de avaliação; não equivale a homologação.
+- Seção 2: pacote inicial Porta-Voz→especialista, origem/destinatário/instrução/referências/anexos autorizados, checkpoint não obrigatório; final especialista passo N→2A ou 2B, origem/destinatário/instrução pronta/materiais ou resultados/anexos autorizados, checkpoint obrigatório. Preservar diferença entre referências e materiais/resultados, sem impor campos de um tipo ao outro. IDs, hashes, schema físico, transporte e metadados de anexos são lacunas originais; propostas técnicas não são contrato aprovado.
+- Seção 3: conclusão técnica independente da entrega; aceite pelo serviço não confirma destinatário; envio sem confirmação PENDENTE; tentativa de recuperação não basta. D02 exige confirmação formal, mecanismo indefinido no original. 2B exige conexão/autorização/disponibilidade e nova etapa 0; D01 (2A) aberta. D04 parâmetros seguem pendentes.
+- Seção 4: transporte não concede privilégios; COR-MAIL não ativa plugins/chats; usuário abre destino e invoca plugin para recuperação e início das etapas. D05/D06/D07 continuam bloqueantes. Alternativa externa autenticada não satisfaz automaticamente o fluxo original: se necessária, explicitar mudança e obter aprovação antes de adotar; não declarar equivalência por inferência.
+- Seção 5: rastreabilidade aos AG/V: diferenciação inicial/final → AG-11/12, V06/09; independência técnica → AG-19, V07/10; confirmação e resgate → AG-11/19, V06/07; conexão/autorização/disponibilidade → AG-10/11/21, V04/06/11; integridade sem rollback presumido → AG-12/23, V09/19. Refinamentos futuros (sem renumerar): em V06/V09 testar ambos os tipos, inicial sem checkpoint aceito e final sem checkpoint rejeitado; conferir atributos de cada modalidade; em V06/V11 distinguir falta de conexão, indisponibilidade do serviço e autorização negada, sem falsa confirmação nem recuperação indevida; em V07 verificar tentativa de recuperação sem ACK mantém pendência. Preservar V01 e intervenção humana. B1–B5 e barreira MAIL_VERIFIED_AUTHORITY_REQUIRED intactos.
+- L02 parcialmente reduzida: O09 recebido e comparado, não homologado; O10, seção 10 Mestre e P01 integral seguem prioritários. L01/L03–L08 e demais originais permanecem nos estados anteriores. Não guardar cópia privada integral da fonte no repo comum; registrar apenas este parecer/metadados. Nenhum teste, alteração técnica ou aprovação definitiva nesta rodada.
+
 ## 6. PRÓXIMA AÇÃO ÚNICA
-**Fase vigente M-A:** conferir o contrato original COR-MAIL.
-**AÇÃO:** abrir a fonte ESPECIFICAÇÃO 01 — Contrato de Pacote COR-MAIL (REVISADA) e copiar integralmente seu conteúdo ao Chat 1.
+**Fase vigente M-A:** conferir estados e confirmação do COR-MAIL.
+**AÇÃO:** abrir a fonte ESPECIFICAÇÃO 02 — Estados e Confirmação COR-MAIL e copiar integralmente seu conteúdo ao Chat 1.
 **LOCAL:** [NotebookLM — Arquitetura Corvo Devs: Acesso, Comunicação e Entrega](https://notebook.google.com/notebook/f4ea6451-d9ff-4144-95cd-ae107052beb0), painel Fontes, clicar no nome do documento.
-**FINALIDADE:** confrontar contrato original com identidade, autorização, transporte e confirmação propostos pelo Chat 3.
-**RETORNO:** texto integral da Especificação 01; não editar fonte ou criar nota.
+**FINALIDADE:** confrontar estados, transições e confirmação com O09 recebido e propostas D02/D04/D05/D06/D07 do Chat 3.
+**RETORNO:** texto integral da Especificação 02; não editar fonte ou criar nota.
 Após conferência, prosseguir na consolidação dos contratos e aprovações; M-B (inspeção não invasiva) dependerá de escopo/autorização aplicável. Chat 4 ainda bloqueado para implantação. Fluxo Chat 1 → Chat 2 → Chat 1 → Chat 3 → Chat 1 → Chat 4 → Chat 1. Não presumir comunicação automática entre chats.
