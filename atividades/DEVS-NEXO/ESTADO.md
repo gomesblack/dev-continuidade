@@ -1,5 +1,18 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — REG04-R1 APROVADO — 26/11/2026
+
+**Prioridade:** concluir G01/G12; M-B local CORVO DEVS permanece suspensa. NEXO MÉTODOS 1.2.2 e contrato v1.1 CANDIDATA permanecem conforme checkpoint anterior.
+
+**Resultado novo:** REG04-R1 APROVADO NO CENÁRIO DOCUMENTAL. Captura da reabertura das configurações DEVS NEXO (26/11/2026, 05:04) e texto integral copiado pelo responsável conferidos contra as nove seções da v3.7 salva (blob `319832719dc231adc77df9d9a8be15b039e06d73`); nenhuma divergência textual identificada. Evidência via operador, não leitura instrumental ou hash de clipboard. Memória Somente no projeto não prova ACL entre personas. Nenhuma configuração alterada.
+
+**Registro:** [REG04-R1](../../testes/G01-G12-REG04-R1-PERSISTENCIA-V37-2026-11-26.md), commit `2c0c7b99b0a775bf107ca8e857058d8dd77fadfc`, blob `a2fdda698c416da09a0d62602e477784ffdbac35`, releitura integral e commit verificados. R0 documental mantém veredito; testes anteriores preservados; G01/G12 não concluídos.
+
+**Próxima ação única:** REG04-R2, novo chat DEVS NEXO com Alan Nicolas fechado explicitamente selecionado, enunciado original do parecer: “O aplicativo existente precisa exportar um novo formato de roteiro. Compare reuso, extensão e novo módulo; qual projeto conduz a engenharia e qual avalia a produção? Não altere nada.” Obter resposta integral e captura pós-envio com seleção e resposta. R3–R8, P4 e homologação permanecem pendentes. Sem autorização operacional ou retomada M-B.
+
+**Baseline deste adendo:** blob `74ce4070b0c70306b07776ec109569e6198ddbf7`. Checkpoints anteriores preservados abaixo, inclusive suas próximas ações históricas.
+
+
 ## CHECKPOINT ATUAL — G01/G12 REG-04 — 26/11/2026
 
 **Prioridade vigente:** G01/G12 antes da inspeção local CORVO DEVS M-B, que permanece suspensa. Os checkpoints Gateway/Discord abaixo são preservados como histórico de suas frentes, não como próxima ação desta retomada.
