@@ -8,6 +8,12 @@
 **Escopo:** decisões e metadados consultivos; não é cópia do corpus, das fontes privadas ou do código operacional.
 **Autorização:** responsável solicitou expressamente gravar o parecer e a continuidade no GitHub após sua apresentação.
 
+## ADENDO CHAT 4 — 26/11/2026 — M-B documental parcial (não substitui checkpoint v1.7)
+- **Retomada executada:** Chat 4 leu integralmente o índice, checkpoints DEVS NEXO e CORVO v1.7, encaminhamento M-B v1.0 e consultou pacote técnico Chat 3, consolidação do Guardião, estado COR-MAIL e nota Ollama. Não repetiu estudos nem executou pilotos.
+- **Evidência:** [Relatório M-B parcial v0.1](RELATORIO-CHAT4-M-B-v0.1-PARCIAL-2026-11-26.md), commit `330ea432870b6c80d489bd23dd9de0b60bc2b195`, blob `ccda77c76de505ddd83cb1579672e9332094f700`, releitura confirmada. O relatório cobre documentalmente trilhas a–g com lacunas, decisões D01–D08, B1–B5 e AG/V preservados.
+- **Limitação:** nenhuma inspeção Ubuntu executada nem evidência contemporânea de serviços, arquivos, hardware ou modelos. GitHub documental acessado; não houve acesso a Google Drive ou a corpora privados. Estado: **INSPEÇÃO PARCIAL — NÃO HOMOLOGADA**. G01/G12 seguem prioritários e não concluídos, com conflitos documentais REG-04 pendentes; implantação e M-C–M-H proibidas.
+- **Próxima ação para Chat 1:** avaliar o conflito de agenda com G01/G12 antes de prosseguir à primeira leitura estática do driver no Ubuntu. Entrega por encaminhamento manual, sem notificação automática entre chats.
+
 ## 0. Regra comum de continuidade — quatro chats
 
 **Diretriz do responsável:** os quatro chats devem trabalhar sobre a mesma continuidade documental e preservar todo trabalho autorizado, evitando que o operador tenha de procurar e reapresentar registros a cada retomada.
