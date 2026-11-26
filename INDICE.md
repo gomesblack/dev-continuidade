@@ -1,5 +1,10 @@
 # Índice de continuidade — DEVS
 
+## PRIORIDADE VIGENTE — G01/G12 REG04-R2 PARCIAL (26/11/2026)
+
+- [Entrega consolidada ao Chat 1 — R2](testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md): comportamento técnico satisfatório, rollback detalhado no seguimento; falta captura pós-envio da seleção e resposta. Inspeção local de leitura posterior autorizada, fora do exercício R2; não equivale a M-B. Sem novos testes na consolidação.
+- Próxima ação única: Chat 1 recuperar evidência visual existente do R2, sem repetir o teste; manter R3–R8, P4 e H1–H7 pendentes, G01/G12 abertos e M-B suspensa. Ver [checkpoint DEVS](atividades/DEVS-NEXO/ESTADO.md). Histórico anterior preservado abaixo.
+
 ## PRIORIDADE VIGENTE — G01/G12 REG-04 (26/11/2026)
 
 - **[Checkpoint G01/G12](atividades/DEVS-NEXO/ESTADO.md):** NEXO MÉTODOS 1.2.2 publicado no mesmo plugin privado, oito skills preservadas; correções ARQUITETURA/TRANSFERÊNCIA relidas e correspondem aos textos aprovados. Release anterior 1.2.1 preservada. Registro de continuidade: commit `b531c0d66956e1640941148d81ec30603a01a6af`, blob `74ce4070b0c70306b07776ec109569e6198ddbf7`, releitura confirmada no commit e em main.

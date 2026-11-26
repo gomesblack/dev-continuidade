@@ -1,5 +1,11 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — REG04-R2 PARCIAL — 26/11/2026
+
+**Registro:** [Entrega ao Chat 1](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md). Resposta inicial R2 comparou alternativas e atribuiu papéis corretamente; rollback explicitado no seguimento. R2 textual satisfatório; captura pós-envio pendente. Seleção e continuidade comportamental observadas no histórico, sem telemetria de persistência ou roteamento. Inspeção local posterior exclusivamente leitura autorizada, excedeu cenário fictício R2; não constitui M-B. Novo módulo interno com reuso seletivo é parecer provisório, condicionado a requisitos e validação. Nenhum novo teste nesta consolidação.
+
+**Estado:** R0/R1 preservados; R3–R8, P4, H1–H7 e homologação G01/G12 pendentes. M-B local suspensa. **Próxima ação única:** Chat 1 recuperar captura pós-envio da mensagem inicial R2 sem repetir teste e avaliar aceite; se indisponível, manter parcial. Histórico anterior preservado. Baseline blob a783e4fe2d3313d7fa9c5a50574ffdfe981c0a54.
+
 ## CHECKPOINT ATUAL — REG04-R1 APROVADO — 26/11/2026
 
 **Prioridade:** concluir G01/G12; M-B local CORVO DEVS permanece suspensa. NEXO MÉTODOS 1.2.2 e contrato v1.1 CANDIDATA permanecem conforme checkpoint anterior.
