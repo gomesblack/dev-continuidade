@@ -2,11 +2,13 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B exclusivamente inspeção não invasiva autorizada, não iniciada; D05/D06/D07 bloqueiam implantação. Quatro fontes prioritárias comparadas com ressalvas; onze critérios conferidos. Próxima ação: encaminhar ao Chat 4, preservando prioridade G01/G12. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
+**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: preparar correções textuais candidatas da REG-04 na frente G01/G12, sem publicação. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
 
-- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.7 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
+- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.8 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
 - **[Encaminhamento Chat 4 — M-B v1.0](atividades/CORVO-DEVS/ENCAMINHAMENTO-CHAT4-M-B-v1.0.md).** Preparado, commit `2b9170006d5d519a73f15295f4e325f2fba040a7`; inspeção somente leitura, sem implantação ou testes operacionais; G01/G12 prioritários.
+
+- **[Relatório Chat 4 M-B parcial v0.1](atividades/CORVO-DEVS/RELATORIO-CHAT4-M-B-v0.1-PARCIAL-2026-11-26.md).** Commit `330ea432870b6c80d489bd23dd9de0b60bc2b195`. Aceite documental parcial pelo Chat 1; Ubuntu não inspecionado, sem novos testes. Retomar M-B local após resolução da prioridade G01/G12 ou compatibilização expressa de agenda.
 
 ## RETOMADA PRIORITÁRIA — CORVO GUARDIÃO E COR-MAIL-01 (22/11/2026)
 
