@@ -1,8 +1,17 @@
 # Índice de continuidade — DEVS
 
+## PRIORIDADE VIGENTE — G01/G12 REG-04 (26/11/2026)
+
+- **[Checkpoint G01/G12](atividades/DEVS-NEXO/ESTADO.md):** NEXO MÉTODOS 1.2.2 publicado no mesmo plugin privado, oito skills preservadas; correções ARQUITETURA/TRANSFERÊNCIA relidas e correspondem aos textos aprovados. Release anterior 1.2.1 preservada. Registro de continuidade: commit `b531c0d66956e1640941148d81ec30603a01a6af`, blob `74ce4070b0c70306b07776ec109569e6198ddbf7`, releitura confirmada no commit e em main.
+- **[Contrato DEVS–ESTÚDIO v1.1 CANDIDATA](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1-CANDIDATA.md):** aprovado documentalmente; cópia integral da minuta autorizada, commit `01d7a52fd9923e63ca12503ea6dfc537d4b21931`, blob `4c0d4f65b6af4015a584c390c81f1ddc3f543b13`; não homologado. v1.0 preservada como histórico.
+- **[Parecer de impacto e regressão](testes/G01-G12-REG04-PARECER-IMPACTO-REGRESSAO-v0.1.md):** commit `02d1be8044bcc900f90ca5eb43b7a8b31425d100`, blob `bef6b91cfb1f52c30e3db2f810a918508aff58c0`; releitura integral dos dois documentos conferida. Cabeçalhos de preparação históricos preservados.
+- **[NEXO MÉTODOS v1.2.2](https://chatgpt.com/plugins/plugins_6b01289ba6888191b5bdea4b68b4f9bc)** — release `pluginrel_6b07e6b4dd108191b7b94e5055c6e998`. Referências à versão 1.2.1 em registros de testes são históricas. R0 documental verificado; nenhum novo teste comportamental executado.
+- **Próxima ação única:** REG04-R1, conferir persistência integral das instruções v3.7 na interface, sem editar; depois R2–R8. P4 revisão específica pendente. G01/G12 não concluídos, piloto H1–H7 pendente; M-B local suspensa. Não retomar CORVO DEVS por mera publicação.
+
+
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: preparar correções textuais candidatas da REG-04 na frente G01/G12, sem publicação. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
+**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: executar REG04-R1 da frente G01/G12 conforme checkpoint prioritário acima; correções textuais publicadas e registradas, regressões pendentes. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.8 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
