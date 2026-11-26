@@ -14,7 +14,7 @@
 
 **[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: executar REG04-R2 da frente G01/G12 conforme checkpoint prioritário acima; R1 aprovado documentalmente, demais regressões pendentes. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
 
-- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.8 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
+- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.9 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
 - **[Encaminhamento Chat 4 — M-B v1.0](atividades/CORVO-DEVS/ENCAMINHAMENTO-CHAT4-M-B-v1.0.md).** Preparado, commit `2b9170006d5d519a73f15295f4e325f2fba040a7`; inspeção somente leitura, sem implantação ou testes operacionais; G01/G12 prioritários.
 
