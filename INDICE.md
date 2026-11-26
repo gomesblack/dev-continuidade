@@ -1,11 +1,17 @@
 # Índice de continuidade — DEVS
 
-## PRIORIDADE VIGENTE — G01/G12 P4 MINUTAS PREPARADAS (26/11/2026)
+## PRIORIDADE VIGENTE — G01/G12 P4 PARECER FAVORÁVEL / AUTORIZAÇÃO PENDENTE (26/11/2026)
+
+- [Parecer P4 e quatro minutas](testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md), entrega `eb2deceef43cf4ad4285bd2a819bb701ef6a8b2e` conferida; aprovação técnica da coordenação, não aplicação. Comparações 7/7 H, 12/12 G, G02 preservado e 13/13 substituições simuladas reversíveis.
+- [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica do responsável para aplicação documental P4 e posterior verificação P4-D1–D5. Não repetir R0–R7/G02. Protocolo v1.1 segue vigente nesta rodada; contrato v1.1 aprovado documentalmente, não homologado; plano v1.0 preservado. Adendo de continuidade, não aplicação do patch normativo P4.
+- [CORVO DEVS](atividades/CORVO-DEVS/ESTADO.md): M-B suspensa; G01/G12 abertos, H1–H7 pendentes, ressalvas visuais preservadas, sem implantação/migração.
+
+## HISTÓRICO — G01/G12 P4 MINUTAS PREPARADAS (26/11/2026)
 
 - [Parecer P4](testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md): [protocolo v1.2](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2-CANDIDATA.md), [contrato v1.1.1](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1-CANDIDATA.md), [plano v1.1](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1-CANDIDATA.md) e [reconciliação do índice](propostas/INDICE-RECONCILIACAO-P4-v0.1-CANDIDATA.md) — propostas CANDIDATAS, NÃO APLICADAS. Protocolo v1.1 segue vigente; contrato v1.1 CANDIDATA aprovado documentalmente, não homologado; plano v1.0 preservado. Adendo de continuidade, não aplicação de substituições do índice.
 - R8 núcleo aprovado pelo Chat 1 com ressalvas, R0–R7/G02 preservados, R3–R5/R7 ressalvas visuais individuais; P4 pendente de autorização e aplicação; H1–H7 pendentes. G01/G12 prioritários e abertos; M-B suspensa. Próxima ação única: Chat 1 avaliar minutas e obter decisão específica do responsável. Histórico anterior abaixo não constitui próxima ação vigente.
 
-## PRIORIDADE VIGENTE — G01/G12 PARECER CHAT 1 R6–R8 / P4 (26/11/2026)
+## HISTÓRICO — G01/G12 PARECER CHAT 1 R6–R8 / P4 (26/11/2026)
 
 - [Entrega R6–R8](testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md), commit `afe3a0f82dfd54eeac6444a73d068dbf52fe0b30` conferido. R6 aprovado, R7 conteúdo aprovado (ressalva visual), R8 núcleo contratual aprovado com ressalvas P4. Nove cenários documentados, não homologação integral.
 - [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação revisão específica P4, candidatos versionados do protocolo, esclarecimento contrato §5 e referências vigentes plano/índice, com impacto e regressão direcionada; sem aplicar/publicar. R0–R7 preservados, ressalvas R3–R5/R7 e H1–H7 pendentes.

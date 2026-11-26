@@ -1,5 +1,9 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — P4 PARECER FAVORÁVEL (26/11/2026)
+
+Entrega eb2deceef43cf4ad4285bd2a819bb701ef6a8b2e conferida. Quatro minutas tecnicamente aprovadas para aplicação documental controlada, autorização específica do responsável ainda pendente. Comparações independentes 7/7 H, 12/12 G, G02 intacto e 13/13 substituições simuladas reversíveis. Ver checkpoint DEVS NEXO para condições de promoção e P4-D1–D5. Nenhuma aplicação P4, piloto, alteração de plugin ou operação Ubuntu nesta rodada. Preservados R0–R7/G02, ressalvas visuais R3–R5/R7, R8 com ressalvas P4, H1–H7 pendentes, G01/G12 prioritários e abertos. M-B local suspensa; D01, D05–D07 e B1–B5 preservados. Próxima ação: autorização específica para aplicação documental P4. Baseline blob f278a9b1b5b974babc9f4986ba787340e417325e.
+
 ## ADENDO DE COORDENAÇÃO — P4 MINUTAS PREPARADAS (26/11/2026)
 
 [Parecer P4](../../testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md) com protocolo v1.2, contrato v1.1.1, plano v1.1 e patch índice candidatos, não aplicados. R8 núcleo aprovado; R0–R7/G02 preservados, ressalvas visuais R3–R5/R7 mantidas. P4 pendente de decisão específica, H1–H7 pendentes, G01/G12 prioritários e abertos, M-B suspensa. D01, D05–D07 e B1–B5 preservados. Próxima ação da coordenação: avaliar minutas e obter autorização específica de aplicação documental do responsável. Nenhuma alteração de arquitetura, Ubuntu/plugins ou permissão. Baseline blob 6e19d5e2145a1cbf6beaac893f83ad0dc2fbd60a.
