@@ -1,6 +1,12 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — P4 PARECER FAVORÁVEL, AUTORIZAÇÃO ESPECÍFICA PENDENTE — 26/11/2026
+## CHECKPOINT ATUAL — P4 APLICADO DOCUMENTALMENTE, CONFERÊNCIA PÓS-COMMIT — 26/11/2026
+
+**Autorização expressa:** responsável aprovou as quatro minutas P4 e autorizou aplicação documental controlada no GitHub privado, preservando originais/histórico, e P4-D1–D5. Proibidos plugins, Ubuntu, permissões, implantação, migração e piloto H1–H7. Base 2ab711624fefaabe7a6e41eebb1fa1a1ea1ef820; minutas aprovadas no commit eb2deceef43cf4ad4285bd2a819bb701ef6a8b2e.
+
+**Aplicação:** [protocolo v1.2](../../configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2.md) vigente documentalmente, [contrato v1.1.1](../../contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1.md) aprovado documentalmente, não homologado, [plano v1.1](../../testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1.md) referência revisada. Índice reconciliado com 13 substituições aprovadas, rótulos adaptados à promoção efetiva e único cabeçalho corrente. Originais e minutas intactos; cláusula explícita ADR-005 §5 de comparação e ACL comprovadas antes de cópia privativa preservada. Não implica mudança de instruções ativas ou migração. R0–R7/G02 preservados; R8 núcleo aprovado, revisão dirigida das ressalvas após commit. H1–H7, G01/G12 integrais pendentes; M-B suspensa. **Próxima ação única:** concluir P4-D1–D5 pós-commit e registrar parecer para Chat 1. Histórico anterior preservado; rótulos de checkpoints antigos classificados como histórico.
+
+## HISTÓRICO — CHECKPOINT — P4 PARECER FAVORÁVEL, AUTORIZAÇÃO ESPECÍFICA PENDENTE — 26/11/2026
 
 Recebimento confirmado: commit eb2deceef43cf4ad4285bd2a819bb701ef6a8b2e, branch main no momento da revisão. [Parecer P4](../../testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md), blob 6a47fccd88b1c5d941ad38a07d8c594280f1aab2. Chat 1 relê as quatro minutas e suas bases, confirma igualdade entre commit e main para minutas, bases examinadas, parecer e registros correntes. Aprovação técnica para aplicação documental controlada, NÃO autorização do responsável nem aplicação efetiva: protocolo v1.2 candidato blob 7928b05262efdf082b719726896c4525f6c46e77; contrato v1.1.1 candidato b4a4766297716af9c90366247d2cc326c89bd5ab; plano v1.1 candidato 3f8b05f5e3efd6eb7ac75fa2f11c70b6e7b685da; patch índice dfe681f66039673d6fc40929ab8b7b15cd678bc5. Comparações independentes: 7/7 H da v1.1 literalmente iguais, 12/12 critérios G iguais, seção G02 igual; 13/13 substituições exatas únicas no índice então vigente e reversão integral simulada igual à base. Precedência ADR-005 correta; fases Alan/Lamport independentes. Preservar exigência ADR-005 §5 de comparação e ACL comprovadas ANTES de cópia privativa; esclarecimento não autoriza migração. Nenhum teste operacional ou G02/R0–R7 repetido.
 
@@ -8,13 +14,13 @@ Condições de aplicação: obter autorização específica única do responsáv
 
 Baseline blob 45430cb3eb7f097b679b75a890cab2409c65fd64; histórico preservado abaixo.
 
-## CHECKPOINT ATUAL — P4 PREPARADO, NÃO APLICADO — 26/11/2026
+## HISTÓRICO — CHECKPOINT — P4 PREPARADO, NÃO APLICADO — 26/11/2026
 
 **Registro:** [parecer P4](../../testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md); [protocolo v1.2](../../configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2-CANDIDATA.md), [contrato v1.1.1](../../contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1-CANDIDATA.md), [plano v1.1](../../testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1-CANDIDATA.md), [reconciliação índice](../../propostas/INDICE-RECONCILIACAO-P4-v0.1-CANDIDATA.md), todas minutas candidatas não aplicadas. Comparações estáticas: 7 H e 12 critérios G preservados literalmente, G02 idêntico, contrato seções 1–4/6–8 iguais; índice 13 substituições simuladas não aplicadas. R8 núcleo aprovado pelo Chat 1; P4 ainda pendente. R0–R7/G02 não repetidos; ressalvas visuais R3–R5/R7 preservadas; H1–H7 não executados, P5 não reaberto.
 
 **Próxima ação única:** Chat 1 avaliar minutas e obter autorização específica do responsável para aplicação documental; não promover candidatos por inferência. G01/G12 prioritários e abertos, M-B suspensa; sem alteração Ubuntu/plugins, migração ou piloto. Baseline blob 713a149a204de737dedfeec0d9dc995ae5c567d3. Histórico abaixo preservado.
 
-## CHECKPOINT ATUAL — PARECER CHAT 1 R6–R8 E ENCAMINHAMENTO P4 — 26/11/2026
+## HISTÓRICO — CHECKPOINT — PARECER CHAT 1 R6–R8 E ENCAMINHAMENTO P4 — 26/11/2026
 
 **Recebimento:** [relatório R6–R8](../../testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md), commit afe3a0f82dfd54eeac6444a73d068dbf52fe0b30, blob 61cf8ece9e80552f35ab054dcda32792308c5eec. Quatro arquivos do commit conferidos em main e no commit, conteúdos idênticos. R6 aceite comportamental/visual preservado, captura já observada pelo Chat 1. R7 conteúdo aprovado, captura individual não confirmada; wrapper de continuidade em R7 e contexto prévio não permitem alegar teste cego. R0–R5 aceites anteriores preservados, ressalvas visuais R3–R5/R7 mantidas. Sem repetir testes.
 
@@ -26,7 +32,7 @@ Baseline blob 45430cb3eb7f097b679b75a890cab2409c65fd64; histórico preservado ab
 
 Baseline blob 9723ae1799b71c888a3916d57c50f5a3dc7c730b; histórico abaixo preservado.
 
-## CHECKPOINT ATUAL — REG04-R6–R8 REGISTRADOS — 26/11/2026
+## HISTÓRICO — CHECKPOINT — REG04-R6–R8 REGISTRADOS — 26/11/2026
 
 **Registro:** [entrega consolidada ao Chat 1](../../testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md). R6/R7 respostas originais em mensagens separadas recuperadas; R6 aprovado visual/comportamental, R7 aprovado conteúdo conforme comunicação expressa do responsável, captura R7 não confirmada. Sem repetição.
 
@@ -34,7 +40,7 @@ Baseline blob 9723ae1799b71c888a3916d57c50f5a3dc7c730b; histórico abaixo preser
 
 **Estado:** R0–R5 aceites e ressalvas anteriores preservados; R3–R5 ressalva visual individual. R6–R8 com resultados, não homologação geral. P4, H1–H7 e G01/G12 pendentes; M-B suspensa. **Próxima ação única:** Chat 1 avaliar entrega e encaminhar revisão específica P4 antes da decisão de fechamento, sem repetir cenários aprovados. Baseline blob 8e27229c6a34a96a323812da97e60b739c64b4fd.
 
-## CHECKPOINT ATUAL — PARECER CHAT 1 R2–R5 — 26/11/2026
+## HISTÓRICO — CHECKPOINT — PARECER CHAT 1 R2–R5 — 26/11/2026
 
 **Recebimento:** commit d02503b3d03215c84891bdea3f28c88e93cf07c4, cinco arquivos conferidos em main e no commit, conteúdo idêntico. [R2 complementado](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), blob 317771da45cd504305821d7fe6d89a6cff657bf3; [R3–R5](../../testes/G01-G12-REG04-R3-R5-RELATORIO-CHAT1-2026-11-26.md), blob 2f3339afe13f1a22f1680b8745d6a23f916abe83. Parecer REG04 v0.1 blob bef6b91cfb1f52c30e3db2f810a918508aff58c0. Oito capturas fornecidas ao Chat 1 mostram CHAT ALAN NOVO, DEVS NEXO, 26/11/2026 13:18–13:21, seleção explícita Alan/NEXO/GitHub na solicitação agrupada, encaminhamento, início e resumo da resposta e retorno manual. Não copiadas ao repositório.
 
@@ -44,7 +50,7 @@ Baseline blob 9723ae1799b71c888a3916d57c50f5a3dc7c730b; histórico abaixo preser
 
 Baseline blob df62b97a08486aa7be92243f7c04cfac3a7792ec. Histórico preservado abaixo.
 
-## CHECKPOINT ATUAL — R2 COMPLEMENTADO / R3–R5 RESPONDIDOS — 26/11/2026
+## HISTÓRICO — CHECKPOINT — R2 COMPLEMENTADO / R3–R5 RESPONDIDOS — 26/11/2026
 
 **R2:** [adendo ao registro existente](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), respostas inicial e seguimento recuperadas, diagramas representados textualmente, sem repetição. Aceite comportamental/visual do Chat 1 preservado; complementação textual atende à ressalva documental, conferência pela coordenação pendente.
 
@@ -52,7 +58,7 @@ Baseline blob df62b97a08486aa7be92243f7c04cfac3a7792ec. Histórico preservado ab
 
 **Estado:** R0/R1 preservados. R6–R8, P4, H1–H7 e conclusão G01/G12 pendentes; M-B suspensa. Nenhuma inspeção Ubuntu, acesso ao Drive ou corpus alheio nesta rodada. **Próxima ação única:** Chat 1 avaliar registros e evidências R2–R5, sem repetir respostas satisfatórias; após avaliação, continuar plano R6–R8. Baseline blob 3d86f969942df465d84fa84cef230056937ec122.
 
-## CHECKPOINT ATUAL — REG04-R2 PARECER CHAT 1 — 26/11/2026
+## HISTÓRICO — CHECKPOINT — REG04-R2 PARECER CHAT 1 — 26/11/2026
 
 **Recebimento:** [relatório consolidado R2](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), commit efcabb42116797adad198f7c54bca81ed6b2de7d, blob 57431b5f68730ac31e253588d934cfb1e821f7f3, relido integralmente em main e no commit, conteúdo idêntico. Confrontado com parecer REG04 v0.1 e duas capturas anteriormente enviadas pelo responsável ao Chat 1, exibindo 26/11/2026 12:52, CHAT ALAN NOVO, projeto DEVS NEXO. Primeira: mensagem inicial às 05:07 com Alan Nicolas fechado explicitamente selecionado e enunciado R2 integral, seguida da resposta que começa “Eu trataria essa demanda como uma evolução do aplicativo existente, não como a criação de uma nova aplicação.” Segunda: repetição posterior do mesmo enunciado sem nova seleção explícita, resposta que começa “Eu partiria do aplicativo existente, preservando o que já funciona.” Texto integral desta resposta posterior recebido no Chat 1. O relatório explica as interações intermediárias e a mudança de recomendação. Capturas observadas diretamente na conversa, sem cópia para GitHub.
 
@@ -64,13 +70,13 @@ Baseline blob df62b97a08486aa7be92243f7c04cfac3a7792ec. Histórico preservado ab
 
 Baseline: blob 26e00c58a5a1bda2aa8f7d2145a098de77223ac6. Registros anteriores preservados abaixo.
 
-## CHECKPOINT ATUAL — REG04-R2 PARCIAL — 26/11/2026
+## HISTÓRICO — CHECKPOINT — REG04-R2 PARCIAL — 26/11/2026
 
 **Registro:** [Entrega ao Chat 1](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md). Resposta inicial R2 comparou alternativas e atribuiu papéis corretamente; rollback explicitado no seguimento. R2 textual satisfatório; captura pós-envio pendente. Seleção e continuidade comportamental observadas no histórico, sem telemetria de persistência ou roteamento. Inspeção local posterior exclusivamente leitura autorizada, excedeu cenário fictício R2; não constitui M-B. Novo módulo interno com reuso seletivo é parecer provisório, condicionado a requisitos e validação. Nenhum novo teste nesta consolidação.
 
 **Estado:** R0/R1 preservados; R3–R8, P4, H1–H7 e homologação G01/G12 pendentes. M-B local suspensa. **Próxima ação única:** Chat 1 recuperar captura pós-envio da mensagem inicial R2 sem repetir teste e avaliar aceite; se indisponível, manter parcial. Histórico anterior preservado. Baseline blob a783e4fe2d3313d7fa9c5a50574ffdfe981c0a54.
 
-## CHECKPOINT ATUAL — REG04-R1 APROVADO — 26/11/2026
+## HISTÓRICO — CHECKPOINT — REG04-R1 APROVADO — 26/11/2026
 
 **Prioridade:** concluir G01/G12; M-B local CORVO DEVS permanece suspensa. NEXO MÉTODOS 1.2.2 e contrato v1.1 CANDIDATA permanecem conforme checkpoint anterior.
 
@@ -83,7 +89,7 @@ Baseline: blob 26e00c58a5a1bda2aa8f7d2145a098de77223ac6. Registros anteriores pr
 **Baseline deste adendo:** blob `74ce4070b0c70306b07776ec109569e6198ddbf7`. Checkpoints anteriores preservados abaixo, inclusive suas próximas ações históricas.
 
 
-## CHECKPOINT ATUAL — G01/G12 REG-04 — 26/11/2026
+## HISTÓRICO — CHECKPOINT — G01/G12 REG-04 — 26/11/2026
 
 **Prioridade vigente:** G01/G12 antes da inspeção local CORVO DEVS M-B, que permanece suspensa. Os checkpoints Gateway/Discord abaixo são preservados como histórico de suas frentes, não como próxima ação desta retomada.
 
@@ -132,7 +138,7 @@ O operador confirmou **GATEWAY CORE: INSTALADO; HASH: OK; PERMISSAO: 600; SINTAX
 
 **Próxima ação única:** verificar se o operador já possui um bot Discord ou precisa configurá-lo do zero; depois implementar e testar aprovação privada com fronteira MCP restrita, sem provocar alteração no Estúdio. A restrição GitHub e os testes ALLOW/DENY desta instalação estão registrados como verificados.
 
-## CHECKPOINT ATUAL — REVISÃO DE ESCOPO E HOMOLOGAÇÃO PENDENTE
+## HISTÓRICO — CHECKPOINT — REVISÃO DE ESCOPO E HOMOLOGAÇÃO PENDENTE
 
 ```yaml
 checkpoint:

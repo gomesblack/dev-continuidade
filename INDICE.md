@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## PRIORIDADE VIGENTE — G01/G12 P4 PARECER FAVORÁVEL / AUTORIZAÇÃO PENDENTE (26/11/2026)
+## PRIORIDADE VIGENTE — G01/G12 P4 APLICADO DOCUMENTALMENTE (26/11/2026)
+
+- Autorização expressa do responsável em 26/11/2026: quatro minutas P4 aprovadas e aplicação documental no repositório privado, verificações P4-D1–D5 autorizadas. Sem autorização Ubuntu, plugins, permissões, implantação, migração ou piloto H1–H7.
+- [Protocolo v1.2 vigente](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2.md); [contrato v1.1.1 aprovado documentalmente](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1.md), NÃO homologado; [plano v1.1 referência documental](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1.md); 13 substituições do índice aplicadas com rótulos atualizados; [parecer aprovado](testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md) e [minuta do índice](propostas/INDICE-RECONCILIACAO-P4-v0.1-CANDIDATA.md) preservados.
+- P4 aplicado, conferência pós-commit no [checkpoint atual](atividades/DEVS-NEXO/ESTADO.md). G01/G12 prioritários e abertos; R0–R7/G02 preservados, ressalvas R3–R5/R7 mantidas; H1–H7 pendentes, M-B suspensa. Próxima ação única: concluir conferência documental P4-D1–D5 e registrar parecer para Chat 1. Seções históricas abaixo não definem ações correntes.
+
+## HISTÓRICO — G01/G12 P4 PARECER FAVORÁVEL / AUTORIZAÇÃO PENDENTE (26/11/2026)
 
 - [Parecer P4 e quatro minutas](testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md), entrega `eb2deceef43cf4ad4285bd2a819bb701ef6a8b2e` conferida; aprovação técnica da coordenação, não aplicação. Comparações 7/7 H, 12/12 G, G02 preservado e 13/13 substituições simuladas reversíveis.
 - [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica do responsável para aplicação documental P4 e posterior verificação P4-D1–D5. Não repetir R0–R7/G02. Protocolo v1.1 segue vigente nesta rodada; contrato v1.1 aprovado documentalmente, não homologado; plano v1.0 preservado. Adendo de continuidade, não aplicação do patch normativo P4.
@@ -57,7 +63,7 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: seguir o checkpoint G01/G12 acima; parecer R2 com lacuna documental, R3–R8 pendentes. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
+**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: seguir o checkpoint G01/G12 acima; R0–R8 documentados; ressalvas R3–R5/R7 e decisão G01/G12 pendentes; P4 aplicado documentalmente, verificação no checkpoint. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
@@ -121,9 +127,9 @@ O Corvo Guardião foi instalado e validado no Discord (DM, slash, Aprovar/Negar,
 
 ## PRIORIDADE ATUAL — REVISÃO DE ESCOPO E HOMOLOGAÇÃO
 
-- **ADR-005 registra a mudança expressa de finalidade:** DEVS desenvolve aplicações, GPT ESTÚDIO produz animes. Instruções v3.7 mostradas na interface e aprovadas em primeiro cenário de regressão; persistência integral e homologação completa ainda pendentes; nenhuma migração ou alteração produtiva concluída. ADR-004 é histórico do escopo original e a homologação G01–G12 ainda demanda revisão.
+- **ADR-005 registra a mudança expressa de finalidade e prevalece na atribuição técnica:** DEVS desenvolve aplicações, GPT ESTÚDIO produz animes. R1 comprovou a persistência integral da v3.7 documentalmente; R0–R8 documentados, ressalvas de evidência pendentes; P4 aplicado documentalmente, verificação no checkpoint. ADR-004 permanece histórica e fonte de salvaguardas compatíveis. Nenhuma migração ou implantação concluída.
 - **Ler PRIMEIRO:** o `CHECKPOINT ATUAL` no topo de [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md). Abaixo do checkpoint, o texto é histórico.
-- **Contrato pronto, piloto manual autorizado em 2026-11-21 e ainda não executado/validado:** [handoff manual DEVS ↔ Estúdio](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md); sem integração, MCP, COR-MAIL ou acesso direto ao Estúdio.
+- **Histórico v1.0:** piloto manual autorizado em 21/11/2026, não executado/validado; [contrato v1.0](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md). [v1.1 CANDIDATA](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1-CANDIDATA.md) histórica; [v1.1.1](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1.md) aprovada e aplicada documentalmente, não homologada, sem autorização de piloto inferida.
 - **Teste G02 executado conforme relatório apresentado:** retomada documental APROVADA NO CENÁRIO, com arquivos relidos; **aceite formal concedido em 2026-11-21; G02 homologado somente no cenário documental**. Ver [registro G02](testes/G02-RETOMADA-2026-11-21.md).
 
 **Regra atual de aceite:** testes dentro do escopo O1–O9 que atendam aos critérios já definidos com evidência suficiente podem ser homologados sem consulta repetida; resultados parciais, ausência de prova, alterações de escopo e ações sensíveis exigem tratamento próprio. Detalhes no plano G01–G12 e CHECKPOINT ATUAL.
@@ -134,19 +140,19 @@ O Corvo Guardião foi instalado e validado no Discord (DM, slash, Aprovar/Negar,
 
 - [G01/G12-REG-03 — seleção visual e resposta](testes/G01-G12-V37-REG-03-ALAN-SELECAO-E-RESPOSTA-2026-11-21.md) — segunda captura após envio comprova mensagem com Alan selecionado e resposta correta na mesma conversa DEVS NEXO; cenário aprovado, roteamento interno NEXO não comprovado; próxima etapa revisão documental de conflitos legados.
 
-- [G01/G12-REG-04 — auditoria de conflitos NEXO/contrato](testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md) — divergências reais de atribuição entre skills ARQUITETURA/TRANSFERÊNCIA, contrato v1.0 e ADR-005; diagnóstico confirmado, correções ainda não aplicadas.
+- [G01/G12-REG-04 — auditoria de conflitos NEXO/contrato](testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md) — divergências reais de atribuição entre skills ARQUITETURA/TRANSFERÊNCIA, contrato v1.0 e ADR-005; diagnóstico confirmado, registro histórico do diagnóstico; correções documentais posteriores e R0–R8 no checkpoint atual.
 
 ## Atividades
 
 | Atividade | Registro principal | Estado |
 |---|---|---|
-| Finalização e revisão de escopo DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | ADR-005 muda finalidade; v3.7 visível na interface e primeiro teste G01/G12 aprovado no cenário; G02 homologado documentalmente; G03/G04 parciais; G01/G12 integrais pendentes |
+| Finalização e revisão de escopo DEVS NEXO | [ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) | ADR-005 prevalece; R1 persistência documental, R0–R8 documentados; G02 documental preservado, G03/G04 parciais, P4 aplicado documentalmente; G01/G12 integrais pendentes. |
 
 ## Configuração proposta do projeto DEVS
 
 - [Instruções DEVS v3.6 — baseline histórica/atualmente aplicada](configuracao/INSTRUCOES-PROJETO-DEVS-v3.6-PROPOSTA.txt) — 7.669 caracteres / 7.954 bytes; reconhecida nos testes anteriores.
-- [Instruções DEVS v3.7 — texto candidato, inserção visível na interface](configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt) — incorpora nova divisão DEVS/ESTÚDIO; captura mostra a versão no projeto e o primeiro cenário de regressão foi aprovado, mas integridade total e regressão completa permanecem pendentes.
-- [Plugin privado NEXO MÉTODOS v1.2.1](https://chatgpt.com/plugins/plugins_6b01289ba6888191b5bdea4b68b4f9bc) — ID interno `devs-nexo`, oito skills presentes. Teste de aplicação da skill NEXO VERIFICAÇÃO observado; bateria completa pendente.
+- [Instruções DEVS v3.7 — texto candidato, persistência documental conferida](configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt) — R1 aprovado documentalmente; R0–R8 documentados, ressalvas de evidência pendentes; P4 aplicado documentalmente, verificação no checkpoint; sem prova de runtime/ACL.
+- [Plugin privado NEXO MÉTODOS v1.2.2](https://chatgpt.com/plugins/plugins_6b01289ba6888191b5bdea4b68b4f9bc) — mesmo plugin, oito skills, release publicada e R0 documental verificado. 1.2.1 histórica; roteamento automático e G03 integral pendentes.
 - [Mapa atual de isolamento de personas](configuracao/MAPA-ISOLAMENTO-PERSONAS-v1.2.md) — substitui classificação geral dos PDFs.
 - **Piloto de vinculação Alan, somente dados fictícios (21/11/2026):** [Mapa de vinculação v0.1](configuracao/VINCULACAO-ALAN-PILOTO-v0.1.md) e [fixture de leitura](testes/isolamento/ALAN-DOCUMENTO-FICTICIO-v0.1.md) foram gravados e relidos; consulta no DEVS, ACL por persona e RAG criptografado ainda PENDENTES. Nenhuma alteração no Estúdio ou em plugins.
 - **PILOTO-02B (novo repositório privado):** o responsável criou `gomesblack/alan-estudio-isolado`, o conector teve acesso confirmado e a fixture fictícia `testes/ALAN-FIXTURE-READ-01.md` foi gravada e relida, commit `226b703bf5025c46f750bf4f4859fa4b55450704`. [Vinculação atualizada v0.2](configuracao/VINCULACAO-ALAN-PILOTO-v0.2.md). **PENDENTE:** leitura no DEVS com Alan selecionado e teste de acesso técnico negado com identidades separadas; nenhuma migração do Estúdio.
@@ -180,12 +186,12 @@ O Corvo Guardião foi instalado e validado no Discord (DM, slash, Aprovar/Negar,
 
 ## Decisões
 
-- [ADR-005 — desenvolvimento técnico no DEVS, produção de animes no ESTÚDIO e migração controlada Alan → Lamport](decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md) — decisão expressa documentada; implementação pendente.
+- [ADR-005 — desenvolvimento técnico no DEVS, produção de animes no ESTÚDIO e fases documentais independentes: Alan primeiro, Lamport depois](decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md) — decisão expressa prevalente na atribuição técnica; nenhuma migração autorizada por inferência.
 
 - [ADR-001 — Separação DEVS / Estúdio](decisoes/ADR-001-SEPARACAO-DEVS-ESTUDIO.md)
 - [ADR-002 — Especialistas do Estúdio e criação futura dos especialistas próprios do DEVS](decisoes/ADR-002-ESCOPO-E-CRIACAO-DE-ESPECIALISTAS-DEVS.md)
 - [ADR-003 — Criatividade, fidelidade, homologação e ciclo de entrega](decisoes/ADR-003-CRIATIVIDADE-HOMOLOGACAO-E-CICLO-DE-ENTREGA.md) — princípio transversal aceito; incorporação nas instruções permanece PENDENTE.
-- [ADR-004 — Escopo fechado de conclusão DEVS](decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md) — prioridade exclusiva aprovada pelo responsável.
+- [ADR-004 — Escopo fechado de conclusão DEVS](decisoes/ADR-004-ESCOPO-FECHADO-DEVS-CONCLUSAO.md) — prioridade exclusiva aprovada pelo responsável. Referência histórica e salvaguardas compatíveis; ADR-005 prevalece na atribuição técnica posterior.
 
 ## Proposta de organização incremental
 
@@ -193,13 +199,13 @@ O Corvo Guardião foi instalado e validado no Discord (DM, slash, Aprovar/Negar,
 
 ## Protocolo entre chats
 
-- [Protocolo de retomada DEVS NEXO v1.1 — VIGENTE](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md) — checkpoint primeiro, escopo fechado e prompt curto. Retomada documental aprovada no cenário G02; testes adicionais de identidade, isolamento e execução permanecem pendentes.
+- [Protocolo de retomada DEVS NEXO v1.2 — VIGENTE DOCUMENTALMENTE](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2.md) — checkpoint primeiro, escopo fechado e precedência ADR-005; G02 preservado. [v1.1 — HISTÓRICO](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.1.md); [minuta aprovada histórica](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2-CANDIDATA.md).
 - [Protocolo v1.0 — HISTÓRICO](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.0.md) — versão anterior preservada.
 
 ## Contrato e homologação
 
-- [Contrato DEVS ↔ Estúdio de solicitação, parecer e handoff v1.0](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md) — preparado, execução do piloto AUTORIZADA em 2026-11-21; testes H1–H7 e recepção por especialista PENDENTES.
-- [Plano de homologação G01–G12 v1.0](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md) — resultados e provas requeridas; bateria antiga de 48 cenários ainda precisa ser conferida em sua fonte.
+- [Contrato v1.0 — histórico](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.0.md) — piloto autorizado em 21/11/2026, pendente. [v1.1 — histórica](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1-CANDIDATA.md); [v1.1.1 — referência documental aprovada](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1.md), não homologada; [minuta histórica](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1-CANDIDATA.md). H1–H7 pendentes, sem autorização de piloto inferida.
+- [Plano de homologação G01–G12 v1.1 — referência documental](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1.md) — critérios preservados; bateria antiga de 48 cenários ainda precisa ser conferida em sua fonte. [v1.0 — histórico](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.0.md); [minuta histórica](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1-CANDIDATA.md).
 - [G03 — auditoria de oito skills, 21/11/2026](testes/G03-AUDITORIA-NEXO-METODOS-2026-11-21.md) — versão publicada 1.2.1 e leitura 8/8 comprovadas; cenários positivos/negativos comportamentais observados em 8/8, mas roteamento automático e homologação integral G03 PENDENTES.
 - [G03 ELO POS-01 — resposta, avaliação e captura](testes/G03-ELO-POS-01-RESPOSTA-2026-11-21.md) — captura recebida confirma seleção explícita de Alan Nicolas fechado na pergunta e resposta correspondente; execução interna e skill automática não verificadas.
 - [G03 ARQUITETURA — comparação original e evidências](testes/G03-ARQUITETURA-AVALIACAO-2026-11-21.md) — após a avaliação preliminar, resposta original e captura recebidas; positivo e negativo comportamentais aprovados no cenário, roteamento automático pendente.
@@ -213,7 +219,7 @@ O Corvo Guardião foi instalado e validado no Discord (DM, slash, Aprovar/Negar,
 ## Procedimento de retomada
 
 1. Confirmar conexão, visibilidade privada e permissões do repositório.
-2. Ler este índice, o CHECKPOINT ATUAL no topo do registro principal e ADR-004; expandir referências somente quando necessárias.
+2. Ler este índice, o CHECKPOINT ATUAL no topo do registro principal e ADR-005, prevalente na atribuição técnica. Consultar ADR-004 como histórico e fonte das salvaguardas compatíveis, sem restaurar atribuição antiga de O8; expandir referências somente quando necessárias.
 3. Comparar estado histórico com evidências atuais; não presumir que aplicação ou plugins permaneçam inalterados.
 4. Resumir objetivo, mudanças, evidências, riscos, pendências e apenas uma próxima ação.
 5. Antes de atualizar um arquivo, reler sua versão atual; preservar histórico e verificar o commit e a releitura depois da escrita.
