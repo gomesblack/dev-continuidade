@@ -1,5 +1,9 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — PARECER CHAT 1 R2–R5 (26/11/2026)
+
+Entrega commit d02503b3d03215c84891bdea3f28c88e93cf07c4, cinco arquivos conferidos em main e no commit. R2 aprovado no comportamento/seleção visual e complementação textual conferida; R3–R5 conteúdo aprovado pela coordenação com ressalva de evidência visual individual (capturas demonstram sessão agrupada, não cada resposta). Sem repetição de testes. Parecer no checkpoint DEVS NEXO. Próxima ação: R6/R7 em mensagens separadas sem indução, R8 documental conforme plano, recuperação de capturas existentes R3–R5 se disponíveis, consolidação e retorno. G01/G12 prioritários e abertos, P4/H1–H7 pendentes. D01 aprovada, D05/D06/D07 e B1–B5 preservados. M-B local suspensa; nenhuma autorização de implantação. Preservadas decisões do v1.10. Baseline blob 3c707f498c574f19ad40bbf0548c47db1bbc41a4.
+
 ## ADENDO DE COORDENAÇÃO — REG04-R2 COMPLEMENTADO / R3–R5 (26/11/2026)
 
 R2: [complementação textual](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), aceite visual/comportamental do Chat 1 preservado. [R3–R5](../../testes/G01-G12-REG04-R3-R5-RELATORIO-CHAT1-2026-11-26.md): conteúdo dos três cenários satisfatório por autoavaliação em sessão agrupada; evidência visual individual e aceite externo pendentes. Sem troca real nem teste operacional. G01/G12 prioritários; R6–R8, P4, H1–H7 pendentes; M-B suspensa. D01 e bloqueadores D05–D07 preservados; checkpoint v1.10 não alterado em suas decisões. Próxima ação de coordenação: avaliar documentação e evidências R2–R5 sem repetir testes satisfatórios. Baseline blob 0fdf29675429d1b366d6cb0634058188bc3f30f8.
