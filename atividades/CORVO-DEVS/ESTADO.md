@@ -1,5 +1,9 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — ACEITE P4 E PARECER G01/G12 (26/11/2026)
+
+Entrega 32f50578f1e9d660bb7e90f56229ff5ac4a2743c e aplicação 7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c conferidas. [Relatório P4](../../testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md) ratificado; P4 concluído documentalmente, D1–D5 aceitos, R8 ressalvas tratadas; 7 H, 12 G e G02 preservados. G01/G12 aprovados no escopo documental/comportamental avaliado; fechamento formal aguarda decisão explícita do responsável de limite de evidência visual individual R3–R5/R7, conforme plano v1.1. Não repetir testes aprovados. H1–H7 pendentes, demais portões não reclassificados; M-B segue suspensa por instrução atual e bloqueio de escopo, sem retomada automática após eventual fechamento G01/G12. D01 aprovada, D05–D07/B1–B5 preservados. Próxima ação: decisão expressa de limite de aceite G01/G12 na frente prioritária, conforme checkpoint DEVS NEXO. Nenhuma operação Ubuntu, alteração de plugin, ACL, implantação ou migração. Baseline blob 07f7ec8a3b7b8a0c7a233c0a3ac582e367d7243b.
+
 ## ADENDO DE COORDENAÇÃO — P4 CONCLUÍDO DOCUMENTALMENTE (26/11/2026)
 
 [Relatório P4-D1–D5](../../testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md), commit de aplicação 7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c, seis arquivos relidos no commit e main. Cinco verificações documentais aprovadas, 7 H/12 G e G02 preservados, 13 linhas reconciliadas, originais/minutas intactos. R8 ressalvas P4 tratadas; G01/G12 prioritários e abertos, ressalvas visuais R3–R5/R7 preservadas. H1–H7 não executados; M-B suspensa; D01 aprovada, D05–D07/B1–B5 bloqueadores preservados. Próxima ação: Chat 1 avaliar entrega P4 e decidir tratamento das ressalvas e aceite G01/G12; nenhuma retomada operacional ou implantação por inferência.

@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## PRIORIDADE VIGENTE — G01/G12 P4 CONCLUÍDO DOCUMENTALMENTE (26/11/2026)
+## PRIORIDADE VIGENTE — G01/G12 P4 ACEITO / DECISÃO DE LIMITE DE EVIDÊNCIA (26/11/2026)
+
+- [Relatório P4](testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md), entrega `32f50578f1e9d660bb7e90f56229ff5ac4a2743c` conferida. P4 concluído documentalmente, D1–D5 aceitos, R8 ressalvas tratadas. Protocolo v1.2 vigente documentalmente, contrato v1.1.1 aplicado documentalmente não homologado, plano v1.1 referência.
+- [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): G01/G12 aprovados no escopo documental e comportamental avaliado. Próxima ação única: obter decisão expressa de limite das ressalvas visuais R3–R5/R7 para fechamento formal delimitado, sem repetir testes. Não alegar homologação integral, runtime ou ACL. H1–H7 pendentes.
+- [CORVO DEVS](atividades/CORVO-DEVS/ESTADO.md): M-B suspensa, sem retomada por inferência; D01 e bloqueadores preservados. Nenhuma alteração operacional.
+
+## HISTÓRICO — G01/G12 P4 CONCLUÍDO DOCUMENTALMENTE (26/11/2026)
 
 - [Relatório de aplicação P4 e D1–D5](testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md): commit de aplicação `7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c` confirmado e relido; cinco verificações documentais aprovadas. [Protocolo v1.2 vigente](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2.md); [contrato v1.1.1 aprovado documentalmente](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1.md), NÃO homologado; [plano v1.1 referência documental](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1.md). 13/13 linhas do índice reconciliadas, originais/minutas preservados.
 - G01/G12 prioritários e abertos; R0–R7/G02 preservados, R8 ressalvas P4 tratadas documentalmente; ressalvas visuais R3–R5/R7 mantidas, H1–H7 pendentes, M-B suspensa. **Próxima ação única:** Chat 1 avaliar entrega P4 e decidir tratamento explícito das ressalvas de evidência e aceite G01/G12. Não repetir testes nem retomar M-B por inferência. Histórico abaixo não define ações correntes.
