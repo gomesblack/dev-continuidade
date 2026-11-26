@@ -1,6 +1,21 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — PARECER FINAL P4 / ACEITE DELIMITADO G01-G12 — 26/11/2026
+## CHECKPOINT ATUAL — G01/G12 FECHAMENTO FORMAL DELIMITADO — 26/11/2026
+
+**Aceite expresso do responsável, Chat 1, 26/11/2026:**
+> Aprovo o fechamento de G01/G12 no escopo documental e comportamental comprovado, aceitando as ressalvas visuais R3–R5 e R7 como limitações registradas, sem repetir os testes.
+>
+> Preservo os demais portões pendentes, H1–H7, os bloqueadores operacionais e a suspensão M-B. Este aceite não autoriza implantação ou migração.
+
+**Decisão:** revisão G01/G12 CONCLUÍDA no escopo documental e comportamental comprovado, por aceite expresso, conforme plano v1.1 e parecer Chat 1 no commit cde59c80d4a5fb12cf903eb23133cb3676e01400. G01: nova divisão DEVS engenharia / ESTÚDIO produção criativa, sem herança de acesso, aprovada nos cenários. G12: persistência documental v3.7, correções NEXO 1.2.2 e regressões avaliadas, referências coerentes. R0–R8 aceitos nos respectivos escopos: R0/R1 documentais, R2/R6 comportamentais e visuais, R3–R5 conteúdo em turno agrupado e R7 conteúdo com ressalvas de proveniência visual individual expressamente aceitas; R8 documental com ressalvas P4 resolvidas. Não equiparar aceite de limite a prova visual ausente, teste cego, ativação persistente, runtime, roteamento interno, ACL ou validação produtiva. P4 e P4-D1–D5 concluídos documentalmente, conforme [relatório de aplicação](../../testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md), commits 7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c e 32f50578f1e9d660bb7e90f56229ff5ac4a2743c. Nenhum teste reexecutado. Protocolo v1.2 vigente documentalmente, contrato v1.1.1 aprovado e aplicado documentalmente NÃO homologado operacionalmente, plano v1.1 referência; estados históricos desses documentos devem ser lidos à luz deste checkpoint posterior. Não alterar critérios ou versões normativas nesta rodada.
+
+**Limites e estado remanescente:** G02 homologado apenas no cenário documental; G03/G04 parciais; G05–G11 preservados nos estados já registrados no plano/checkpoints (G07 NÃO homologado); H1–H7 pendentes e não autorizados nesta rodada; P5 não reaberto. Não declarar homologação integral DEVS NEXO. D01 aprovada arquiteturalmente, D05–D07 bloqueantes e B1–B5 pendentes; demais decisões CORVO preservadas. M-B local continua suspensa por determinação expressa; fechamento G01/G12 não autoriza retomada, implantação, migração, alteração de plugin, configuração ativa, Ubuntu ou permissão. Sem acesso Drive/corpus privado. 
+
+**Próxima ação:** nenhuma pendência de encerramento da revisão G01/G12; não repetir testes nem solicitar novamente o aceite. Na próxima retomada do DEVS NEXO, consultar este checkpoint e deliberar a sequência dos portões remanescentes no escopo já aprovado, preservando a suspensão M-B até decisão expressa compatível com o bloqueio de escopo. Nenhuma nova frente iniciada nesta rodada.
+
+Baseline blob f4802420b2d0da2b034671f412d884b72d0fa8d8; histórico preservado abaixo.
+
+## HISTÓRICO — CHECKPOINT — PARECER FINAL P4 / ACEITE DELIMITADO G01-G12 — 26/11/2026
 
 **Recebimento e prova:** relatório [P4 aplicação](../../testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md), blob d73d40797cc1660250d843e6c8f32243b050736d; aplicação 7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c e entrega final 32f50578f1e9d660bb7e90f56229ff5ac4a2743c conferidas, esta última era head de main. Quatro registros finais relidos em main e commit, iguais. Três documentos finais relidos nos dois commits: protocolo v1.2 blob 96ccc303976b50da1b4ee631d280ddb3f5b88f8f, contrato v1.1.1 b41aaf35e26933c8d94e71db93a3da2f2adbd157, plano v1.1 1dc7e8cab12f65f9c7d27bc81a54aea63882b717. Comparações independentes: sete H da v1.1 iguais, doze critérios G da v1.0 iguais, seção G02 igual; 13 linhas antigas do índice ausentes, cinco substituições literais e oito adaptadas ao estado de aplicação conforme relatório (conferência dirigida, não nova auditoria integral de links). Único cabeçalho de prioridade. Diff acumulado desde 2ab711624fefaabe7a6e41eebb1fa1a1ea1ef820 limitado a sete arquivos (três documentos finais, três registros de continuidade, relatório), sem remoção de originais/minutas. P4-D1–D5 aprovados documentalmente pela frente; aceite da coordenação ratificado. R8 ressalvas de precedência e redação tratadas. Não há motivo para reabrir P4, R0–R7 ou G02.
 
