@@ -5,8 +5,8 @@
 [Entrega consolidada de regressão ao Chat 1](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md): R2 textual satisfatório, captura pós-envio pendente. Inspeção autorizada de leitura no chat R2 não constitui retomada M-B. Sem novos testes na consolidação. G01/G12 prioritários, R3–R8/P4/H1–H7 pendentes; D01 e D05–D07 preservados. Próxima ação de coordenação: recuperar evidência visual já existente do R2 sem repetir teste. Este adendo de continuidade não modifica a arquitetura ou os aceites do checkpoint v1.9; histórico e versão preservados. Baseline blob 166032dd5f6677f4acecd1aeba4158c8b6262503.
 
 ## CHECKPOINT ATUAL — 26/11/2026
-**Versão:** 1.9 — alinhamento com progresso G01/G12; M-B local permanece suspensa.
-**Versão imediatamente anterior:** 1.8, blob 0ee46662053dd2f65471b6ef2ab51d9d4f471b24, commit 70d30078747186e43b48564891e09f850e14dbd8.
+**Versão:** 1.10 — parecer R2 e evidência visual recuperada; M-B local suspensa.
+**Versão imediatamente anterior:** 1.9 com adendo R2, blob 1f5eebdc14677b92ed76a8fa36a95c0790b9b7d4, commit efcabb42116797adad198f7c54bca81ed6b2de7d.
 **Versão anterior:** 1.0, commit e1e389c628062d816b9167f7b1c50d8417eef4ea.
 **Estado:** PROPOSTA — NÃO HOMOLOGADA. M-B documental parcial; avanço local suspenso por prioridade G01/G12; implantação bloqueada.
 **Escopo:** decisões e metadados consultivos; não é cópia do corpus, das fontes privadas ou do código operacional.
@@ -123,9 +123,12 @@ D01 aprovada; D02/D03/D04/D08 propostas aceitas; D05/D06/D07 bloqueantes; B1–B
 ## 5.7 Atualização de dependência G01/G12 — 26/11/2026
 Recebimento repetido do mesmo relatório M-B parcial (commit 330ea432870b6c80d489bd23dd9de0b60bc2b195): aceite e decisão de suspensão já registrados em 5.6; não repetir inspeção documental. Na releitura de INDICE.md e do checkpoint mais recente DEVS-NEXO/ESTADO.md (blob a783e4fe2d3313d7fa9c5a50574ffdfe981c0a54), constatou-se progresso registrado pela frente responsável: NEXO MÉTODOS 1.2.2 publicado e R0 documental verificado, contrato v1.1 aprovado documentalmente e gravado, REG04-R1 aprovado no cenário documental (commit 2c0c7b99b0a775bf107ca8e857058d8dd77fadfc). Não repetir preparação/publicação nem R1. Próxima ação da frente prioritária: REG04-R2 em novo chat DEVS NEXO, conforme parecer de impacto/regressão v0.1 e checkpoint DEVS-NEXO mais recente. R3–R8, P4 e fechamento G01/G12 permanecem pendentes; sem prova de roteamento/ACL por publicação ou R1. Estado reportado pela frente, não nova validação independente de plugin ou teste neste Chat 1. M-B local segue suspensa; D01, D05–D07, B1–B5 e demais condições inalterados. Nenhuma operação Ubuntu.
 
+## 5.8 Recebimento consolidado R2 e recuperação da evidência visual — 26/11/2026
+Relatório [REG04-R2](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md) conferido, commit efcabb42116797adad198f7c54bca81ed6b2de7d, blob 57431b5f68730ac31e253588d934cfb1e821f7f3. Duas capturas existentes no Chat 1 mostram CHAT ALAN NOVO: seleção explícita no enunciado inicial e começo da resposta, repetição posterior sem nova seleção e outra resposta. Pendência visual resolvida; aceite comportamental e visual R2 com ressalva de fechamento documental (saída inicial e seguimento integral ainda não transcritos). Parecer completo no checkpoint DEVS NEXO, commit 082759e0773b65f60161d9dc5a8289b16014d8f0. Não repetir R2. R0/R1 preservados, R3–R8, P4, H1–H7 pendentes. Inspeção estática posterior relatada não constitui M-B, não autoriza execução, não prova rollback ou segurança. D01 aprovada, D05/D06/D07 e B1–B5 mantidos, M-B local suspensa, nenhuma alteração operacional.
+
 ## 6. PRÓXIMA AÇÃO ÚNICA
 **Fase vigente:** M-B documental parcial aceita; avanço local suspenso por prioridade G01/G12.
-**AÇÃO:** seguir a próxima ação do checkpoint mais recente [DEVS NEXO](../DEVS-NEXO/ESTADO.md): REG04-R2, novo chat DEVS NEXO, Alan Nicolas fechado explicitamente selecionado, enunciado original do parecer de impacto/regressão, resposta integral e captura pós-envio. Não repetir correções, publicação, R0 ou R1. Se a frente progredir, seguir seu checkpoint vigente, não este instantâneo.
+**AÇÃO:** seguir o checkpoint mais recente [DEVS NEXO](../DEVS-NEXO/ESTADO.md): CHAT ALAN NOVO completar registro R2 com textos já existentes, sem repetir pergunta ou captura, e prosseguir R3–R5 hipotéticos, conforme protocolo original; se saída inicial não recuperável, preservar lacuna documental R2. Não repetir correções, publicação, R0/R1. Seguir checkpoint vigente da frente prioritária.
 **LOCAL:** frente de homologação DEVS NEXO; GitHub privado gomesblack/dev-continuidade.
-**FINALIDADE:** concluir G01/G12 sem deslocar prioridade e sem reabrir trabalhos comprovados.
-**RETORNO:** evidência e veredito da frente prioritária. Somente após fechamento G01/G12 ou compatibilização expressa de agenda, retomar o Chat 4 para primeira leitura estática autorizada do driver. M-C a M-H continuam bloqueadas. Nenhuma ação automática entre chats.
+**FINALIDADE:** concluir G01/G12 sem deslocar prioridade nem refazer trabalhos comprovados.
+**RETORNO:** vereditos, evidências e commits da frente prioritária. Somente após fechamento G01/G12 ou compatibilização expressa de agenda, retomar Chat 4. M-C a M-H continuam bloqueadas. Nenhuma ação automática entre chats.
