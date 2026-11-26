@@ -1,11 +1,17 @@
 # Índice de continuidade — DEVS
 
-## PRIORIDADE VIGENTE — G01/G12 REG04-R2 PARCIAL (26/11/2026)
+## PRIORIDADE VIGENTE — G01/G12 REG04-R2 PARECER CHAT 1 (26/11/2026)
+
+- [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): R2 aprovado no escopo comportamental e seleção visual; captura inicial recuperada. Ressalva: fechamento documental exige saída integral inicial e seguimento já existentes no chat de origem. Commit `082759e0773b65f60161d9dc5a8289b16014d8f0`. [Relatório consolidado original](testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md) preservado.
+- Próxima ação: completar registro R2 sem repetir teste/captura, seguir R3–R5 hipotéticos com evidências separadas; R6–R8, P4, H1–H7 e G01/G12 pendentes. M-B local suspensa; inspeção estática relatada fora de R2 não equivale a M-B.
+- [Checkpoint CORVO v1.10](atividades/CORVO-DEVS/ESTADO.md), commit `8e746e7dd264d33eafbd66949ba406a6b8961e72`: preservados D01 e bloqueadores; sem autorização de implantação.
+
+## HISTÓRICO — G01/G12 REG04-R2 PARCIAL (26/11/2026)
 
 - [Entrega consolidada ao Chat 1 — R2](testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md): comportamento técnico satisfatório, rollback detalhado no seguimento; falta captura pós-envio da seleção e resposta. Inspeção local de leitura posterior autorizada, fora do exercício R2; não equivale a M-B. Sem novos testes na consolidação.
 - Próxima ação única: Chat 1 recuperar evidência visual existente do R2, sem repetir o teste; manter R3–R8, P4 e H1–H7 pendentes, G01/G12 abertos e M-B suspensa. Ver [checkpoint DEVS](atividades/DEVS-NEXO/ESTADO.md). Histórico anterior preservado abaixo.
 
-## PRIORIDADE VIGENTE — G01/G12 REG-04 (26/11/2026)
+## HISTÓRICO — G01/G12 REG-04 (26/11/2026)
 
 - **[Checkpoint G01/G12](atividades/DEVS-NEXO/ESTADO.md):** NEXO MÉTODOS 1.2.2 publicado no mesmo plugin privado, oito skills preservadas; correções ARQUITETURA/TRANSFERÊNCIA relidas e correspondem aos textos aprovados. Release anterior 1.2.1 preservada. Registro de continuidade: commit `b531c0d66956e1640941148d81ec30603a01a6af`, blob `74ce4070b0c70306b07776ec109569e6198ddbf7`, releitura confirmada no commit e em main.
 - **[Contrato DEVS–ESTÚDIO v1.1 CANDIDATA](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1-CANDIDATA.md):** aprovado documentalmente; cópia integral da minuta autorizada, commit `01d7a52fd9923e63ca12503ea6dfc537d4b21931`, blob `4c0d4f65b6af4015a584c390c81f1ddc3f543b13`; não homologado. v1.0 preservada como histórico.
@@ -17,9 +23,9 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: executar REG04-R2 da frente G01/G12 conforme checkpoint prioritário acima; R1 aprovado documentalmente, demais regressões pendentes. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
+**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. Próxima ação: seguir o checkpoint G01/G12 acima; parecer R2 com lacuna documental, R3–R8 pendentes. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
 
-- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.9 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
+- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
 - **[Encaminhamento Chat 4 — M-B v1.0](atividades/CORVO-DEVS/ENCAMINHAMENTO-CHAT4-M-B-v1.0.md).** Preparado, commit `2b9170006d5d519a73f15295f4e325f2fba040a7`; inspeção somente leitura, sem implantação ou testes operacionais; G01/G12 prioritários.
 
