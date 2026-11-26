@@ -1,10 +1,10 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
 ## CHECKPOINT ATUAL — 26/11/2026
-**Versão:** 1.7 — D01 aprovada; M-B autorizada com limites; encaminhamento Chat 4 preparado.
-**Versão imediatamente anterior:** 1.6, blob 97a44c7de561f3f00d6cfe1938445b94f805674c, commit 7b2e4b890e0bdb124ecf37eb6843ecd2a9840a04.
+**Versão:** 1.8 — M-B documental parcial recebida; avanço local suspenso para preservar G01/G12.
+**Versão imediatamente anterior:** 1.7 com adendo Chat 4, blob dc1ce119b09829695f32700d3a7219cabf6f3260, commit 098c8af6542d2cdfa47db42d9f63f3a97b40d369.
 **Versão anterior:** 1.0, commit e1e389c628062d816b9167f7b1c50d8417eef4ea.
-**Estado:** PROPOSTA — NÃO HOMOLOGADA. M-B autorizada, não iniciada; implantação bloqueada. G01/G12 prioritários.
+**Estado:** PROPOSTA — NÃO HOMOLOGADA. M-B documental parcial; avanço local suspenso por prioridade G01/G12; implantação bloqueada.
 **Escopo:** decisões e metadados consultivos; não é cópia do corpus, das fontes privadas ou do código operacional.
 **Autorização:** responsável solicitou expressamente gravar o parecer e a continuidade no GitHub após sua apresentação.
 
@@ -110,10 +110,15 @@ D01 APROVADA como decisão arquitetural funcional: Etapa 0 própria de avaliaç�
 M-A: conferência prioritária e aprovação D01 concluídas; outras decisões e lacunas preservadas. M-B exclusivamente inspeção não invasiva autorizada, execução ainda não iniciada. Estado DEVS-NEXO/ESTADO.md relido, blob 17ed511f25e9a23334179a2083e76a0454430cc7: G01/G12 não concluídos. Não deslocar prioridade; se conflito, registrar impedimento. M-C a M-H não autorizadas. 
 Encaminhamento integral preparado e gravado: [ENCAMINHAMENTO-CHAT4-M-B-v1.0.md](ENCAMINHAMENTO-CHAT4-M-B-v1.0.md), commit 2b9170006d5d519a73f15295f4e325f2fba040a7, blob 1cd28170bc37be5184ed27b5936eccc849fa5a89, conteúdo relido e idêntico. Não equivale a entrega recebida pelo Chat 4 ou execução. Nenhum acesso Ubuntu, teste ou alteração de serviço nesta rodada.
 
+## 5.6 Parecer Chat 1 — recebimento parcial M-B e decisão de prioridade — 26/11/2026
+Relatório [RELATORIO-CHAT4-M-B-v0.1-PARCIAL-2026-11-26.md](RELATORIO-CHAT4-M-B-v0.1-PARCIAL-2026-11-26.md) relido integralmente, blob ccda77c76de505ddd83cb1579672e9332094f700; commits 330ea432870b6c80d489bd23dd9de0b60bc2b195 (relatório) e 098c8af6542d2cdfa47db42d9f63f3a97b40d369 (adendo) conferidos. Aceite restrito à inspeção documental parcial. Não é M-B concluída, nem homologação. Única evidência contemporânea de plataforma: acesso documental GitHub desta conexão. Ubuntu/driver, Gateway/COR-MAIL, hardware/Ollama, conta/túnel e identidade/ACL não inspecionados operacionalmente; nenhum teste novo.
+Decisão de coordenação dentro da prioridade expressa pelo responsável: manter G01/G12 primeiro; suspender avanço local M-B até conclusão da revisão G01/G12 ou decisão expressa de compatibilização de agenda pelo responsável. A autorização não invasiva existente não é revogada; fica sem execução na trilha local enquanto a prioridade não for resolvida. Não exigir implantação do Guardião/COR-MAIL para concluir G01/G12, nem supor que G01/G12 homologados resolvam D05–D07. São portões distintos. O relatório parcial e a arquitetura permanecem preservados.
+Fundamento: [estado DEVS NEXO](../DEVS-NEXO/ESTADO.md), blob 17ed511f25e9a23334179a2083e76a0454430cc7, situação EM_VALIDACAO_NAO_CONCLUIDO; [ADR-005](../../decisoes/ADR-005-REATRIBUICAO-DEVS-ESTUDIO-E-MIGRACAO-CONTROLADA.md), blob 59ea435a038b8a0546b13488a0af7888f4fdd620; [REG-04](../../testes/G01-G12-REG-04-AUDITORIA-CONFLITOS-NEXO-HANDOFF-2026-11-21.md), blob a001b6b280ee3459fbcd545bb966c24a8171215b, diagnóstico documental validado e correções não aplicadas. C1/C2: atribuição legada em NEXO ARQUITETURA e TRANSFERÊNCIA; C3/C4: contrato handoff v1.0 e H5; C5: índice/atribuição antiga, preservar ADR-004 como histórico; C6: manifesto não é conflito obrigatório, não alterar por inferência. A próxima ação recomendada de REG-04 é preparar somente texto candidato dos ajustes das duas skills e contrato v1.1, com comparação de impacto e regressão; revisão do índice/protocolo ativo no escopo pertinente; preservar oito skills, v3.6, ADRs e contrato v1.0. Não publicar, editar plugin, alterar instruções ativas, permissões ou Ubuntu sem autorização específica. Conferir estado atual antes de preparar candidatos; não repetir diagnóstico validado. Retomar no contexto da frente DEVS-NEXO G01/G12, não deslocar Chat 4 para tarefa alheia.
+D01 aprovada; D02/D03/D04/D08 propostas aceitas; D05/D06/D07 bloqueantes; B1–B5 pendentes; 12 componentes, 26 AG, 11 critérios, 23 V e 90 IDs históricos preservados. M-C–M-H não autorizadas. Nenhuma alteração operacional. Este parecer atualiza a próxima ação, preserva adendo Chat 4 e histórico. Não altera estado principal DEVS-NEXO nem seus registros de teste.
+
 ## 6. PRÓXIMA AÇÃO ÚNICA
-**Fase vigente:** M-B autorizada, não iniciada; G01/G12 prioritários.
-**AÇÃO:** operador abrir Chat 4 no DEVS NEXO e encaminhar a instrução para consultar INDICE.md, ESTADO.md v1.7 ou posterior e ler integralmente [ENCAMINHAMENTO-CHAT4-M-B-v1.0.md](ENCAMINHAMENTO-CHAT4-M-B-v1.0.md). Chat 4 verifica prioridade e autorização antes da primeira inspeção.
-**LOCAL:** Chat 4 — DEVS NEXO, GitHub privado gomesblack/dev-continuidade.
-**FINALIDADE:** obter inventário verificável, riscos e lacunas do ambiente existente, exclusivamente leitura não invasiva.
-**RETORNO:** relatório M-B ao Chat 1, com link/versão/commit verificados, evidências, pendências, próxima ação. Se G01/G12 impedir avanço, informar bloqueio. Sem instalação, alterações, testes operacionais, treinamento ou homologação. M-C a M-H dependem de nova autorização.
-Fluxo Chat 1 → Chat 4 → Chat 1, encaminhamento manual. Não presumir comunicação automática.
+**Fase vigente:** M-B documental parcial aceita; avanço local suspenso por prioridade G01/G12.
+**AÇÃO:** retomar a revisão G01/G12 na frente DEVS NEXO, consultando o CHECKPOINT ATUAL de atividades/DEVS-NEXO/ESTADO.md, ADR-005 e REG-04; preparar proposta textual mínima de correção de NEXO ARQUITETURA, NEXO TRANSFERÊNCIA e contrato DEVS↔ESTÚDIO v1.1, com impacto/aceite/regressão, sem publicação ou alteração ativa.
+**LOCAL:** frente de homologação DEVS NEXO (chat responsável pela revisão G01/G12); GitHub privado gomesblack/dev-continuidade.
+**FINALIDADE:** eliminar conflitos de atribuição documentados antes de retomar inspeção local CORVO DEVS; preservar trabalho anterior.
+**RETORNO:** candidatos e evidências para revisão/autorização específica; após G01/G12 concluídos ou compatibilização expressa de agenda, retornar a este checkpoint e encaminhar Chat 4 para primeira leitura estática autorizada do driver. Não repetir relatório parcial. M-C a M-H continuam bloqueadas. Nenhuma ação automática entre chats.
