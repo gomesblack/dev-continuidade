@@ -2,9 +2,9 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. Fase M-A, consolidação documental; D05/D06/D07 bloqueiam implantação. Especificação 01 recebida e comparada; próxima ação: recuperar a Especificação 02 — Estados e Confirmação COR-MAIL no NotebookLM. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
+**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. Fase M-A, consolidação documental; D05/D06/D07 bloqueiam implantação. Especificações 01 e 02 recebidas e comparadas; próxima ação: recuperar a seção 10 do Documento Mestre v0.1 — critérios de homologação — no NotebookLM. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
 
-- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.3 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
+- **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.4 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
 ## RETOMADA PRIORITÁRIA — CORVO GUARDIÃO E COR-MAIL-01 (22/11/2026)
 
