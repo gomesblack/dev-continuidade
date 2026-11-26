@@ -1,5 +1,14 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — RETOMADA EXPRESSA M-B — 26/11/2026
+**Autorização do responsável (19h25, horário local):** "Autorizo a retomada da M-B no Chat 4, exclusivamente para inspeção não invasiva, preservando os demais portões e bloqueadores, sem repetir verificações já realizadas."
+
+**Decisão vigente:** suspensão M-B levantada exclusivamente para leitura não invasiva; G01/G12 formalmente concluídos no escopo documental/comportamental delimitado, conforme checkpoint DEVS-NEXO (blob 2846ce0c986996f8cad8f97195d16f4f7e). Preservados G02 documental, demais G, H1–H7 não autorizados, D01 arquitetural, D05–D07/B1–B5 e M-C–M-H bloqueadas. Sem homologação geral, teste operacional, instalação, migração, alteração de serviço ou permissões. Preservar MAIL_VERIFIED_AUTHORITY_REQUIRED. Não acessar Drive/corpus alheio.
+
+**Retomada:** relatório M-B parcial v0.1 aceito anteriormente, não repetir. Registro REG04-R2 (blob 317771da45cd504305821d7fe6d89a6cff657bf3) informa listagens da raiz e src do driver e leituras específicas de exportação já efetuadas; não repetir por rotina. Estado local atual ainda incompleto.
+
+**Próxima ação única:** operador executar leitura estática e sanitizada do package.json do driver em /home/gomes/Documentos/Estudio/app/driver para inventariar versão declarada, requisitos de runtime, dependências e existência do lockfile, sem executar Node/npm ou scripts da aplicação. Aguardar saída e avaliar antes do próximo comando. Nenhuma inspeção Ubuntu executada pelo Chat 4 nesta rodada. Relatório final M-B ainda pendente. Este adendo atualiza a decisão de suspensão anterior; preserva os checkpoints históricos e demais portões.
+
 ## ADENDO DE COORDENAÇÃO — FECHAMENTO FORMAL G01/G12 (26/11/2026)
 
 Responsável aceitou expressamente o fechamento de G01/G12 no escopo documental/comportamental comprovado e as ressalvas visuais R3–R5/R7 como limitações, sem repetir testes. Decisão integral no checkpoint DEVS NEXO; parecer-base cde59c80d4a5fb12cf903eb23133cb3676e01400. Revisão G01/G12 concluída no escopo delimitado, REG04 aceito nos respectivos escopos, P4-D1–D5 documentais concluídos. Não equivale a homologação geral, runtime, ACL ou prova produtiva. H1–H7 e demais portões pendentes preservados; G02 documental preservado. D01 aprovada, D05–D07 e B1–B5 mantidos. M-B documental parcial aceita anteriormente; inspeção local permanece SUSPENSA por determinação expressa do responsável. Não iniciar M-C–M-H, implantação, migração ou alterações. Nenhuma nova operação. Próxima ação: nenhuma para fechar G01/G12; na retomada, seguir decisão de sequência dos portões remanescentes e preservar suspensão M-B até decisão expressa compatível com bloqueio de escopo. Baseline blob 09313675cec95f4dac53fb80e22dd4df680ceb69.
