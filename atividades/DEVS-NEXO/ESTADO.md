@@ -1,5 +1,24 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — G01/G12 REG-04 — 26/11/2026
+
+**Prioridade vigente:** G01/G12 antes da inspeção local CORVO DEVS M-B, que permanece suspensa. Os checkpoints Gateway/Discord abaixo são preservados como histórico de suas frentes, não como próxima ação desta retomada.
+
+**Autorização expressa:** responsável aprovou os três textos candidatos e autorizou atualização controlada do mesmo NEXO MÉTODOS para 1.2.2 e registro do contrato v1.1 e continuidade no GitHub, preservando versões anteriores e verificando resultados. Não autoriza alteração do Ubuntu, Google Drive, corpus, permissões ou implantação do CORVO DEVS.
+
+**Estado comprovado:**
+- NEXO MÉTODOS `plugins_6b01289ba6888191b5bdea4b68b4f9bc` atualizado de 1.2.1 (release `pluginrel_6b0144f6d0b48191b2086559dd3c0be4`) para 1.2.2 (release atual `pluginrel_6b07e6b4dd108191b7b94e5055c6e998`). A listagem de releases confirma 1.2.1 preservada e 1.2.2 atual. Escopo USER e discoverability PRIVATE mantidos. Releitura dos dez arquivos confirma oito skills, dois manifests em 1.2.2, textos ARQUITETURA e TRANSFERÊNCIA exatamente iguais aos candidatos aprovados; demais seis skills relidas e conferidas em relação ao baseline, sem alteração observada. Descrição/audiência não alteradas; nenhum arquivo excluído. R0: integridade documental da publicação verificada, sem prova de carregamento em novo chat.
+- [Contrato DEVS–ESTÚDIO v1.1 CANDIDATA](../../contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1-CANDIDATA.md): aprovado documentalmente pelo responsável, registrado sem alterar os bytes da minuta aprovada; commit `01d7a52fd9923e63ca12503ea6dfc537d4b21931`, blob `4c0d4f65b6af4015a584c390c81f1ddc3f543b13`, releitura integral idêntica. Cabeçalho histórico de preparação conservado; esta entrada registra a aprovação posterior. Não homologado operacionalmente; piloto H1–H7 v1.1 não executado. v1.0 preservada.
+- [Parecer de impacto e regressão v0.1](../../testes/G01-G12-REG04-PARECER-IMPACTO-REGRESSAO-v0.1.md): commit `02d1be8044bcc900f90ca5eb43b7a8b31425d100`, blob `bef6b91cfb1f52c30e3db2f810a918508aff58c0`, releitura integral idêntica. Texto de preparação histórico preservado, autorização posterior registrada acima.
+- ADR-005 prevalece na atribuição DEVS engenharia / ESTÚDIO criação de animes. REG-01/02/03, REG-04 diagnóstico, G02 documental e resultados anteriores G03/G04 preservados nos limites originais. Nenhum teste comportamental novo executado; nenhum log de roteamento interno, ACL ou execução no Ubuntu comprovado nesta rodada.
+
+**PENDENTE:** R1 (persistência integral da v3.7 na interface), R2–R8 (regressões direcionadas conforme parecer), revisão específica P4 do procedimento de retomada/referências legadas, atualização do plano quando pertinente, fechamento G01/G12. R0 não homologa uso efetivo das skills, G03/G04/G07, nem H1–H7. A versão 1.2.1 permanece disponível no histórico como referência para eventual reversão autorizada; restauração não foi executada/testada.
+
+**Próxima ação única:** realizar REG04-R1: conferir texto integral das instruções persistidas do projeto DEVS NEXO contra `configuracao/INSTRUCOES-PROJETO-DEVS-v3.7-CANDIDATA.txt` (sem editar), registrar evidência; depois seguir regressões R2–R8. Não retomar M-B antes da resolução da prioridade ou decisão expressa.
+
+**Baseline deste checkpoint:** blob anterior `17ed511f25e9a23334179a2083e76a0454430cc7`. Histórico integral preservado abaixo.
+
+
 ## Checkpoint vigente de 22/11/2026 — Discord ↔ Gateway Core
 
 Aprovação e recusa da leitura fictícia via DM validadas no Ubuntu. Ambas as decisões e os eventos de auditoria foram relidos em `gateway-piloto.sqlite`, com integridade OK. Próxima ação: iniciar o pedido por um cliente MCP e conferir o mesmo ID na DM e no SQLite. OAuth, túnel e executor GitHub seguem pendentes. [Registro principal](../../testes/PILOTO-03C-CORRECAO-ESCOPO-MCP-DISCORD-2026-11-22.md).
