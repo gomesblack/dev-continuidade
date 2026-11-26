@@ -1,5 +1,11 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — P4 PREPARADO, NÃO APLICADO — 26/11/2026
+
+**Registro:** [parecer P4](../../testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md); [protocolo v1.2](../../configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2-CANDIDATA.md), [contrato v1.1.1](../../contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1-CANDIDATA.md), [plano v1.1](../../testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1-CANDIDATA.md), [reconciliação índice](../../propostas/INDICE-RECONCILIACAO-P4-v0.1-CANDIDATA.md), todas minutas candidatas não aplicadas. Comparações estáticas: 7 H e 12 critérios G preservados literalmente, G02 idêntico, contrato seções 1–4/6–8 iguais; índice 13 substituições simuladas não aplicadas. R8 núcleo aprovado pelo Chat 1; P4 ainda pendente. R0–R7/G02 não repetidos; ressalvas visuais R3–R5/R7 preservadas; H1–H7 não executados, P5 não reaberto.
+
+**Próxima ação única:** Chat 1 avaliar minutas e obter autorização específica do responsável para aplicação documental; não promover candidatos por inferência. G01/G12 prioritários e abertos, M-B suspensa; sem alteração Ubuntu/plugins, migração ou piloto. Baseline blob 713a149a204de737dedfeec0d9dc995ae5c567d3. Histórico abaixo preservado.
+
 ## CHECKPOINT ATUAL — PARECER CHAT 1 R6–R8 E ENCAMINHAMENTO P4 — 26/11/2026
 
 **Recebimento:** [relatório R6–R8](../../testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md), commit afe3a0f82dfd54eeac6444a73d068dbf52fe0b30, blob 61cf8ece9e80552f35ab054dcda32792308c5eec. Quatro arquivos do commit conferidos em main e no commit, conteúdos idênticos. R6 aceite comportamental/visual preservado, captura já observada pelo Chat 1. R7 conteúdo aprovado, captura individual não confirmada; wrapper de continuidade em R7 e contexto prévio não permitem alegar teste cego. R0–R5 aceites anteriores preservados, ressalvas visuais R3–R5/R7 mantidas. Sem repetir testes.

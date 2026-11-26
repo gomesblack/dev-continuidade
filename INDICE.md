@@ -1,5 +1,10 @@
 # Índice de continuidade — DEVS
 
+## PRIORIDADE VIGENTE — G01/G12 P4 MINUTAS PREPARADAS (26/11/2026)
+
+- [Parecer P4](testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md): [protocolo v1.2](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2-CANDIDATA.md), [contrato v1.1.1](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1-CANDIDATA.md), [plano v1.1](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1-CANDIDATA.md) e [reconciliação do índice](propostas/INDICE-RECONCILIACAO-P4-v0.1-CANDIDATA.md) — propostas CANDIDATAS, NÃO APLICADAS. Protocolo v1.1 segue vigente; contrato v1.1 CANDIDATA aprovado documentalmente, não homologado; plano v1.0 preservado. Adendo de continuidade, não aplicação de substituições do índice.
+- R8 núcleo aprovado pelo Chat 1 com ressalvas, R0–R7/G02 preservados, R3–R5/R7 ressalvas visuais individuais; P4 pendente de autorização e aplicação; H1–H7 pendentes. G01/G12 prioritários e abertos; M-B suspensa. Próxima ação única: Chat 1 avaliar minutas e obter decisão específica do responsável. Histórico anterior abaixo não constitui próxima ação vigente.
+
 ## PRIORIDADE VIGENTE — G01/G12 PARECER CHAT 1 R6–R8 / P4 (26/11/2026)
 
 - [Entrega R6–R8](testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md), commit `afe3a0f82dfd54eeac6444a73d068dbf52fe0b30` conferido. R6 aprovado, R7 conteúdo aprovado (ressalva visual), R8 núcleo contratual aprovado com ressalvas P4. Nove cenários documentados, não homologação integral.

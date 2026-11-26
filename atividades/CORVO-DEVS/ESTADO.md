@@ -1,5 +1,9 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — P4 MINUTAS PREPARADAS (26/11/2026)
+
+[Parecer P4](../../testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md) com protocolo v1.2, contrato v1.1.1, plano v1.1 e patch índice candidatos, não aplicados. R8 núcleo aprovado; R0–R7/G02 preservados, ressalvas visuais R3–R5/R7 mantidas. P4 pendente de decisão específica, H1–H7 pendentes, G01/G12 prioritários e abertos, M-B suspensa. D01, D05–D07 e B1–B5 preservados. Próxima ação da coordenação: avaliar minutas e obter autorização específica de aplicação documental do responsável. Nenhuma alteração de arquitetura, Ubuntu/plugins ou permissão. Baseline blob 6e19d5e2145a1cbf6beaac893f83ad0dc2fbd60a.
+
 ## ADENDO DE COORDENAÇÃO — PARECER CHAT 1 R6–R8 E P4 (26/11/2026)
 
 Entrega [R6–R8](../../testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md), commit afe3a0f82dfd54eeac6444a73d068dbf52fe0b30, quatro arquivos conferidos em main e commit. R6 aprovado no comportamento/visual; R7 conteúdo aprovado, ressalva visual; R8 núcleo documental aprovado, seis H literalmente iguais e H5 corrigido reconfirmados; P4 precedência e redação Alan/Lamport ainda pendentes. 9/9 cenários com resultados, não homologação integral. Próxima ação: CHAT ALAN NOVO preparar revisão específica P4, conforme checkpoint DEVS NEXO, sem alterar documentos vigentes nem publicar. Preservar R0–R7, ressalvas R3–R5/R7, G02 documental, H1–H7 não executados, G01/G12 prioritários e abertos. M-B local suspensa; D01 aprovada, D05–D07 e B1–B5 preservados. Nenhuma operação Ubuntu, migração ou implantação. Baseline blob c09b837d750c9b5e1700fe45dfa09059b14c07e9.
