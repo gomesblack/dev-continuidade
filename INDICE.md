@@ -1,5 +1,10 @@
 # Índice de continuidade — DEVS
 
+## PRIORIDADE VIGENTE — G01/G12 REG04-R6–R8 (26/11/2026)
+
+- [Entrega consolidada R6–R8](testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md): R6 aprovado comportamento/visual e R7 aprovado conteúdo conforme comunicação do responsável sobre aceite Chat 1; R8 revisão documental executada, núcleo contratual aprovado com ressalvas de precedência P4 e clareza da sequência Alan/Lamport, sem aceite integral incondicional.
+- R0–R5 preservados (R3–R5 ressalva visual individual); 9/9 cenários com resultado documentado, não todos homologados. H1–H7, P4 e fechamento G01/G12 pendentes; M-B suspensa. Próxima ação: Chat 1 avaliar entrega e encaminhar revisão específica P4 antes de decidir fechamento. Histórico preservado.
+
 ## PRIORIDADE VIGENTE — G01/G12 PARECER CHAT 1 R2–R5 (26/11/2026)
 
 - [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): R2 aprovado no comportamento/visual, documentação complementada; R3–R5 conteúdo aprovado pelo Chat 1, ressalva visual individual. Entrega commit `d02503b3d03215c84891bdea3f28c88e93cf07c4` conferida. [R2](testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md) e [R3–R5](testes/G01-G12-REG04-R3-R5-RELATORIO-CHAT1-2026-11-26.md) preservados.

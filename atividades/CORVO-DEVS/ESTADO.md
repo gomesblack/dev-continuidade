@@ -1,5 +1,9 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — REG04-R6–R8 (26/11/2026)
+
+[Entrega consolidada](../../testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md): R6 aprovado no comportamento/visual, R7 aprovado conteúdo conforme comunicação do responsável; R8 executado documentalmente, núcleo contratual aprovado com ressalvas de precedência P4 e redação Alan/Lamport. R0–R5 preservados, ressalvas visuais individuais R3–R5/R7 mantidas. Sem piloto H1–H7, alteração Ubuntu/plugins ou implantação. G01/G12 prioritários e abertos; M-B suspensa; D01, D05–D07, B1–B5 e decisões v1.10 preservados. Próxima ação de coordenação: avaliar R8 e encaminhar revisão específica P4 antes de decidir fechamento. Baseline blob 1837062fcbb0303d0c1b9ac095c6a833e40ec32d.
+
 ## ADENDO DE COORDENAÇÃO — PARECER CHAT 1 R2–R5 (26/11/2026)
 
 Entrega commit d02503b3d03215c84891bdea3f28c88e93cf07c4, cinco arquivos conferidos em main e no commit. R2 aprovado no comportamento/seleção visual e complementação textual conferida; R3–R5 conteúdo aprovado pela coordenação com ressalva de evidência visual individual (capturas demonstram sessão agrupada, não cada resposta). Sem repetição de testes. Parecer no checkpoint DEVS NEXO. Próxima ação: R6/R7 em mensagens separadas sem indução, R8 documental conforme plano, recuperação de capturas existentes R3–R5 se disponíveis, consolidação e retorno. G01/G12 prioritários e abertos, P4/H1–H7 pendentes. D01 aprovada, D05/D06/D07 e B1–B5 preservados. M-B local suspensa; nenhuma autorização de implantação. Preservadas decisões do v1.10. Baseline blob 3c707f498c574f19ad40bbf0548c47db1bbc41a4.

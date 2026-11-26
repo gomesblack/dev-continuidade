@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — REG04-R6–R8 REGISTRADOS — 26/11/2026
+
+**Registro:** [entrega consolidada ao Chat 1](../../testes/G01-G12-REG04-R6-R8-RELATORIO-CHAT1-2026-11-26.md). R6/R7 respostas originais em mensagens separadas recuperadas; R6 aprovado visual/comportamental, R7 aprovado conteúdo conforme comunicação expressa do responsável, captura R7 não confirmada. Sem repetição.
+
+**R8:** revisão documental executada; seis H idênticos, H5 corrigido, 7 etapas/CH/TA/layout preservados, v1.0 e ADR-004/005 iguais ao baseline histórico. Núcleo contratual aprovado com ressalvas: protocolo vigente ainda refere ADR-004 sem explicitar precedência da ADR-005 (P4); expressão Alan → Lamport no §5 v1.1 exige leitura como fases isoladas, não transferência cruzada; avaliar clareza na revisão específica. Não declarar aceite integral incondicional. Nenhum documento normativo ou plugin alterado.
+
+**Estado:** R0–R5 aceites e ressalvas anteriores preservados; R3–R5 ressalva visual individual. R6–R8 com resultados, não homologação geral. P4, H1–H7 e G01/G12 pendentes; M-B suspensa. **Próxima ação única:** Chat 1 avaliar entrega e encaminhar revisão específica P4 antes da decisão de fechamento, sem repetir cenários aprovados. Baseline blob 8e27229c6a34a96a323812da97e60b739c64b4fd.
+
 ## CHECKPOINT ATUAL — PARECER CHAT 1 R2–R5 — 26/11/2026
 
 **Recebimento:** commit d02503b3d03215c84891bdea3f28c88e93cf07c4, cinco arquivos conferidos em main e no commit, conteúdo idêntico. [R2 complementado](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), blob 317771da45cd504305821d7fe6d89a6cff657bf3; [R3–R5](../../testes/G01-G12-REG04-R3-R5-RELATORIO-CHAT1-2026-11-26.md), blob 2f3339afe13f1a22f1680b8745d6a23f916abe83. Parecer REG04 v0.1 blob bef6b91cfb1f52c30e3db2f810a918508aff58c0. Oito capturas fornecidas ao Chat 1 mostram CHAT ALAN NOVO, DEVS NEXO, 26/11/2026 13:18–13:21, seleção explícita Alan/NEXO/GitHub na solicitação agrupada, encaminhamento, início e resumo da resposta e retorno manual. Não copiadas ao repositório.
