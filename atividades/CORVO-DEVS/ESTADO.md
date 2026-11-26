@@ -1,5 +1,9 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — P4 CONCLUÍDO DOCUMENTALMENTE (26/11/2026)
+
+[Relatório P4-D1–D5](../../testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md), commit de aplicação 7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c, seis arquivos relidos no commit e main. Cinco verificações documentais aprovadas, 7 H/12 G e G02 preservados, 13 linhas reconciliadas, originais/minutas intactos. R8 ressalvas P4 tratadas; G01/G12 prioritários e abertos, ressalvas visuais R3–R5/R7 preservadas. H1–H7 não executados; M-B suspensa; D01 aprovada, D05–D07/B1–B5 bloqueadores preservados. Próxima ação: Chat 1 avaliar entrega P4 e decidir tratamento das ressalvas e aceite G01/G12; nenhuma retomada operacional ou implantação por inferência.
+
 ## ADENDO DE COORDENAÇÃO — P4 APLICADO DOCUMENTALMENTE (26/11/2026)
 
 Autorização expressa do responsável em 26/11/2026 para quatro minutas e P4-D1–D5; protocolo v1.2, contrato v1.1.1 e plano v1.1 promovidos documentalmente, índice reconciliado, versões anteriores preservadas. Conferência pós-commit no checkpoint DEVS NEXO. G01/G12 prioritários e abertos, H1–H7 pendentes, R0–R7/G02 preservados, ressalvas visuais R3–R5/R7 mantidas; M-B suspensa, D01 e D05–D07/B1–B5 preservados. Nenhuma autorização operacional ou migração. Próxima ação: concluir conferência P4-D1–D5 e retorno ao Chat 1.

@@ -1,6 +1,12 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — P4 APLICADO DOCUMENTALMENTE, CONFERÊNCIA PÓS-COMMIT — 26/11/2026
+## CHECKPOINT ATUAL — P4 CONCLUÍDO DOCUMENTALMENTE / G01-G12 ABERTOS — 26/11/2026
+
+**Evidência:** [relatório P4-D1–D5](../../testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md); commit de aplicação 7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c, pai 2ab711624fefaabe7a6e41eebb1fa1a1ea1ef820, seis arquivos relidos no commit e main, conteúdos iguais. D1–D5 aprovados no escopo documental. Protocolo v1.2 vigente, contrato v1.1.1 aprovado documentalmente não homologado, plano v1.1 referência; 7 H/12 G e seção G02 preservados, 13/13 substituições do índice verificadas, fontes originais e minutas intactas. R8 ressalvas P4 tratadas; não equivale a prova operacional. Autorização expressa do responsável e limites registrados.
+
+**Estado:** P4 CONCLUÍDO documentalmente; G01/G12 prioritários e abertos até decisão de aceite e tratamento explícito das ressalvas visuais R3–R5/R7. H1–H7 pendentes e não autorizados nesta rodada; G02 preservado, G03/G04 parciais, G07 não homologado. P5 não reaberto; M-B suspensa, D01/D05–D07/B1–B5 preservados. Sem novos testes R0–R7/G02, Ubuntu, plugins, ACL, migração ou implantação. **Próxima ação única:** Chat 1 avaliar aplicação e verificação P4 e decidir tratamento das ressalvas de evidência e aceite G01/G12. Histórico anterior preservado.
+
+## HISTÓRICO — CHECKPOINT — P4 APLICADO DOCUMENTALMENTE, CONFERÊNCIA PÓS-COMMIT — 26/11/2026
 
 **Autorização expressa:** responsável aprovou as quatro minutas P4 e autorizou aplicação documental controlada no GitHub privado, preservando originais/histórico, e P4-D1–D5. Proibidos plugins, Ubuntu, permissões, implantação, migração e piloto H1–H7. Base 2ab711624fefaabe7a6e41eebb1fa1a1ea1ef820; minutas aprovadas no commit eb2deceef43cf4ad4285bd2a819bb701ef6a8b2e.
 

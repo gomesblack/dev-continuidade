@@ -1,6 +1,11 @@
 # Índice de continuidade — DEVS
 
-## PRIORIDADE VIGENTE — G01/G12 P4 APLICADO DOCUMENTALMENTE (26/11/2026)
+## PRIORIDADE VIGENTE — G01/G12 P4 CONCLUÍDO DOCUMENTALMENTE (26/11/2026)
+
+- [Relatório de aplicação P4 e D1–D5](testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md): commit de aplicação `7b2b5d04751ca2ef028cf0b7745efe0fd3de4d0c` confirmado e relido; cinco verificações documentais aprovadas. [Protocolo v1.2 vigente](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2.md); [contrato v1.1.1 aprovado documentalmente](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1.md), NÃO homologado; [plano v1.1 referência documental](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1.md). 13/13 linhas do índice reconciliadas, originais/minutas preservados.
+- G01/G12 prioritários e abertos; R0–R7/G02 preservados, R8 ressalvas P4 tratadas documentalmente; ressalvas visuais R3–R5/R7 mantidas, H1–H7 pendentes, M-B suspensa. **Próxima ação única:** Chat 1 avaliar entrega P4 e decidir tratamento explícito das ressalvas de evidência e aceite G01/G12. Não repetir testes nem retomar M-B por inferência. Histórico abaixo não define ações correntes.
+
+## HISTÓRICO — G01/G12 P4 APLICADO DOCUMENTALMENTE (26/11/2026)
 
 - Autorização expressa do responsável em 26/11/2026: quatro minutas P4 aprovadas e aplicação documental no repositório privado, verificações P4-D1–D5 autorizadas. Sem autorização Ubuntu, plugins, permissões, implantação, migração ou piloto H1–H7.
 - [Protocolo v1.2 vigente](configuracao/PROTOCOLO-RETOMADA-DEVS-NEXO-v1.2.md); [contrato v1.1.1 aprovado documentalmente](contratos/DEVS-ESTUDIO-SOLICITACAO-HANDOFF-v1.1.1.md), NÃO homologado; [plano v1.1 referência documental](testes/PLANO-HOMOLOGACAO-DEVS-NEXO-v1.1.md); 13 substituições do índice aplicadas com rótulos atualizados; [parecer aprovado](testes/G01-G12-REG04-P4-PARECER-CHAT1-2026-11-26.md) e [minuta do índice](propostas/INDICE-RECONCILIACAO-P4-v0.1-CANDIDATA.md) preservados.
