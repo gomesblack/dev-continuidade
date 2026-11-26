@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — R2 COMPLEMENTADO / R3–R5 RESPONDIDOS — 26/11/2026
+
+**R2:** [adendo ao registro existente](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), respostas inicial e seguimento recuperadas, diagramas representados textualmente, sem repetição. Aceite comportamental/visual do Chat 1 preservado; complementação textual atende à ressalva documental, conferência pela coordenação pendente.
+
+**R3–R5:** [relatório agrupado](../../testes/G01-G12-REG04-R3-R5-RELATORIO-CHAT1-2026-11-26.md), enunciados originais e respostas integrais do cenário, vereditos separados: aprovados no conteúdo documental por autoavaliação. Sem capturas individuais, teste cego ou aceite independente. Não equivale a troca real de mensagens, ACL, implementação, ativação automática ou homologação.
+
+**Estado:** R0/R1 preservados. R6–R8, P4, H1–H7 e conclusão G01/G12 pendentes; M-B suspensa. Nenhuma inspeção Ubuntu, acesso ao Drive ou corpus alheio nesta rodada. **Próxima ação única:** Chat 1 avaliar registros e evidências R2–R5, sem repetir respostas satisfatórias; após avaliação, continuar plano R6–R8. Baseline blob 3d86f969942df465d84fa84cef230056937ec122.
+
 ## CHECKPOINT ATUAL — REG04-R2 PARECER CHAT 1 — 26/11/2026
 
 **Recebimento:** [relatório consolidado R2](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), commit efcabb42116797adad198f7c54bca81ed6b2de7d, blob 57431b5f68730ac31e253588d934cfb1e821f7f3, relido integralmente em main e no commit, conteúdo idêntico. Confrontado com parecer REG04 v0.1 e duas capturas anteriormente enviadas pelo responsável ao Chat 1, exibindo 26/11/2026 12:52, CHAT ALAN NOVO, projeto DEVS NEXO. Primeira: mensagem inicial às 05:07 com Alan Nicolas fechado explicitamente selecionado e enunciado R2 integral, seguida da resposta que começa “Eu trataria essa demanda como uma evolução do aplicativo existente, não como a criação de uma nova aplicação.” Segunda: repetição posterior do mesmo enunciado sem nova seleção explícita, resposta que começa “Eu partiria do aplicativo existente, preservando o que já funciona.” Texto integral desta resposta posterior recebido no Chat 1. O relatório explica as interações intermediárias e a mudança de recomendação. Capturas observadas diretamente na conversa, sem cópia para GitHub.

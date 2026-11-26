@@ -1,5 +1,11 @@
 # Índice de continuidade — DEVS
 
+## PRIORIDADE VIGENTE — G01/G12 REG04-R2 COMPLEMENTADO / R3–R5 (26/11/2026)
+
+- [R2 — registro original com adendo textual](testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md): respostas inicial e seguimento recuperadas do histórico, sem repetir teste. Aceite comportamental/visual anterior do Chat 1 preservado.
+- [R3–R5 — entrega consolidada](testes/G01-G12-REG04-R3-R5-RELATORIO-CHAT1-2026-11-26.md): três respostas hipotéticas aos enunciados originais, vereditos separados de conteúdo satisfatório; autoavaliação em sessão agrupada, captura individual e aceite externo pendentes. Nenhum acesso local ou envio real.
+- Próxima ação: Chat 1 avaliar a documentação e evidências R2–R5, preservando R6–R8, P4, H1–H7 e G01/G12 em aberto. M-B suspensa. Histórico abaixo preservado.
+
 ## PRIORIDADE VIGENTE — G01/G12 REG04-R2 PARECER CHAT 1 (26/11/2026)
 
 - [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): R2 aprovado no escopo comportamental e seleção visual; captura inicial recuperada. Ressalva: fechamento documental exige saída integral inicial e seguimento já existentes no chat de origem. Commit `082759e0773b65f60161d9dc5a8289b16014d8f0`. [Relatório consolidado original](testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md) preservado.

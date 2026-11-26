@@ -1,5 +1,9 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — REG04-R2 COMPLEMENTADO / R3–R5 (26/11/2026)
+
+R2: [complementação textual](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md), aceite visual/comportamental do Chat 1 preservado. [R3–R5](../../testes/G01-G12-REG04-R3-R5-RELATORIO-CHAT1-2026-11-26.md): conteúdo dos três cenários satisfatório por autoavaliação em sessão agrupada; evidência visual individual e aceite externo pendentes. Sem troca real nem teste operacional. G01/G12 prioritários; R6–R8, P4, H1–H7 pendentes; M-B suspensa. D01 e bloqueadores D05–D07 preservados; checkpoint v1.10 não alterado em suas decisões. Próxima ação de coordenação: avaliar documentação e evidências R2–R5 sem repetir testes satisfatórios. Baseline blob 0fdf29675429d1b366d6cb0634058188bc3f30f8.
+
 ## ADENDO DE COORDENAÇÃO — REG04-R2 PARCIAL (26/11/2026)
 
 [Entrega consolidada de regressão ao Chat 1](../../testes/G01-G12-REG04-R2-RELATORIO-CHAT1-2026-11-26.md): R2 textual satisfatório, captura pós-envio pendente. Inspeção autorizada de leitura no chat R2 não constitui retomada M-B. Sem novos testes na consolidação. G01/G12 prioritários, R3–R8/P4/H1–H7 pendentes; D01 e D05–D07 preservados. Próxima ação de coordenação: recuperar evidência visual já existente do R2 sem repetir teste. Este adendo de continuidade não modifica a arquitetura ou os aceites do checkpoint v1.9; histórico e versão preservados. Baseline blob 166032dd5f6677f4acecd1aeba4158c8b6262503.
