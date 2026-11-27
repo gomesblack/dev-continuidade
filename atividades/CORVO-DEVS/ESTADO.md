@@ -17,6 +17,10 @@
 
 **Próxima ação única:** responsável encaminhar esta missão ao Chat 4, que inicia etapa 0 e verifica precondições antes da execução. Não requer nova autorização do LAB-G07-01 dentro do escopo já concedido. Baseline blob fb587cac0fb65e19ed6d13e24c5c44cdb74950d3; histórico abaixo preservado.
 
+## NOTA COMPLEMENTAR CHAT 4 — interface de criação de túnel — 27/11/2026
+
+Captura fornecida pelo operador às 09h50: formulário aberto, nome e descrição obrigatórios vazios, organização selecionada, campo de espaços de trabalho ChatGPT sem seleção visível e botão Criar desabilitado. Confirma somente a interface de associação de organizações/workspaces; não demonstra permissão efetiva de criação/uso, conexão ou identidade individual. Não registrar identificadores nem imagem. Orientado cancelar sem salvar. Não há evidência de criação de túnel. Não altera aceite parcial M-B ou relatório v1.0, nem o novo encaminhamento de coordenação LAB-G07-01 acima. A autorização delimitada da bancada não abrange Tunnel. Nenhuma execução de laboratório nesta rodada; encaminhamento e precondições da etapa 0 preservados.
+
 ## ADENDO DE COORDENAÇÃO — PARECER G07/D05–D07 FAVORÁVEL / LAB-G07-01 AGUARDA AUTORIZAÇÃO — 27/11/2026
 
 **Recebimento:** entrega final 521b2d7b8b3b39eeccc74d105212adeaec63a27e confirmada em main; [parecer Chat 3 v1.0](PARECER-CHAT3-G07-D05-D07-v1.0-2026-11-27.md), commit 92fb0e592dc6ed03367a97c201b7812646dff8f6, blob 0c9ccb22f9e9b657a9cd0e9011188ec8ebc8415d, relido integralmente e idêntico no commit de origem e no final. Índice/checkpoints conferidos. Aceite M-B parcial preservado. Não repetir inventário ou pesquisa geral.
