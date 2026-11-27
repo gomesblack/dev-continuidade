@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — LAB-G07-01 EXECUTADO / entrega para aceite — 27/11/2026
+
+**Entrega:** [Relatório LAB-G07-01 v1.0](RELATORIO-CHAT4-LAB-G07-01-v1.0-2026-11-27.md), commit 9ed3737ddcc208d5c494c41b5946aca86f99d85c, blob 5a4a3172431fe3434d935df2db78c635ae86170a. Commit e releitura integral idêntica no commit/main confirmados. Origem: saída do operador no Ubuntu, não execução remota independente. Relatório local indicado em /home/gomes/.local/state/corvo-devs-labs/LAB-G07-01/resultado-L0-L6.json; conteúdo não relido independentemente. Nenhum código operacional, segredo ou log bruto armazenado no GitHub.
+
+**Resultado observado:** todos os casos programados L0–L6 retornaram PASS, três leituras reais autorizadas (A→FA, B→FB, A→PB), zero efeitos indevidos detectados, baselines intactas, subprocessos rastreados encerrados. Node v24.22.3, Bubblewrap 0.9.0, Core intacto, MCP adaptado 2025-11-25; aprovação fictícia e SQLite em memória. Nenhuma alteração produtiva, instalação, elevação, Tunnel, Discord real ou integração ChatGPT. Validação local delimitada, não homologação.
+
+**Parecer crítico:** L3 e L6 parciais (expiração temporal real, credenciais válidas cruzadas, indisponibilidade efetiva de autoridade/transporte não exercitadas). L0 verifica revisão e nomes de tools, não conformidade integral dos schemas ou adaptador original inteiro. L4 cobre dez caminhos por ator, não todas as rotas; L5 prova fluxo serializado, não corrida/recuperação persistente. Auditoria de negativas genérica e relatório JSON local não relido; limites detalhados no relatório. Não inferir prova de vínculo exclusivo plugin, isolamento de quatro agentes ou ACL produtiva. Não declarar aceite integral do laboratório.
+
+**PRÓXIMA AÇÃO ÚNICA:** encaminhar manualmente ao Chat 1 para avaliar aceite delimitado ou complemento focalizado das lacunas, sem repetir casos suficientes. Recomendar complemento antes de aceite integral. G07/D05–D07 bloqueantes, D01 arquitetural, D02/03/04/08 propostas, B1/B3 críticos, B2/B4/B5 pendentes; G01/G12/G02 nos escopos aceitos, demais G/H preservados, H1–H7 não autorizados; M-C–M-H não liberadas em bloco. Nenhum novo trabalho de bancada nesta rodada. Histórico abaixo preservado.
+
 ## ADENDO CHAT 4 — LAB-G07-01: autoridade e MCP de bancada preparados — 27/11/2026
 
 **Evidência do operador:** lab-mcp.mjs e lab-authority.mjs criados exclusivamente no diretório trabalho autorizado, ambos com verificação sintática OK. Baselines SHA-256 dos novos módulos: MCP 012bbeb035d7f79083f45dde5987221835255a38e2eb86e02607346d638d22b8; autoridade 4d1cf26572a2b9838c7732046f94d31257d85c0045c79f7ebe86ad2be2be40b9. Core e referências reconferidos intactos; nenhum banco aberto, módulo executado ou credencial gerada. Estado PREPARADO, não instalado/validado.
