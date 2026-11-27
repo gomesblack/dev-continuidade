@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — LAB-G07-01: autoridade e MCP de bancada preparados — 27/11/2026
+
+**Evidência do operador:** lab-mcp.mjs e lab-authority.mjs criados exclusivamente no diretório trabalho autorizado, ambos com verificação sintática OK. Baselines SHA-256 dos novos módulos: MCP 012bbeb035d7f79083f45dde5987221835255a38e2eb86e02607346d638d22b8; autoridade 4d1cf26572a2b9838c7732046f94d31257d85c0045c79f7ebe86ad2be2be40b9. Core e referências reconferidos intactos; nenhum banco aberto, módulo executado ou credencial gerada. Estado PREPARADO, não instalado/validado.
+
+**Limites do desenho:** Core intacto, parser MCP reaproveitado com bootstrap/dispatch novos; aprovação sintética do operador, não Discord real. SQLite em memória; credencial de teste injetada pelo cliente, não pelo modelo; autoridade confiável atribui principal pelo canal dedicado e autentica credencial, aplica política por recurso/epoch e revalida antes da leitura real de fixture. Pacote PB separado de FB. Credencial designada expirada é fixture de teste, não prova de expiração temporal real; auditoria interna de negativas é genérica e requer correlação adicional no harness. Não extrapolar resultados para integração ChatGPT/plugin, produção ou adaptador original inalterado.
+
+**PRÓXIMA AÇÃO ÚNICA:** preparar lançador local controlado, com verificação dos hashes, sandbox independente da autoridade e A/B, montagens mínimas, credenciais/recursos efêmeros, canais dedicados, controle do operador não acessível aos participantes, teste real de acesso direto e relatório sanitizado; executar L0–L6 somente se precondições confirmadas, interromper em falha, encerrar apenas subprocessos do laboratório, remover somente temporários próprios e reconferir baselines. G07/D05–D07 e B1–B5 preservados; nenhum teste L0–L6 ainda executado.
+
 ## ADENDO CHAT 4 — LAB-G07-01: Core de trabalho e contrato de decisão — 27/11/2026
 
 **Evidência do operador:** cópia de trabalho do Core íntegra, verificação de sintaxe Node v24.22.3 OK; originais e referências reconferidos intactos. Nenhuma execução do módulo ou abertura de banco nessa operação. Contrato restante observado: decisão exige ator verificado, nonce correspondente, estado PENDING e prazo; transição APPROVED→EXECUTING condicional; recuperação marca EXECUTING como UNKNOWN; API retornada oferece requestAccess, getRequestStatus, decide, executeApproved e recoverInterruptedExecutions. Esses mecanismos não demonstram política por recurso ou revogação no efeito. Nenhum trecho operacional copiado ao GitHub.
