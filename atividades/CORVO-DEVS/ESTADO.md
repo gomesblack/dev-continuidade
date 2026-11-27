@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — LAB-G07-01: referências da bancada preparadas — 27/11/2026
+
+**Evidência do operador:** diretório autorizado /home/gomes/.local/state/corvo-devs-labs/LAB-G07-01 criado em modo 0700; duas cópias de referência Core/MCP em modo 0400, hashes idênticos às baselines registradas e originais reconferidos intactos. Não foram copiados arquivos separados de credenciais/configurações ou bancos; nenhum módulo executado. Não presumir ausência de literais sensíveis no conteúdo integral das cópias, que permanecerão locais e não serão montadas nos participantes nem publicadas.
+
+**Contrato mínimo confirmado:** Core aceita read_file/write_file e exige corvo.request; MCP expõe solicitar_fixture e consultar_pedido. Decisão técnica de bancada: restringir a interface dos participantes a read_file, negar por padrão e revalidar autorização individual antes do efeito. Escopo corvo.request não substitui política por recurso. Preservar Core e parser MCP seletivamente; não executar bootstrap original ligado ao Discord. Autoridade confiável fora de A/B e credenciais efêmeras separadas; política, ledger, fixtures e transporte ainda não implementados.
+
+**Próxima ação única:** criar cópia de trabalho do Core e conferir sintaxe sem execução; extrair da referência somente contrato de decisão, transição de execução e API retornada ainda não observados, para construir harness e adaptador de bancada sem herdar dependências produtivas. Não repetir inventário geral. Testes L0–L6 ainda não iniciados. G07/D05–D07 e B1–B5 preservados; autorização exclusiva da bancada, sem liberação das demais fases.
+
 ## ADENDO CHAT 4 — LAB-G07-01: precondição A/B e contratos — 27/11/2026
 
 **Interfaces observadas:** Core exporta initializeGateway, recebe db e funções verifyOAuth, verifyDiscordEvent, sendApprovalPrompt e githubExecutor. A identidade é correlacionada a issuer/audience/subject/sessionId; aprovação tem nonce, TTL e intenção congelada. O adaptador stdio declara revisão 2025-11-25, contém parser e ferramentas de pedido/status, mas o bootstrap lê credenciais locais e realiza chamadas HTTP/WebSocket Discord, e usa principal local predefinido. Não executar adaptador original ou sua cópia bruta; reaproveitar seletivamente parser/transporte e Core, com dependências exclusivamente sintéticas. A inspeção sanitizada omitiu literais relevantes ao contrato; faltam operações/escopo exatos, decisão e interface retornada. Nenhum conteúdo operacional armazenado aqui.
