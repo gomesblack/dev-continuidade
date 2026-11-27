@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — LAB-G07-01: precondição A/B e contratos — 27/11/2026
+
+**Interfaces observadas:** Core exporta initializeGateway, recebe db e funções verifyOAuth, verifyDiscordEvent, sendApprovalPrompt e githubExecutor. A identidade é correlacionada a issuer/audience/subject/sessionId; aprovação tem nonce, TTL e intenção congelada. O adaptador stdio declara revisão 2025-11-25, contém parser e ferramentas de pedido/status, mas o bootstrap lê credenciais locais e realiza chamadas HTTP/WebSocket Discord, e usa principal local predefinido. Não executar adaptador original ou sua cópia bruta; reaproveitar seletivamente parser/transporte e Core, com dependências exclusivamente sintéticas. A inspeção sanitizada omitiu literais relevantes ao contrato; faltam operações/escopo exatos, decisão e interface retornada. Nenhum conteúdo operacional armazenado aqui.
+
+**Precondição A/B:** saída do operador confirma duas sandboxes simultâneas com Bubblewrap --disable-userns, ambiente limpo, montagens restritas e descritores não herdados conforme comando proposto. Cada uma leu a credencial fictícia própria na montagem de leitura e não a alterou; aberturas diretas dos quatro caminhos temporários de origem (credenciais A/B e FA/FB) negadas nas duas sandboxes. Seis namespaces distintos entre host/A/B, CapEff zero, NoNewPrivs=1; fixtures intactas; remoção temporária relatada e resultado PRECONDICAO A/B APROVADA. Evidência restrita aos caminhos e processos testados; não prova toda rota alternativa, efetividade individual do Gateway ou isolamento de produção. Operador/launcher confiável fora da fronteira de ameaça. Nenhum teste L0–L6 executado. Sem instalação/elevação/configuração produtiva.
+
+**Direção técnica:** manter Bubblewrap; preparar diretório exclusivo /home/gomes/.local/state/corvo-devs-labs/LAB-G07-01 com permissões restritas apenas nos novos arquivos, conferir baseline dos dois originais antes/depois, preservar cópias de referência, sem executar código nem copiar segredos/configuração/bancos. Obter contrato mínimo do Core e MCP por leitura dirigida das cópias. Depois preparar autoridade confiável com canais dedicados por participante, credenciais efêmeras e política deny-by-default no destino; verificar rotas e plano de recuperação antes de L0. Não tratar aprovação fictícia como prova de Discord real ou parser adaptado como teste do adaptador original intacto. Separar resultado local do vínculo ChatGPT/plugin.
+
+**PRÓXIMA AÇÃO ÚNICA:** preparar apenas as cópias de referência da bancada, verificando caminho, hashes e metadados de contrato necessários; não iniciar serviços nem testes. L0–L6 pendentes; G07/D05–D07 e B1–B5 preservados; autorização exclusiva da bancada.
+
 ## ADENDO CHAT 4 — LAB-G07-01: etapa 0, precondições de sandbox — 27/11/2026
 
 **Autorização:** exclusiva bancada fictícia conforme encaminhamento de coordenação abaixo, sem instalação, elevação, túnel ou alterações produtivas. Evidências fornecidas pelo operador no chat, não execução remota direta. Captura anterior de 11h57 mostrou formulário fechado e lista de túneis vazia; inspeção M-B não reaberta.
