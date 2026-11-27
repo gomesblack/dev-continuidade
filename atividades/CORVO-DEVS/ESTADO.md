@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — M-B: inventário local parcial do driver e Gateway — 27/11/2026
+
+**Evidência:** saídas de comandos de leitura estática fornecidas pelo operador no chat, não execução direta pelo assistente. Driver: package.json na raiz não encontrado (FileNotFoundError); busca limitada até profundidade 3, excluindo diretórios de dados/dependências/privados, não encontrou os manifestos pesquisados. app.mjs presente, seis importações node: e dez locais identificadas. Os dez arquivos locais referenciados estão presentes; busca por expressão regular não detectou importações externas diretas nos onze arquivos examinados. Não prova ausência de dependências transitivas/dinâmicas, versão de runtime ou funcionamento. Quatro módulos mail, Ollama e host sintético identificados. Não acessou Drive.
+
+**Gateway:** diretório histórico presente; cinco módulos observados: corvo-discord-adapter.mjs (600, 5448 bytes), corvo-gateway-core.mjs (600, 17183 bytes), corvo-guardiao-piloto.mjs (600, 7471 bytes), corvo-guardiao.mjs (600, 10024 bytes), corvo-mcp-stdio.mjs (664, 10012 bytes). SHA-256 do Core e bot original coincidem com referências históricas de 22/11. Não há comparação de hash para os demais nesta rodada. 664 no MCP permite escrita ao grupo e leitura a outros segundo bits do modo; acesso efetivo depende de propriedade, diretórios ancestrais, ACL e contexto. Achado de configuração a investigar, não prova de contorno nem autorização para chmod. Estado dos processos e identidade técnica ainda não verificados.
+
+**Estado M-B:** parcial, em inspeção não invasiva. Preservados G01/G12 concluídos no escopo delimitado, demais G, H1–H7, D01 arquitetural, D05–D07/B1–B5 e M-C–M-H bloqueadas. Nenhum teste operacional, serviço iniciado, arquivo local alterado, banco aberto ou credencial coletada.
+
+**Próxima ação única:** conferir metadados de propriedade, contexto de grupo e diretórios do MCP stdio e observar somente a presença de processos do Gateway do usuário, sem expor argumentos, consultar endpoints, iniciar serviços ou alterar permissões. Depois avaliar antes de continuar COR-MAIL. Checkpoint anterior e histórico preservados.
+
 ## ADENDO CHAT 4 — RETOMADA EXPRESSA M-B — 26/11/2026
 **Autorização do responsável (19h25, horário local):** "Autorizo a retomada da M-B no Chat 4, exclusivamente para inspeção não invasiva, preservando os demais portões e bloqueadores, sem repetir verificações já realizadas."
 
