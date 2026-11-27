@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — M-B ACEITE DELIMITADO / PRIORIDADE G07 E D05–D07 (27/11/2026)
+## ESTADO VIGENTE — PARECER G07/D05–D07 PARA DECISÃO (27/11/2026)
+
+- [Parecer Chat 3 G07/D05–D07 v1.0](atividades/CORVO-DEVS/PARECER-CHAT3-G07-D05-D07-v1.0-2026-11-27.md), commit `92fb0e592dc6ed03367a97c201b7812646dff8f6`, blob `0c9ccb22f9e9b657a9cd0e9011188ec8ebc8415d` conferidos. Estratégia candidata: Executor autenticado, Gateway obrigatório, stdio primeiro, Tunnel posterior condicionado; LAB-G07-01 isolado preparado, não executado. Fallback manual externo sujeito a decisão expressa. G07/D05–D07 bloqueantes, B1–B5 e outros G/H preservados, M-C–M-H bloqueadas. Nenhum novo teste, túnel ou mudança operacional.
+- [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md). **Próxima ação única:** retorno manual ao Chat 1, apreciação da proposta e eventual autorização específica do responsável para LAB-G07-01 antes de encaminhar ao Chat 4. M-B aceite parcial preservado; G01/G12 e G02 nos escopos aceitos. Registros anteriores abaixo são históricos.
+
+
+## HISTÓRICO — M-B ACEITE DELIMITADO / PRIORIDADE G07 E D05–D07 (27/11/2026)
 
 - [Relatório Chat 4 M-B v1.0](atividades/CORVO-DEVS/RELATORIO-CHAT4-M-B-v1.0-2026-11-27.md), commit `f3a24fa31804045e8a4f0881b947bd8c007fc966`, e checkpoint de entrega `e4efd358b2b84eacf366521b77d72bd5ddb07175` conferidos. Aceite de inspeção parcial documentada, sete trilhas e 26 AG; lacunas explícitas, sem homologação. Retomada não invasiva autorizada em 26/11 às 19h25 superou suspensão anterior apenas para M-B; rodada de inspeção acessível encerrada.
 - [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md) e [checkpoint CORVO DEVS](atividades/CORVO-DEVS/ESTADO.md): G01/G12 e G02 nos escopos aceitos preservados. Próxima ação única: Chat 3 — Pesquisa e Tecnologia — parecer decisório focalizado G07/D05–D07, identidade autenticada, exclusividade da rota e transporte, usando evidências existentes. Sem criar túnel, executar testes ou modificar ambiente; retorno manual ao Chat 1.
