@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — M-B: entrega consolidada ao Chat 1 — 27/11/2026
+
+**Nova evidência:** captura do operador às 09h49 confirma acesso de leitura à seção Tunnels da organização OpenAI Platform, com lista vazia e botões Criar túnel/Baixe o cliente visíveis. Não comprova permissões efetivas de criação/uso, custos, créditos, associação ao workspace ou conexão. Nenhum túnel criado ou cliente baixado. Não guardar captura nem dados pessoais.
+
+**Entrega:** [Relatório consolidado M-B v1.0](RELATORIO-CHAT4-M-B-v1.0-2026-11-27.md), commit f3a24fa31804045e8a4f0881b947bd8c007fc966, blob e345a783a565fd6c74bc00f3340cfe9d0541cb2a; commit e releitura integral idêntica no commit/main confirmados. Sete trilhas a–g consolidadas, 26 AG individualmente rastreados, V01–23 e demais critérios originais preservados. Inspeção parcial com lacunas explícitas (versões efetivas, configuração não secreta completa, direitos efetivos Platform e provas operacionais fora do escopo). Entrega documental preparada para aceite, NÃO HOMOLOGADA. G01/G12 e G02 nos escopos aceitos preservados; D01 aprovada arquiteturalmente; D05–D07 bloqueantes, B1/B3 críticos, B2/B4/B5 pendentes, demais G/H preservados. Nenhuma M-C–M-H autorizada. Zero novos testes operacionais, instalações ou alterações locais.
+
+**PRÓXIMA AÇÃO ÚNICA:** Chat 1 receber e avaliar o relatório, decidir aceite delimitado M-B e sequência dos portões remanescentes. Não repetir capturas, comandos ou estudos já suficientes. Nenhuma operação adicional do responsável no Ubuntu/Platform nesta rodada; encaminhamento manual, sem notificação automática. Adendos históricos abaixo preservados.
+
 ## ADENDO CHAT 4 — M-B: interface MCP personalizado e Tunnel — 27/11/2026
 
 **Evidência visual do operador:** captura às 09h38 do formulário Adicionar servidor MCP personalizado na conta Plus, com alternativas URL do servidor e Túnel, campo tunnel_... vazio, OAuth exibido e configurações avançadas OAuth visíveis. Confirma disponibilidade visual das opções; não comprova criação, associação, conexão, descoberta de ferramentas, autenticação individual ou autorização efetiva. Captura não armazenada no GitHub. Nenhuma configuração salva ou credencial criada.
