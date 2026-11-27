@@ -1,5 +1,12 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 3 — PARECER G07/D05–D07 ENTREGUE PARA DECISÃO — 27/11/2026
+
+[Parecer decisório v1.0](PARECER-CHAT3-G07-D05-D07-v1.0-2026-11-27.md), commit `92fb0e592dc6ed03367a97c201b7812646dff8f6`, blob `0c9ccb22f9e9b657a9cd0e9011188ec8ebc8415d`; commit confirmado, releitura integral idêntica e presença em main. Base: coordenação fece2b634534038415a01f3375a574eb34d42778, M-B v1.0 aceito no alcance parcial, pacote Chat 3 anterior e plano G v1.1. Recomendação **condicionada**: Executor autenticado por principal, Gateway obrigatório deny-by-default, stdio local primeiro; Tunnel somente como candidato posterior de transporte. Se vínculo exclusivo de plugin não demonstrável, nenhum efeito protegido nativo; fallback externo manual mediante decisão expressa. LAB-G07-01 proposto com dois principals/fixtures, ALLOW/DENY cruzado, identidade não autodeclarada, rotas diretas negadas, compartilhamento/revogação e falha fechada; não prova quatro agentes, memória de projeto, GitHub protegido nem túnel. Nenhum teste executado, nenhuma instalação, alteração local, configuração ou credencial criada. D05–D07/G07 bloqueantes; D01 arquitetural, D02/03/04/08 propostas, B1–B5, 26 AG/23 V, G/H remanescentes e M-C–M-H preservados. G01/G12 e G02 aceitos nos limites anteriores.
+
+**Próxima ação única:** Chat 1 receber manualmente e deliberar recomendação e condições de LAB-G07-01, solicitar autorização específica do responsável antes de encaminhar ao Chat 4. Não reabrir M-B, não criar túnel, não implantar. Parecer preparado não é aceite da coordenação. Adendos abaixo preservam histórico.
+
+
 ## ADENDO DE COORDENAÇÃO — ACEITE DELIMITADO M-B v1.0 E ORDEM DOS PORTÕES — 27/11/2026
 
 **Recebimento verificado:** [entrega Chat 4 M-B v1.0](RELATORIO-CHAT4-M-B-v1.0-2026-11-27.md), commit f3a24fa31804045e8a4f0881b947bd8c007fc966, blob e345a783a565fd6c74bc00f3340cfe9d0541cb2a; checkpoint de entrega e4efd358b2b84eacf366521b77d72bd5ddb07175, blob 189b1544033841e41d673205c29877b87dc216f1. Ambos conferidos nos respectivos commits e em main, igualdade textual confirmada. Autorização expressa de retomada em 26/11 às 19h25 consta no checkpoint e relatório; supera somente a suspensão anterior para M-B de leitura. Não amplia autorização. Comparado com encaminhamento v1.0 e plano G v1.1. 
