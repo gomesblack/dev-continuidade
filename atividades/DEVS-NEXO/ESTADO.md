@@ -1,6 +1,12 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — G01/G12 FECHAMENTO FORMAL DELIMITADO — 26/11/2026
+## CHECKPOINT ATUAL — ORDEM DOS PORTÕES APÓS ACEITE M-B DELIMITADO — 27/11/2026
+
+G01/G12 concluídos no escopo documental/comportamental aceito em 26/11, G02 homologado apenas documentalmente. Aceites e ressalvas originais preservados. Autorização expressa posterior de retomada M-B não invasiva (26/11, 19h25, registrada no CORVO) superou a suspensão anterior exclusivamente para inspeção; [relatório M-B v1.0](../CORVO-DEVS/RELATORIO-CHAT4-M-B-v1.0-2026-11-27.md), commit f3a24fa31804045e8a4f0881b947bd8c007fc966, aceito pela coordenação como inspeção parcial documentada, sete trilhas e 26 AG, nenhuma nova validação operacional. Rodada de inspeção acessível encerrada, lacunas remanescentes explícitas, sem declarar inventário exaustivo.
+
+**Prioridade seguinte:** G07 (isolamento/credenciais) articulado com D05/D06/D07 do CORVO. Chat 3 — Pesquisa e Tecnologia — preparar decisão técnica focalizada de identidade, exclusividade de rota e transporte, reaproveitando pacote anterior e evidências M-B; sem repetir pesquisas suficientes, sem criar conexões ou testar operações. Ver [checkpoint CORVO](../CORVO-DEVS/ESTADO.md) para critérios, sequência e retorno manual. G03–G06 lacunas próprias, G11 após isolamento para cópia privativa (Alan antes de Lamport), G08/G09 H1–H7 dependem de autorização do piloto, G10 fechamento por evidência; nenhum portão reclassificado. M-C–M-H bloqueadas; D01 arquitetural, D05–D07 e B1–B5 preservados. Nenhuma nova inspeção local, implantação, migração ou alteração de plugins/permissões autorizada por este parecer. Não acessar Drive. **Próxima ação única:** encaminhar manualmente ao Chat 3 a tarefa consultiva delimitada e receber parecer para decisão do Chat 1. Histórico abaixo preserva fechamento G01/G12 sem modificá-lo. Baseline blob 2846ce0c986996f8cad8f97195d16f4f2fdb4f7e.
+
+## HISTÓRICO — CHECKPOINT — G01/G12 FECHAMENTO FORMAL DELIMITADO — 26/11/2026
 
 **Aceite expresso do responsável, Chat 1, 26/11/2026:**
 > Aprovo o fechamento de G01/G12 no escopo documental e comportamental comprovado, aceitando as ressalvas visuais R3–R5 e R7 como limitações registradas, sem repetir os testes.

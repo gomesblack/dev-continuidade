@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — G01/G12 FECHAMENTO FORMAL DELIMITADO (26/11/2026)
+## ESTADO VIGENTE — M-B ACEITE DELIMITADO / PRIORIDADE G07 E D05–D07 (27/11/2026)
+
+- [Relatório Chat 4 M-B v1.0](atividades/CORVO-DEVS/RELATORIO-CHAT4-M-B-v1.0-2026-11-27.md), commit `f3a24fa31804045e8a4f0881b947bd8c007fc966`, e checkpoint de entrega `e4efd358b2b84eacf366521b77d72bd5ddb07175` conferidos. Aceite de inspeção parcial documentada, sete trilhas e 26 AG; lacunas explícitas, sem homologação. Retomada não invasiva autorizada em 26/11 às 19h25 superou suspensão anterior apenas para M-B; rodada de inspeção acessível encerrada.
+- [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md) e [checkpoint CORVO DEVS](atividades/CORVO-DEVS/ESTADO.md): G01/G12 e G02 nos escopos aceitos preservados. Próxima ação única: Chat 3 — Pesquisa e Tecnologia — parecer decisório focalizado G07/D05–D07, identidade autenticada, exclusividade da rota e transporte, usando evidências existentes. Sem criar túnel, executar testes ou modificar ambiente; retorno manual ao Chat 1.
+- D01 aprovada arquiteturalmente; D05–D07, B1–B5, demais portões e H1–H7 preservados. M-C–M-H bloqueadas; nenhuma autorização de implantação/migração. Histórico não constitui ordem vigente.
+
+## HISTÓRICO — G01/G12 FECHAMENTO FORMAL DELIMITADO (26/11/2026)
 
 - [Checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): revisão G01/G12 CONCLUÍDA no escopo documental e comportamental comprovado por aceite expresso do responsável. REG04 aceito nos respectivos escopos; ressalvas visuais R3–R5/R7 aceitas como limitações, não como prova recuperada. P4 e D1–D5 concluídos documentalmente. [Relatório P4](testes/G01-G12-REG04-P4-APLICACAO-2026-11-26.md); parecer-base `cde59c80d4a5fb12cf903eb23133cb3676e01400`.
 - Protocolo v1.2 vigente documentalmente, contrato v1.1.1 aplicado documentalmente NÃO homologado operacionalmente, plano v1.1 referência. G02 documental preservado; demais portões e H1–H7 pendentes nos escopos registrados. Nenhuma homologação integral DEVS NEXO.
@@ -81,13 +87,14 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1, parecer dos Chats 2 e 3](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. D01 aprovada; M-B documental parcial recebida, avanço local suspenso para preservar G01/G12; D05/D06/D07 bloqueiam implantação. G01/G12 concluídos no escopo documental/comportamental por aceite expresso; ressalvas visuais aceitas como limites; P4 concluído documentalmente. M-B permanece suspensa por determinação expressa; seguir checkpoint vigente acima. Registro separado das prioridades operacionais históricas abaixo; não altera G01/G12 nem autoriza implantação.
+**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B v1.0 aceita como inspeção parcial documentada após retomada expressa. D01 arquitetural, D05/D06/D07 bloqueiam implantação. Prioridade G07/D05–D07: parecer consultivo Chat 3; seguir checkpoint vigente. Sem autorização operacional.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
 - **[Encaminhamento Chat 4 — M-B v1.0](atividades/CORVO-DEVS/ENCAMINHAMENTO-CHAT4-M-B-v1.0.md).** Preparado, commit `2b9170006d5d519a73f15295f4e325f2fba040a7`; inspeção somente leitura, sem implantação ou testes operacionais; G01/G12 prioritários.
 
 - **[Relatório Chat 4 M-B parcial v0.1](atividades/CORVO-DEVS/RELATORIO-CHAT4-M-B-v0.1-PARCIAL-2026-11-26.md).** Commit `330ea432870b6c80d489bd23dd9de0b60bc2b195`. Aceite documental parcial pelo Chat 1; Ubuntu não inspecionado, sem novos testes. Retomar M-B local após resolução da prioridade G01/G12 ou compatibilização expressa de agenda.
+- **[Relatório Chat 4 M-B v1.0](atividades/CORVO-DEVS/RELATORIO-CHAT4-M-B-v1.0-2026-11-27.md).** Commit `f3a24fa31804045e8a4f0881b947bd8c007fc966`; aceite delimitado Chat 1, sete trilhas e 26 AG, lacunas explícitas. Relatório v0.1 histórico preservado.
 
 ## RETOMADA PRIORITÁRIA — CORVO GUARDIÃO E COR-MAIL-01 (22/11/2026)
 
