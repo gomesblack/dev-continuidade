@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — M-B: plano ChatGPT confirmado — 27/11/2026
+
+**Evidência:** captura da interface fornecida pelo operador, 27/11 às 05h03, identifica Plus como plano atual, preço exibido US$20/mês. Não guardar captura, dados pessoais ou financeiros. Recursos anunciados de agentes, Codex e conexões não provam disponibilidade específica de MCP personalizado, túnel, permissões Platform ou identidade individual. Conexão documental GitHub demonstrada por leitura/gravação já autorizadas; plugins Alan e NEXO explicitamente invocados nesta rodada e instruções acessíveis, sem prova de roteamento persistente ou autenticação por persona. Não repetir a confirmação do plano; não recomendar upgrade sem necessidade técnica comprovada.
+
+**Fonte pública dirigida, consultada 27/11/2026:** https://help.openai.com/pt-br/articles/12584461-connecting-custom-mcp-servers-in-chatgpt e https://developers.openai.com/api/docs/guides/secure-mcp-tunnels?site_locale=en documentam opção MCP personalizado e Tunnel; presença na documentação não atesta disponibilidade da conta. Tunnel é transporte, não comprovação de identidade técnica do especialista.
+
+**Próxima ação única:** na interface Plugins do ChatGPT, abrir o formulário Adicionar servidor MCP personalizado somente para observar opções de conexão e autenticação, sem salvar, inserir URL/token ou criar app; registrar se a opção Tunnel está visível. Permissões Platform, conectividade efetiva e D05–D07 não verificadas. M-B segue inspeção não invasiva; demais portões e bloqueadores preservados.
+
 ## ADENDO CHAT 4 — M-B: inventário de hardware e Ollama — 27/11/2026
 
 **Evidência atual:** saída sanitizada fornecida pelo operador em inspeção não invasiva. CPU Intel Core i3-3250 a 3,50 GHz, 4 CPUs lógicas; RAM total 15,56 GiB e disponível 12,87 GiB na coleta; sistema de arquivos do driver com 456,35 GiB totais e 228,14 GiB livres; GPU AMD Lexa PRO PCI 1002:699f rev c7, VRAM 2 GiB, variante comercial exata não determinada. Executáveis node e ollama localizados; pacote nodejs 24.22.3-1nodesource1 instalado segundo dpkg, não necessariamente a versão do binário resolvido no PATH. Versão Ollama não identificada por dpkg. Manifestos library/qwen3.5:4b e library/qwen3.5:9b-q4_K_M localizados no diretório padrão /usr/share/ollama/.ollama/models/manifests; demais três locais pesquisados indisponíveis; OLLAMA_MODELS não definido na sessão do operador, não prova configuração do serviço. Integridade dos pesos, aceleração, runtime ativo, versões efetivas e desempenho não verificados. Nenhum daemon iniciado, modelo carregado, benchmark, treino ou download.
