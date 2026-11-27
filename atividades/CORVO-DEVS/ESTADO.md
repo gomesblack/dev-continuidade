@@ -1,5 +1,17 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — LAB-G07-01: etapa 0, precondições de sandbox — 27/11/2026
+
+**Autorização:** exclusiva bancada fictícia conforme encaminhamento de coordenação abaixo, sem instalação, elevação, túnel ou alterações produtivas. Evidências fornecidas pelo operador no chat, não execução remota direta. Captura anterior de 11h57 mostrou formulário fechado e lista de túneis vazia; inspeção M-B não reaberta.
+
+**Precondições observadas:** bwrap, unshare, setpriv e systemd-run disponíveis; firejail/podman não localizados; unprivileged_userns_clone=1, max_user_namespaces=56349, apparmor_restrict_unprivileged_userns=1. Node efetivo v24.22.3. Core original SHA-256 80a7af5c88c9f3bf0f4d7d2940196f4776b8acfe3a7ffc1d0eb0f02ea4cf1263 coincide com referência histórica; baseline MCP stdio original 3fb2d57dfd65f2f53cf1c29b7f36012801672991726bfc811e08534c6e2e2bd3. Destino candidato /home/gomes/.local/state/corvo-devs-labs/LAB-G07-01 inexistente, sem links detectados; ainda não criado.
+
+**Prova de precondição:** Bubblewrap 0.9.0, retorno 0; namespaces user/mnt/pid/net/ipc/uts distintos dos do host; UID interno 1000; CapEff zero; NoNewPrivs=1; home do host e /run/user/1000 não visíveis na sandbox observada. Nenhuma instalação, sudo ou mudança de AppArmor. Isso não demonstra isolamento entre duas identidades nem ausência de todas as rotas. Não considerar UID compartilhado isolado sem fronteiras independentes, ausência de segredos comuns e testes reais de acesso no destino.
+
+**Direção candidata:** dois compartimentos Bubblewrap independentes, sem credenciais reais, com canais de comunicação dedicados e autoridade fora do alcance dos participantes; avaliar possibilidade de impedir criação de namespaces aninhados e herança de descritores, restringir montagens e rede. Não tratar desenho como implementação.
+
+**Próxima ação única:** inspeção estática dirigida das interfaces Core/MCP stdio, versão de protocolo declarada, dependências e referências a configuração/rotas, além de verificar suporte local do Bubblewrap às opções necessárias, sem executar módulos originais. Depois definir fronteiras, recursos FA/FB e credenciais efêmeras, conferir precondições e só então preparar cópia de bancada. L0–L6 não iniciados, nenhum diretório criado, G07/D05–D07 e B1–B5 preservados. Nenhuma M-C–M-H liberada em bloco.
+
 ## ADENDO DE COORDENAÇÃO — LAB-G07-01 AUTORIZADO / ENCAMINHAMENTO CHAT 4 — 27/11/2026
 
 **Autorização expressa do responsável neste Chat 1:**
