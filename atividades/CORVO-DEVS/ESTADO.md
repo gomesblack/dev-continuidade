@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — M-B: inventário de hardware e Ollama — 27/11/2026
+
+**Evidência atual:** saída sanitizada fornecida pelo operador em inspeção não invasiva. CPU Intel Core i3-3250 a 3,50 GHz, 4 CPUs lógicas; RAM total 15,56 GiB e disponível 12,87 GiB na coleta; sistema de arquivos do driver com 456,35 GiB totais e 228,14 GiB livres; GPU AMD Lexa PRO PCI 1002:699f rev c7, VRAM 2 GiB, variante comercial exata não determinada. Executáveis node e ollama localizados; pacote nodejs 24.22.3-1nodesource1 instalado segundo dpkg, não necessariamente a versão do binário resolvido no PATH. Versão Ollama não identificada por dpkg. Manifestos library/qwen3.5:4b e library/qwen3.5:9b-q4_K_M localizados no diretório padrão /usr/share/ollama/.ollama/models/manifests; demais três locais pesquisados indisponíveis; OLLAMA_MODELS não definido na sessão do operador, não prova configuração do serviço. Integridade dos pesos, aceleração, runtime ativo, versões efetivas e desempenho não verificados. Nenhum daemon iniciado, modelo carregado, benchmark, treino ou download.
+
+**Parecer:** capacidade de CPU/VRAM limitada para inferência local; manter 4B referência provisória e 9B candidato a comparação futura, sem seleção definitiva ou contratação. Não presumir compatibilidade GPU nem dimensionar treinamento a partir de RAM livre. Trilha D inventariada no alcance delimitado, lacunas explicitadas.
+
+**Próxima ação única:** trilha E, verificar na interface da conta, somente leitura, plano ChatGPT e disponibilidade de recursos de integração relevantes (plugins/conexões e opção Tunnel, se visível), sem alterar configurações, criar apps, tokens ou túneis. Não solicitar segredos nem acessar Drive. Preservar G01/G12 e G02 nos escopos aceitos; D05–D07, B1–B5, H1–H7 e M-C–M-H inalterados.
+
 ## ADENDO CHAT 4 — M-B: conclusão delimitada da leitura COR-MAIL — 27/11/2026
 
 **Evidência:** operador apresentou composição app.mjs linhas 68–73 e chamadas de lockedEffect no serviço durável, linhas 176 (envio), 192 (resposta), 242 (encaminhamento). Nos três trechos, a chamada está dentro de tx e antes da escrita correspondente ou de suas verificações finais. A composição principal exige barreira de efeitos; admite construção do host recebendo db ou fornecimento de host preexistente. Não há prova de vínculo obrigatório entre conexões host/writer, nem de cobertura de todos os efeitos. A opção de compatibilidade sem barreira no serviço durável mantém B3; B1/B3 críticos preservados. B2/B4/B5 permanecem pendentes. Preservar autoridade produtiva bloqueada. Não reclassificar como validação operacional; não repetir as buscas já realizadas sem mudança ou necessidade específica.
