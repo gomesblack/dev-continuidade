@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — M-B: interface MCP personalizado e Tunnel — 27/11/2026
+
+**Evidência visual do operador:** captura às 09h38 do formulário Adicionar servidor MCP personalizado na conta Plus, com alternativas URL do servidor e Túnel, campo tunnel_... vazio, OAuth exibido e configurações avançadas OAuth visíveis. Confirma disponibilidade visual das opções; não comprova criação, associação, conexão, descoberta de ferramentas, autenticação individual ou autorização efetiva. Captura não armazenada no GitHub. Nenhuma configuração salva ou credencial criada.
+
+**Verificação documental dirigida (27/11/2026):** https://developers.openai.com/api/docs/guides/secure-mcp-tunnels — túnel privado por HTTPS de saída; cliente local pode alcançar servidor stdio ou HTTP; permissões organizacionais Platform distintas das permissões ChatGPT: Tunnels Read para visualização, Read+Manage para criação/edição, Read+Use para uso. A associação ao workspace também é necessária. OAuth do servidor e identidade técnica por especialista não são garantidos pelo transporte. Túnel permanece candidato, sem seleção definitiva ou mudança de fluxo. Compatibilidade com MCP stdio existente, cliente local, custo e direitos efetivos não demonstrados. D05–D07, B1–B5 e demais portões preservados.
+
+**Próxima ação única:** encerrar formulário sem salvar; consultar em aba separada https://platform.openai.com/settings/organization/tunnels apenas para observar se a organização existente permite visualização da seção ou informa restrição. Se houver onboarding/ausência de conta, parar e registrar limitação; não criar conta, túnel, chave, app ou modificar permissões. Ocultar IDs, e-mails e segredos em eventual captura. Não repetir inspeção visual ChatGPT. Trilha E parcialmente concluída; F/G e relatório final ainda pendentes.
+
 ## ADENDO CHAT 4 — M-B: plano ChatGPT confirmado — 27/11/2026
 
 **Evidência:** captura da interface fornecida pelo operador, 27/11 às 05h03, identifica Plus como plano atual, preço exibido US$20/mês. Não guardar captura, dados pessoais ou financeiros. Recursos anunciados de agentes, Codex e conexões não provam disponibilidade específica de MCP personalizado, túnel, permissões Platform ou identidade individual. Conexão documental GitHub demonstrada por leitura/gravação já autorizadas; plugins Alan e NEXO explicitamente invocados nesta rodada e instruções acessíveis, sem prova de roteamento persistente ou autenticação por persona. Não repetir a confirmação do plano; não recomendar upgrade sem necessidade técnica comprovada.
