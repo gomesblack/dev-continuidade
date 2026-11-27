@@ -1,6 +1,10 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — PARECER G07/D05–D07 PREPARADO — 27/11/2026
+## CHECKPOINT ATUAL — G07 / LAB-G07-01 PARECER FAVORÁVEL — 27/11/2026
+
+Entrega Chat 3 521b2d7b8b3b39eeccc74d105212adeaec63a27e e [parecer G07/D05–D07 v1.0](../CORVO-DEVS/PARECER-CHAT3-G07-D05-D07-v1.0-2026-11-27.md) conferidos, conteúdo idêntico ao commit de origem 92fb0e592dc6ed03367a97c201b7812646dff8f6. Coordenação favorável à arquitetura candidata Executor autenticado/Gateway obrigatório/stdio inicial; Tunnel condicionado, fallback manual não aprovado. LAB-G07-01 L0–L6 tecnicamente favorável, PREPARADO, não executado; autorização específica pendente. Condições e limites no [checkpoint CORVO](../CORVO-DEVS/ESTADO.md): bancada local descartável com duas identidades/recursos sintéticos, controles reais, zero dados/credenciais reais, sem driver produtivo, instalações ou alterações do host sem aprovação própria. G07 e D05–D07 não homologados, B1–B5 e demais G/H preservados; M-C–M-H não liberadas, G01/G12 e G02 nos escopos aceitos, M-B parcial aceito. Próxima ação única: responsável autorizar LAB-G07-01 neste Chat 1 antes de encaminhamento manual ao Chat 4. Nenhum teste, túnel ou alteração operacional. Baseline blob d63a6c6bc882fa7fa313687b938d050a80fb5151.
+
+## HISTÓRICO — PARECER G07/D05–D07 PREPARADO — 27/11/2026
 
 [Entrega Chat 3 → Chat 1](../CORVO-DEVS/PARECER-CHAT3-G07-D05-D07-v1.0-2026-11-27.md), commit `92fb0e592dc6ed03367a97c201b7812646dff8f6`, blob `0c9ccb22f9e9b657a9cd0e9011188ec8ebc8415d`, conferidos. Recomendação local-first: identidade técnica individual no Executor, Gateway obrigatório, stdio para primeira prova, túnel posterior condicionado; fallback externo manual se origem exclusiva do plugin não puder ser provada, sujeito à decisão expressa. LAB-G07-01 candidato isolado, não executado. G07/D05–D07 seguem bloqueantes; não liberar corpus/efeitos. G01/G12 e G02 aceites delimitados preservados, demais G/H, B1–B5 e M-C–M-H inalterados. Nenhum teste ou alteração operacional.
 
