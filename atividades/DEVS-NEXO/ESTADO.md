@@ -1,6 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — ORDEM DOS PORTÕES APÓS ACEITE M-B DELIMITADO — 27/11/2026
+## CHECKPOINT ATUAL — PARECER G07/D05–D07 PREPARADO — 27/11/2026
+
+[Entrega Chat 3 → Chat 1](../CORVO-DEVS/PARECER-CHAT3-G07-D05-D07-v1.0-2026-11-27.md), commit `92fb0e592dc6ed03367a97c201b7812646dff8f6`, blob `0c9ccb22f9e9b657a9cd0e9011188ec8ebc8415d`, conferidos. Recomendação local-first: identidade técnica individual no Executor, Gateway obrigatório, stdio para primeira prova, túnel posterior condicionado; fallback externo manual se origem exclusiva do plugin não puder ser provada, sujeito à decisão expressa. LAB-G07-01 candidato isolado, não executado. G07/D05–D07 seguem bloqueantes; não liberar corpus/efeitos. G01/G12 e G02 aceites delimitados preservados, demais G/H, B1–B5 e M-C–M-H inalterados. Nenhum teste ou alteração operacional.
+
+**Próxima ação única:** Chat 1 apreciar o parecer e decidir sobre autorização específica do laboratório pelo responsável; não retomar Chat 4 antes disso. Histórico abaixo não constitui ordem vigente.
+
+
+## HISTÓRICO — ORDEM DOS PORTÕES APÓS ACEITE M-B DELIMITADO — 27/11/2026
 
 G01/G12 concluídos no escopo documental/comportamental aceito em 26/11, G02 homologado apenas documentalmente. Aceites e ressalvas originais preservados. Autorização expressa posterior de retomada M-B não invasiva (26/11, 19h25, registrada no CORVO) superou a suspensão anterior exclusivamente para inspeção; [relatório M-B v1.0](../CORVO-DEVS/RELATORIO-CHAT4-M-B-v1.0-2026-11-27.md), commit f3a24fa31804045e8a4f0881b947bd8c007fc966, aceito pela coordenação como inspeção parcial documentada, sete trilhas e 26 AG, nenhuma nova validação operacional. Rodada de inspeção acessível encerrada, lacunas remanescentes explícitas, sem declarar inventário exaustivo.
 
