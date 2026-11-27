@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — M-B: contexto Gateway e inspeção estática COR-MAIL — 27/11/2026
+
+**Gateway:** operador apresentou metadados dos caminhos: home 750; .local, share e corvo-guardiao 700; MCP 664; mesmo UID/GID 1000, nenhum link nos elementos examinados. Bits convencionais dos diretórios superiores restringem travessia de outros usuários; ACL efetiva, privilégios especiais e isolamento entre executores no mesmo UID não verificados. Nenhuma instância identificada na busca delimitada em /proc pelos três nomes de scripts do usuário; não prova ausência global de serviços. Não alterar permissões.
+
+**COR-MAIL:** busca estática atual confirmou ocorrências da barreira MAIL_VERIFIED_AUTHORITY_REQUIRED (linha 6 do módulo de autoridade), composição com requireEffectFence:true (app.mjs, linha 72), default false no serviço durável (linha 15), revalidação no serviço e host, e comandos transacionais. Leitura delimitada das linhas 12–50 e 80–105 do serviço durável confirmou: quando exigida, ausência de função de barreira bloqueia; quando opcional e ausente, lockedEffect retorna sem essa revalidação; quando presente, somente retorno estritamente true é aceito. Fluxo de transação prevê BEGIN IMMEDIATE, COMMIT, ROLLBACK e bloqueio de instância em estado incerto. Comentário sobre uso sintético legado não impõe isolamento. Não demonstrada identidade obrigatória da conexão do host e writer nem cobertura de todos os efeitos. B1/B3 críticos permanecem; B2/B4/B5 pendentes. Não reproduzir código operacional no GitHub. Nenhum teste de comportamento ou abertura de banco.
+
+**Próxima ação única:** leitura estática dirigida da composição do host e writer no app.mjs e das chamadas de lockedEffect no serviço durável, para identificar vínculos e cobertura aparente; não executar módulos. Depois avaliar lacunas e avançar na inspeção M-B. Demais portões e restrições inalterados.
+
 ## ADENDO CHAT 4 — M-B: inventário local parcial do driver e Gateway — 27/11/2026
 
 **Evidência:** saídas de comandos de leitura estática fornecidas pelo operador no chat, não execução direta pelo assistente. Driver: package.json na raiz não encontrado (FileNotFoundError); busca limitada até profundidade 3, excluindo diretórios de dados/dependências/privados, não encontrou os manifestos pesquisados. app.mjs presente, seis importações node: e dez locais identificadas. Os dez arquivos locais referenciados estão presentes; busca por expressão regular não detectou importações externas diretas nos onze arquivos examinados. Não prova ausência de dependências transitivas/dinâmicas, versão de runtime ou funcionamento. Quatro módulos mail, Ollama e host sintético identificados. Não acessou Drive.
