@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — M-B: conclusão delimitada da leitura COR-MAIL — 27/11/2026
+
+**Evidência:** operador apresentou composição app.mjs linhas 68–73 e chamadas de lockedEffect no serviço durável, linhas 176 (envio), 192 (resposta), 242 (encaminhamento). Nos três trechos, a chamada está dentro de tx e antes da escrita correspondente ou de suas verificações finais. A composição principal exige barreira de efeitos; admite construção do host recebendo db ou fornecimento de host preexistente. Não há prova de vínculo obrigatório entre conexões host/writer, nem de cobertura de todos os efeitos. A opção de compatibilidade sem barreira no serviço durável mantém B3; B1/B3 críticos preservados. B2/B4/B5 permanecem pendentes. Preservar autoridade produtiva bloqueada. Não reclassificar como validação operacional; não repetir as buscas já realizadas sem mudança ou necessidade específica.
+
+**Estado:** leitura estática delimitada COR-MAIL concluída com lacunas explícitas; driver e Gateway inventariados no escopo anterior. Sem abertura de bancos, execução de aplicação ou alteração de arquivos locais. Nenhuma nova homologação. G01/G12 e G02 nos escopos aceitos preservados; demais portões, D05–D07, B1–B5, H1–H7 e M-C–M-H inalterados.
+
+**Próxima ação única:** inventário de hardware, capacidade disponível e metadados da instalação/modelos Ollama por leitura não invasiva no Ubuntu. Não iniciar daemon, executar inferência, baixar modelos, treinar ou realizar benchmark. Registrar limites da descoberta (locais padrão, permissões e VRAM quando identificável).
+
 ## ADENDO CHAT 4 — M-B: contexto Gateway e inspeção estática COR-MAIL — 27/11/2026
 
 **Gateway:** operador apresentou metadados dos caminhos: home 750; .local, share e corvo-guardiao 700; MCP 664; mesmo UID/GID 1000, nenhum link nos elementos examinados. Bits convencionais dos diretórios superiores restringem travessia de outros usuários; ACL efetiva, privilégios especiais e isolamento entre executores no mesmo UID não verificados. Nenhuma instância identificada na busca delimitada em /proc pelos três nomes de scripts do usuário; não prova ausência global de serviços. Não alterar permissões.
