@@ -1,5 +1,13 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — LAB-G07-01: Core de trabalho e contrato de decisão — 27/11/2026
+
+**Evidência do operador:** cópia de trabalho do Core íntegra, verificação de sintaxe Node v24.22.3 OK; originais e referências reconferidos intactos. Nenhuma execução do módulo ou abertura de banco nessa operação. Contrato restante observado: decisão exige ator verificado, nonce correspondente, estado PENDING e prazo; transição APPROVED→EXECUTING condicional; recuperação marca EXECUTING como UNKNOWN; API retornada oferece requestAccess, getRequestStatus, decide, executeApproved e recoverInterruptedExecutions. Esses mecanismos não demonstram política por recurso ou revogação no efeito. Nenhum trecho operacional copiado ao GitHub.
+
+**Decisão de bancada:** preservar Core de trabalho sem alterações; extrair parser/handshake e tratamento de linhas do adaptador MCP de referência, substituindo bootstrap e despacho por interface exclusivamente sintética de leitura. Acrescentar operação de execução ao adaptador de bancada, não ao original. Autoridade separada dos dois participantes por sandbox, canais stdio dedicados mediados por launcher confiável; vínculo do principal pelo canal e credencial efêmera conferida server-side. Aprovação fictícia do operador fora da interface MCP, política por principal/recurso deny-by-default e versão de grant revalidada no efeito, callback de destino com leitura real de fixtures locais e ledger mínimo. Não simular Discord produtivo nem afirmar que o adaptador original íntegro foi testado. SQLite somente em memória da bancada, sem banco produtivo. A/B, autoridade e launcher não herdam credenciais reais.
+
+**Próxima ação única:** preparar arquivos de trabalho da autoridade e do adaptador de bancada, com conferência estática e de sintaxe, sem execução; em seguida preparar launcher e fixtures efêmeras, conferir montagem/canais/recuperação, então executar L0–L6 de forma controlada. Nenhum teste L0–L6 executado; G07/D05–D07 e B1–B5 preservados. Não instalar, elevar privilégios, conectar rede externa ou alterar originais.
+
 ## ADENDO CHAT 4 — LAB-G07-01: referências da bancada preparadas — 27/11/2026
 
 **Evidência do operador:** diretório autorizado /home/gomes/.local/state/corvo-devs-labs/LAB-G07-01 criado em modo 0700; duas cópias de referência Core/MCP em modo 0400, hashes idênticos às baselines registradas e originais reconferidos intactos. Não foram copiados arquivos separados de credenciais/configurações ou bancos; nenhum módulo executado. Não presumir ausência de literais sensíveis no conteúdo integral das cópias, que permanecerão locais e não serão montadas nos participantes nem publicadas.
