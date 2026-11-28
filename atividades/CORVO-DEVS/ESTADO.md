@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — CORRIGIDO-01 COMPARATIVO 5/5 PASS / COMPLEMENTOS PENDENTES — 28/11/2026
+
+Mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e vigente. Baseline 340e406d479e814c7018dd751542ae2f6bc03fff e patch isolado b8269d1a066412bb191383c2e46cba2f52dda1ee preservados. Baseline documental anterior: blob 4d115573d1db8609d60bbbe977955f38c539d932. Fonte: saída sanitizada do operador, não execução independente.
+
+COR-MAIL-B1-B3-01: corrigido-01 reutilizou runner e schemas idênticos ao baseline, hashes patch configurados, sandbox PASS (seis namespaces distintos, capabilities zero, NNP=1, montagens e hashes 4/4 conferidos antes da importação, Node v24.22.3). POSITIVE aceito e uma mensagem persistida; B1-SPLIT e B1-REVOKED negados no construtor MAIL_AUTHORITY_CONNECTION_MISMATCH; B3-DEFAULT e B3-STRICT negados no construtor MAIL_EFFECT_FENCE_REQUIRED. Testemunha SQLite independente: quatro negativos sem threads, mensagens, operações ou referências de mailbox no writer, nem efeitos nos bancos auth divergentes; todos quick_check ok, zero violações FK. Antes→depois mensagens: POSITIVE 1→1, B1-SPLIT 1→0, B1-REVOKED 1→0, B3-DEFAULT 1→0, B3-STRICT 0→0. COMPARATIVO_5_DE_5=PASS, STATUS_EXECUCAO=0. Originais, patch, baseline e fixtures preservados. Relatório local evidence/corrigido-01/resultado.json SHA-256 2a7def5b9e86a7437042ecd2f44287768951fe12ebf012741b5e46be7592fb3a informado pelo operador.
+
+Estado: VALIDADO no alcance dos cinco cenários sintéticos de envio; B1 configuração divergente e B3 ausência bloqueadas, controle positivo preservado. B1-REVOKED pós-patch interrompe no construtor antes da revogação (grant ativo em ambos os bancos), não prova revogação entre concessão e efeito em configuração legítima. Sem homologação integral ou produtiva. Pendentes: revogação comprometida antes do efeito após autorização prévia, configuração explicitamente inválida e cópia de host sem identidade legítima, retornos inválidos/exceção do fence (distinguir injeção de falhas em derivado de teste e execução do módulo real), reply/forward e inventário dos consumidores, rollback delimitado e integridade final. Guarda produtiva, B2/B4/B5 e demais bloqueios preservados; sem banco produtivo aberto, alteração produtiva ou instalação.
+
+Próxima ação única: extensão de regressão isolada com banco novo, host real compartilhado e revogação efetivamente commitada entre autorização prévia e início da transação de efeito, além de negativas de configuração e falhas da barreira; conservar módulos corrigidos e evidências, registrar limites de instrumentação. Depois ampliar cobertura de reply/forward. Não repetir baseline ou M-B/LAB/Desktop/Tunnel. Histórico abaixo preservado.
+
 ## ADENDO CHAT 4 — PATCH ISOLADO B1/B3 APLICADO / VALIDAÇÃO FUNCIONAL PENDENTE — 28/11/2026
 
 Mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e vigente; baseline-01 concluído registrado no commit 340e406d479e814c7018dd751542ae2f6bc03fff. Baseline documental anterior: blob 90b95b5c4f4296f985232b30054eb24e7d1ec053. Fonte: saída do comando apresentada pelo operador, não execução independente.
