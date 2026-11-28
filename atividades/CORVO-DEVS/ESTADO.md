@@ -1,5 +1,17 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — Proposta focalizada D07 1.0.2 preparada documentalmente — 28/11/2026
+
+**Entrega:** [Proposta Chat 4 — resolução portátil D07 1.0.2](PROPOSTA-CHAT4-D07-RESOLUCAO-1.0.2-v1.0-2026-11-28.md), commit b47bb753713c9e1fadd6f3c2e33d6df271341940, blob 46bd88cd90df34cf66146905d7c5513696ce840d, commit e releitura no commit/main verificados. Mandato c18bcbb1c3040947fc1d93c5e7dafc201a7eb63d. Proposta consultiva e plano, não implementação.
+
+**Decisão proposta:** manter formato portátil, stdio, revisão MCP 2025-11-25, único tool discovery-only e servidor idêntico a 1.0.1. Normalizar command para ./entrypoint relativo contido e cwd para ${PLUGIN_ROOT}; preferir adaptador mínimo executável com intérprete fixo /usr/bin/python3, sem PATH arbitrário, delegação fechada ao launcher na origem nova. Destino candidato separado D07-P2-RESOLUCAO-1.0.2, gate próprio inicialmente ausente, ledgers próprios; P1 e 1.0.1 preservados e seus gates sempre ausentes. Raiz do pacote/cache não é raiz de autorização. Nenhum relaxamento de bwrap, guardas, revisão ou bloqueio funcional; nenhuma fixture. Decisões de desenho do Chat 4, sujeitas a revisão/aceite. Sem migração legado por inferência.
+
+**Lacunas:** $schema e campos/env integrais originais, fonte integral do launcher, suporte de executabilidade/shebang no cache e normalizador efetivo do Desktop não comprovados. Comando/cwd absolutos divergentes do contrato público são hipótese prioritária, não causa demonstrada. Antes de implementar, leitura específica dos arquivos 1.0.1 e validação estática completa; se os mecanismos não puderem ser preservados, parar. Nenhuma operação local realizada.
+
+**Plano futuro condicionado:** V102-A preparação estática de derivado separado, schemas oficiais e negativos semânticos; V102-B instalação única e comparação cache/manifestos, todos gates ausentes; V102-C exclusivamente descoberta com autorização própria, gate novo discovery até 15 min e uma tarefa Work, eventos reais correlacionados de launcher/fronteira/initialize/tools/list e zero CALL_ATTEMPT; V102-D revogação/reversão delimitada, baseline/14 hashes/backup preservados. Não confundir normalizador simulado com runtime, nem reversão com P4; sem retries cegos. Nenhuma etapa executada ou autorizada por inferência.
+
+**PRÓXIMA AÇÃO ÚNICA:** encaminhar manualmente ao Chat 1 para revisão e eventual autorização específica V102-A, sem instalação/servidor/tarefa Work. P2 parcial, D07 não homologado, P3–P4 bloqueadas; G07/D05–D07 bloqueantes, B1/B3 críticos e B2/B4/B5 pendentes, D01 arquitetural, D02/03/04/08 propostas, G01/G12/G02/M-B/LAB/P0/P1 nos escopos aceitos; demais G/H/V/AG e IDs preservados, H1–H7 não autorizados, M-C–M-H não liberadas em bloco. Work candidato, Tunnel condicionado, fallback não aprovado. Índice e checkpoint global permanecem sob coordenação. Histórico abaixo preservado.
+
 ## ADENDO DE COORDENAÇÃO — INSPEÇÃO INSTALADA ACEITA / DIVERGÊNCIA DE RESOLUÇÃO MCP PORTÁTIL / PROPOSTA FOCALIZADA — 28/11/2026
 
 **Recebimento verificado:** [parecer inspeção instalada D07](PARECER-CHAT4-D07-INSPECAO-INSTALADA-v1.0-2026-11-28.md), commit 5c3adbf76b2786946b5ea5836093c03db96771e2, blob b5974d5b27c49ec1db4240257814a57441760348; checkpoint de entrega added46dea1ad3b4d48cb21580bbc4039ccb2267, blob 730c3bb8074accdb2222f8c860732a1351d9359c, ambos iguais no commit/main. Mandato 9135b5746bfec26c94f701b20ef291b50a4c7625. Evidência local relatada pelo operador, coordenação sem inspeção independente do Ubuntu ou JSON bruto.
