@@ -1,5 +1,24 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — PRESERVAÇÃO DOS QUATRO CHATS CONCLUÍDA — 28/11/2026
+
+**Aceite do Chat 1:** missão de preservação documental compartilhável CONCLUÍDA, sem promoção de homologação operacional. Baseline imediatamente anterior: blob `bbc7faf38d54c1bcd62ceef566380fa2dd9cc4be`. Repositório privado e branch main conferidos; histórico integral preservado.
+
+| Chat | Escopo | Commit de preservação conferido | Blob naquela entrega |
+|---|---|---|---|
+| 1 | Arquitetura, coordenação e retomada | `526951481dd7b5dda347f4e3ea45ef9e656c4322` | `499cdb2a7582d840c5533d27de05a6cee0240a73` |
+| 2 | Ecossistema, identidades, memória e Porta-Voz | `eccb7e87ceaee6155d1794a94929f61b01764aa6` | `ba3a2cc883d777a750003af936cfbfeaf30d310d` |
+| 3 | Pesquisa, tecnologia, integração e segurança | `023178d86c372ca976ddb5142905fa56fef49740` | `87f7d96a35b62dc621467ad8c870fed4c6e68dce` |
+| 4 | Inspeções, engenharia, testes e reversões | `ecce928c0e7a801562ef2f0122f59106eb6647fb` | `bbc7faf38d54c1bcd62ceef566380fa2dd9cc4be` |
+
+**Verificação pela coordenação:** nas respectivas rodadas, commits 2–4 e conteúdo em main conferidos por leitura e comparação integral com a versão imediatamente anterior. Inserções de 28.425, 41.048 e 26.182 caracteres (contagem de string), respectivamente, sem remoção ou alteração de texto anterior; somente ESTADO.md modificado em cada entrega. A memória Chat 4 contém referência a 15 documentos técnicos cuja conferência original/main foi relatada pelo Chat 4, não repetida integralmente pela coordenação. Aceite de preservação, não certificação independente de cada evidência operacional. Recuperação limitada ao histórico acessível e fontes compartilháveis, não exportação integral de mensagens nem auditoria direta dos originais privados NotebookLM. Recuperação histórica complementar Chat 1: texto do Documento Mestre v0.1 reproduzido no PDF recebido e memória candidata foram confrontados com decisões posteriores; onze critérios originais recuperados sem substituir a Matriz ou declarar auditoria literal integral. Os 12 componentes, 26 AG, 8 D, 23 V e referências aos 90 IDs históricos permanecem preservados; nomes e espécies candidatos, não aprovação definitiva.
+
+**Reconciliação:** G01/G12 encerrados exclusivamente no escopo documental/comportamental aceito (REG04 e P4-D1–D5; ressalvas visuais preservadas), G02 recuperação documental. D01 aprovada arquiteturalmente, implementação/validação pendentes. D02/D03/D04/D08 propostas; D05/D06/D07/G07 bloqueantes. M-B inspeção parcial aceita, LAB/complemento aceitos no cenário delimitado; não repetir. P0/P1/V102-A e reversão V102-D aceitos em seus escopos; P2/V102-B parciais; F1/V102-C/P3–P4 bloqueadas. Desktop/Tunnel suspensos até nova evidência material ou decisão específica. Não aprovar fallback automaticamente. Nenhuma mudança de arquitetura, operação Ubuntu, acesso Drive, nova investigação ou teste nesta rodada. Memórias Git não são memória nativa, ACL, sincronização automática ou corpus de persona.
+
+**Próxima ação única da coordenação:** obter autorização específica do responsável para Chat 4 preparar e executar bancada isolada COR-MAIL B1/B3 conforme checkpoint vigente no INDICE.md e DEVS-NEXO/ESTADO.md (blobs `7d18c640de309082345c1541f91988869649e5be` e `47cb552af312a46b68982d2a00bfaaac5623c250`). Cópia mínima dos módulos pertinentes, fixtures/banco sintético novo, Patch 07 candidato apenas se disponível/compatível; correção e execução exclusivamente na bancada. Critérios: host/writer divergentes negados, fence ausente ou inválido negado, revogação anterior ao efeito impede efeito, positivo autorizado observado, testemunha no destino confirma ausência de efeitos nas negativas, integridade dos originais e rollback delimitado. Não modificar driver, abrir SQLite produtivo, alterar bloqueador MAIL_VERIFIED_AUTHORITY_REQUIRED, gerar credenciais produtivas, instalar ferramentas, acessar corpus/Drive ou integrar sistemas externos. B1/B3 de bancada não homologam produção nem liberam B2/B4/B5 ou outros portões; H1–H7 e M-C–M-H não liberados em bloco. Autorização operacional PENDENTE. Após autorização explícita, encaminhar mandato ao Chat 4, sem reiniciar pareceres ou inspeções suficientes.
+
+**Histórico abaixo preservado integralmente.** A etapa de preservação das quatro memórias está encerrada; os registros anteriores que a descrevem como pendente são históricos. Não duplicar arquivos nem criar tarefa adicional de preservação.
+
 ## ADENDO CHAT 1 — RETOMADA E PRESERVAÇÃO DAS QUATRO MEMÓRIAS — 28/11/2026
 
 **Origem:** nova conversa Chat 1, leitura real do GitHub privado na branch main. **Escopo:** exclusivamente continuidade e coordenação documental, sem autorização de alteração local. **Baseline anterior:** blob `907caa83dbb33d4f575a6b4ef3e2fa4a3923c740`; histórico preservado integralmente abaixo.
