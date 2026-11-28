@@ -1,3 +1,27 @@
+## BLOQUEIO B4 — INSUFICIÊNCIA DA REPRESENTAÇÃO EXISTENTE / SEM ALTERAÇÃO — 28/11/2026
+
+**Estado:** INSPEÇÃO FOCALIZADA CONCLUÍDA; B4 BLOQUEADO ANTES DE ALTERAÇÃO. Política aprovada e mandato operacional continuam válidos, mas o próprio mandato exige interrupção quando representação, proveniência ou vínculo forem insuficientes e proíbe alteração de schema. Nenhum diretório B4 foi criado; nenhum módulo, banco ou schema foi alterado; nenhum SQLite foi aberto.
+
+**Proveniência e integridade:** inspeção local da fonte de leitura `~/.local/state/corvo-devs-labs/COR-MAIL-B1-B3-01/work`. Os quatro SHA-256 conferidos coincidem com a versão B1/B3 aceita: `mail-trusted-host.mjs` a943b478b2a791eeb36c6cf4f993857aecbe3be4655ef3a95dfb2a03537244df; `mail-durable.mjs` ad4084a2f4e5060040c1b8eb64b2188cda78e6611e99d0995aedde445162e035; `mail-access.mjs` a3bfb7dbab5817177a848b71e33bfe66bd73998ca377a5b64267d51082827a51; `mail-auth-schema.mjs` 66292c3d237a096034e470192ef911f88ccb98d6e941cf0cf32583f38a5d9208. Saída de inspeção estática recebida em 28/11/2026: 47 arquivos examinados, 9 mutações SQL literais localizadas, nenhuma gravação em `mail_auth_forward_consents`; gravações de `mail_auth_grants` observadas apenas no fixture Stage 05. Limite: busca estática no escopo examinado, não prova inexistência de serviço administrativo externo ou SQL dinâmico fora dele.
+
+**Evidência técnica:**
+- `mail_auth_forward_consents` contém `source_thread_id`, `source_message_id`, `recipient_subject_id`, `authorizing_subject_id`, `active`, `policy_epoch`; PK `(source_message_id,recipient_subject_id)`. Não há ID/revisão persistente individual, vínculo explícito com a concessão de autoridade, escopo/ação independente nem validade temporal na linha.
+- `mail_auth_grants` tem PK `(subject_id,action,resource_id)`, `policy_epoch` e `active`, sem identidade/revisão individual ou ligação persistida à concessão derivada.
+- Não foi encontrado fluxo de emissão/revogação de consentimento nem mutação de grants no código examinado. O DDL e a tabela de eventos append-only, por si sós, não fornecem relação canônica entre a concessão corrente e um evento/ID de reconcessão.
+- Em `mail-trusted-host.mjs:113-122`, `disclosureCurrent` exige `original.sender_id === consent.authorizing_subject_id`; a política B4 aprovada define que o outorgante é quem possui competência para conceder e não precisa ser o autor da mensagem.
+- O mesmo predicado compara `consent.policy_epoch` com `row.policy_epoch` do solicitante do encaminhamento e não consulta a identidade/competência atual do outorgante nem a autorização exata que fundamentou a concessão.
+- `mail-durable.mjs:221-255` usa esse predicado antes do encaminhamento e repassa o contexto à barreira transacional; a barreira B1/B3 não supre a ausência de proveniência e identidade da concessão B4.
+
+**Confronto normativo:** política B4 aprovada no commit `cffd5b23755c189e70882b97f4759da9fe8defb1`, parecer `9f22841b6b1d7e60822007fcd7112bc4a7739f98`, mandato `db5894e12ccdb20e9c89f2be7ff16bca8c329cfe`. Requisitos incompatíveis com a representação demonstrada: invalidação terminal por perda confirmada de autoridade; distinção de escopos e direitos independentes; reconcessão autenticada com ID/revisão novo e não reutilizável; vínculo imutável entre concessão e autoridade competente; auditoria correlacionada; não ressurreição ABA. Não é seguro inventar que `mail_events.event_id` substitui um vínculo ausente nem reinterpretar `policy_epoch` sem contrato de emissão/revogação.
+
+**Veredito:** schema/contratos existentes NÃO demonstram capacidade suficiente para B4 sem extensão ou protocolo de proveniência que não existe no código examinado. A execução deve permanecer parada antes de criar cópia executável, alterar código ou inicializar banco sintético para B4. Não executar T01–T11 enquanto o bloqueio não for resolvido. B1/B3 permanecem preservados e aceitos na bancada; produção continua não homologada; guarda `MAIL_VERIFIED_AUTHORITY_REQUIRED` intacta. O09/O10 originais não foram disponibilizados nesta inspeção e não foram presumidos.
+
+**Decisão necessária da coordenação Chat 1:** avaliar a evidência e deliberar separadamente se autoriza uma extensão mínima de schema/proveniência, com contrato de emissão/revogação e plano de compatibilidade/rollback. A autorização operacional atual não autoriza alteração de schema; portanto não há autorização para prosseguir com implementação B4 sob a restrição atual. Não criar migration, tabela, coluna, trigger, índice, evento oficial ou código alternativo por inferência.
+
+**Próxima ação única:** encaminhar este bloqueio documentado à coordenação Chat 1 para decisão de arquitetura/escopo. Após decisão, retomar somente dentro de novo mandato explícito, preservando integralmente B1/B3 e o estado desta inspeção.
+
+---
+
 # COR-MAIL-01 — ESTADO PRINCIPAL DE CONTINUIDADE
 
 ## CHECKPOINT ATUAL — MANDATO B4 AUTORIZADO / SEM ALTERAÇÃO DE SCHEMA — 28/11/2026
