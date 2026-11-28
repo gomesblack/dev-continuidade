@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — BANCADA COR-MAIL B1/B3 RECUPERADA / INTEGRIDADE PRÉ-BASELINE — 28/11/2026
+
+Mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e e transição c4310e973d753c8e7267b5071e41e77519014b84 recuperados em main, memória individual Chat 4 e quatro estados consultados. Baseline documental anterior: blob 73ae7656b5f1c0ca66aa62dc3e169d318520e284. Autorização vigente exclusivamente na bancada.
+
+Evidência do operador: inventário por metadados localizou ~/.local/state/corvo-devs-labs/COR-MAIL-B1-B3-01, original/ (quatro módulos 0400), work/ (quatro módulos 0600), fixtures/ e evidence/ vazios na listagem, inventario.json 0400. Nenhum artefato visível baseline-01; não prova que nunca houve tentativa. Segunda saída: quatro módulos mail-durable.mjs, mail-trusted-host.mjs, mail-access.mjs e mail-auth-schema.mjs com SHA-256 iguais entre original, work e driver/src e cada hash presente entre valores do inventário; RESULTADO PASS, STATUS_EXECUCAO=0. SHA-256 do inventário: 2d5745b840e24162535bdffabac50a1973a883298764c277b43d52dd0b9f40ec. Comparação de presença do hash, não validação integral do esquema do manifesto. Evidência fornecida pelo operador, não execução independente. Integridade pré-baseline dos quatro módulos comprovada nesse alcance, não integridade global.
+
+Decisão: reutilizar bancada intacta; reconstruir somente etapa baseline-01 faltante, recuperar schema literal e argumentos necessários do ensaio sintético sem executar módulo produtivo, verificar Bubblewrap antes da importação; manter testemunha SQLite independente, preservar originais. B1/B3 ainda não reproduzidos nem corrigidos; todos os demais bloqueios preservados. Não repetir M-B/LAB ou Desktop/Tunnel. Nenhum banco produtivo aberto, alteração produtiva ou instalação nesta rodada, segundo comandos e saídas apresentados. Sem código operacional/log bruto neste registro.
+
+Próxima ação única: coleta em leitura restrita do DDL literal pertinente e da interface do teste sintético existente para reconstrução do baseline-01. Um comando por rodada, saída sanitizada com xclip quando disponível; Ctrl+V no chat. Histórico abaixo preservado.
+
 ## ADENDO DE COORDENAÇÃO — TRANSIÇÃO DO CHAT 4 / COR-MAIL B1/B3 — 28/11/2026
 
 **Evento:** responsável apresentou captura do Chat 4 original às 15h43, com aviso de duração máxima da conversa, e transcrição da última resposta “COR-MAIL B1/B3 — Diagnóstico dos contratos concluído”. Fonte: evidência fornecida pelo operador nesta conversa; não é saída bruta de terminal nem inspeção independente do Ubuntu. GitHub relido: último registro identificado antes deste adendo é mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e; blob 008ce1b22e36057b53794b15527b4d7ed261a9c5. Nenhum checkpoint posterior da bancada localizado nesta consulta.
