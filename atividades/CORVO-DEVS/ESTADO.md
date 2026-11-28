@@ -1,5 +1,20 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — D07 P0 AUTORIZADO / ENCAMINHAMENTO CHAT 4 — 28/11/2026
+
+**Autorização expressa do responsável neste Chat 1:**
+> Autorizo o Chat 4 a executar exclusivamente P0 do plano D07, para verificar compatibilidade do Ubuntu, ChatGPT Desktop, MCP stdio local, permissões e custos.
+>
+> Não autorizo instalação, configuração, criação de túneis, contratação ou execução de P1–P4.
+
+**Decisão:** P0 AUTORIZADO, ainda NÃO EXECUTADO. Preservar plano [D07 v1.0](PLANO-CHAT4-D07-PROVA-MINIMA-MCP-v1.0-2026-11-28.md), commit 004f1be0fa66e3120e94c97806517c0532140cd6, blob 3d23c59c74d1efdd16000f78d75360d9b0cd9990; parecer de coordenação 51f43a06790f8578c4fc2dd061ddf9732ff65e1c. Prioridade condicional Desktop + thread Chat local + plugin privado MCP stdio; Tunnel candidato condicionado, não fallback automático. 
+
+**Encaminhamento Chat 1 → Chat 4 — Verificação e Engenharia:** executar exclusivamente P0 por inspeção de leitura das lacunas materiais: versão/arquitetura Ubuntu, presença/versão do cliente Desktop, suporte efetivo a Chat local e plugin privado stdio, direitos Plus/workspace e custos. Reutilizar evidências suficientes M-B/LAB e documentação oficial registrada; não repetir capturas por rotina. Se alternativa A ausente, incompatível ou dependente de instalação/configuração, registrar impedimento e, somente por leitura disponível, verificar elegibilidade B, associação workspace, direitos Read/Manage/Use pertinentes e custos; não escolher fallback por inferência. Um comando Ubuntu de leitura por rodada, avaliar saída antes do próximo. Não expor segredos, acessar corpus/Drive ou recursos protegidos. Sem download/instalação, criação de diretório, servidor, plugin, app, túnel, perfil ou credencial; sem configuração, mudança de permissões, plano/billing, contratação, chamadas MCP, produção, migração, implantação ou P1–P4. Não abrir banco produtivo. 
+
+**Entrega esperada:** parecer P0 elegível/incompatível/pendente por alternativa, evidências suficientes, lacunas reais, operações exatas para caminho recomendado, destino, impacto, custo e rollback para decisão específica posterior. Se direito ou custo não puder ser comprovado por leitura, declarar pendente; não executar para descobrir. Registrar somente metadados consultivos sanitizados no GitHub comum, confirmar commit/releitura e retornar manualmente ao Chat 1. Não reabrir LAB-G07-01 ou M-B. G07/D05–D07 bloqueantes, B1/B3 críticos e B2/B4/B5 pendentes; D01 arquitetural, D02/03/04/08 propostas; G01/G12/G02 e M-B nos escopos aceitos, demais G/H/V/AG e IDs preservados; H1–H7 não autorizados, M-C–M-H não liberadas em bloco. P1–P4 bloqueados até autorização própria do caminho confirmado; fallback manual não aprovado.
+
+**Próxima ação única:** responsável encaminhar manualmente ao Chat 4 para executar P0 e devolver parecer. Não solicitar novamente autorização já concedida. Nenhuma inspeção local executada neste Chat 1. Baseline blob f0db2ab14ba95327ba7903af6042001263a7b77b.
+
 ## ADENDO DE COORDENAÇÃO — D07 PLANO FAVORÁVEL / P0 AGUARDA AUTORIZAÇÃO — 28/11/2026
 
 **Recebimento verificado:** [plano consultivo D07 v1.0](PLANO-CHAT4-D07-PROVA-MINIMA-MCP-v1.0-2026-11-28.md), commit 004f1be0fa66e3120e94c97806517c0532140cd6, blob 3d23c59c74d1efdd16000f78d75360d9b0cd9990; checkpoint 113f8a6bdf6bc4180090fd48283d360c98f3f923, blob 5d39274f1be8283083a9cb165d0c32bc8db0b272. Ambos relidos e iguais nos commits de origem e main. Avaliação documental do plano e das fontes nele registradas, sem revalidação independente das páginas públicas, da conta ou do Ubuntu neste Chat 1. LAB-G07-01 permanece encerrado no escopo local aceito.
