@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — INSPEÇÃO DO PROBE 1.0.1 INSTALADO AUTORIZADA / CHAT 4 (28/11/2026)
+## ESTADO VIGENTE — INSPEÇÃO INSTALADA ACEITA / DIVERGÊNCIA DE RESOLUÇÃO PORTÁTIL (28/11/2026)
+
+- [Parecer inspeção instalada](atividades/CORVO-DEVS/PARECER-CHAT4-D07-INSPECAO-INSTALADA-v1.0-2026-11-28.md), commit `5c3adbf76b2786946b5ea5836093c03db96771e2` e checkpoint `added46dea1ad3b4d48cb21580bbc4039ccb2267` conferidos. Inspeção/reversão aceitas; cache íntegro, runtime não comprovado. Divergência documental de command/cwd absolutos frente ao contrato portátil; causa no Desktop não demonstrada.
+- [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, encaminhar manualmente ao Chat 4 para proposta consultiva de correção focalizada de resolução, derivado separado e plano de teste. Sem comandos Ubuntu, alterações, instalação, servidor ou tarefa Work. Não repetir 1.0.1. P2 parcial, P3–P4 bloqueadas.
+- G07/D05–D07 bloqueantes, B1–B5 e demais G/H/V/AG preservados, M-C–M-H não liberadas em bloco, H1–H7 não autorizados. G01/G12/G02, M-B, LAB e P0/P1 nos escopos aceitos. Nenhum túnel, contratação ou implantação. Histórico não constitui ordem vigente.
+
+## HISTÓRICO — INSPEÇÃO DO PROBE 1.0.1 INSTALADO AUTORIZADA / CHAT 4 (28/11/2026)
 
 - [Parecer diagnóstico MCP](atividades/CORVO-DEVS/PARECER-CHAT4-D07-DIAGNOSTICO-MCP-v1.0-2026-11-28.md): diagnóstico aceito na coleta, causa indeterminada; P2 parcial, descoberta/isolamento pendentes.
 - [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): inspeção instalada autorizada expressamente, não executada. Próxima ação única: encaminhar manualmente ao Chat 4 para registro/reinstalação temporários do derivado 1.0.1 intacto, gates ausentes, bloqueio pré-verificado de servidor, comparação imediata de cache/manifestos e reversão delimitada. Sem alteração de código, tarefa Work, servidor, contratação, túnel ou P3–P4.
@@ -177,7 +183,7 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 aceitos, P2 parcial; diagnóstico concluído com causa indeterminada. Inspeção instalada 1.0.1 autorizada para Chat 4; P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
+**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 aceitos, P2 parcial; inspeção instalada aceita, divergência documental de resolução portátil, proposta focalizada consultiva Chat 4; P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
