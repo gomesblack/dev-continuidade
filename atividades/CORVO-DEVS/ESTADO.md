@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — REGRESSÃO-01 13/13 PASS / COBERTURA REPLY E FORWARD PENDENTE — 28/11/2026
+
+Mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e vigente. Comparativo anterior b36002b4e1e5df3db85863c1a52ecfac2423c60d preservado. Baseline documental anterior: blob ad5540763081c332a663a58eef3b8e47c0fa19e7. Fonte: saída sanitizada do operador, não execução independente.
+
+Bancada COR-MAIL-B1-B3-01: regressao-01 executada em Bubblewrap, seis namespaces, capabilities zero, NNP=1, montagens e hashes PASS, Node v24.22.3. Dois positivos com persistência de uma mensagem cada; REVOKED negado MAIL_DENIED com grant 1→0, commit real da segunda conexão antes de BEGIN IMMEDIATE do efeito, testemunha confirma grant 0 e zero efeito. POS-HOOK confirma que instrumentação sem revogação permite efeito. SAME-FILE (duas conexões ao mesmo arquivo) e CLONED-HOST negados no construtor por vínculo divergente. CONFIG-FALSE/NULL/STRING negadas por fence obrigatório. Cinco falhas injetadas no Trusted Host derivado (false, undefined, número, Promise, exceção) atingiram fence e foram negadas pelo serviço durável de bytes idênticos ao corrigido, zero efeito. Todos 11 negativos sem threads, mensagens, operações ou mailbox refs; quick_check ok e FK zero em 13 bancos. REGRESSAO_13_DE_13=PASS, STATUS_EXECUCAO=0; originais, patch, baseline e fixtures preservados. Relatório local evidence/regressao-01/resultado.json SHA-256 2fe3242492e98d19bec1121a9595b6762ba03ce10c8c50545cfaae49e45da645 informado pelo operador.
+
+Limites: revogação determinística antes da transação, não concorrência produtiva; falhas do fence testadas com host derivado e serviço durável idêntico, não host produtivo. Contador específico MAIL_AUTH_DENIED zero inclusive nas negativas de efeito; conferir contrato/eventos de auditoria antes de afirmar preservação dessa invariante. Não confundir ausência de efeito com ausência de qualquer evento de auditoria. Contratos reply/forward recuperados: ambos usam lockedEffect na transação, forward verifica duas autorizações e consentimento. Não promover B4 ou demais bloqueios.
+
+Estado: 5/5 comparativo e 13/13 regressão aprovados no escopo de envio. Pendente cobertura dinâmica reply/forward, inventário dos consumidores, verificação de auditoria e rollback formal delimitado, entrega ao Chat 1. Sem alteração produtiva ou banco produtivo aberto. Próxima ação única: ensaio de reply/forward em bancos sintéticos novos, com controles positivos e revogação antes do efeito, falhas de fence nos dois caminhos e testemunha independente que compare efeitos com o envio de preparação; conservar work e provas anteriores. Conferir auditoria por tipos de evento sem expor conteúdo. Histórico abaixo preservado.
+
 ## ADENDO CHAT 4 — CORRIGIDO-01 COMPARATIVO 5/5 PASS / COMPLEMENTOS PENDENTES — 28/11/2026
 
 Mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e vigente. Baseline 340e406d479e814c7018dd751542ae2f6bc03fff e patch isolado b8269d1a066412bb191383c2e46cba2f52dda1ee preservados. Baseline documental anterior: blob 4d115573d1db8609d60bbbe977955f38c539d932. Fonte: saída sanitizada do operador, não execução independente.
