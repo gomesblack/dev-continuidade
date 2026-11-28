@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — PATCH ISOLADO B1/B3 APLICADO / VALIDAÇÃO FUNCIONAL PENDENTE — 28/11/2026
+
+Mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e vigente; baseline-01 concluído registrado no commit 340e406d479e814c7018dd751542ae2f6bc03fff. Baseline documental anterior: blob 90b95b5c4f4296f985232b30054eb24e7d1ec053. Fonte: saída do comando apresentada pelo operador, não execução independente.
+
+Bancada COR-MAIL-B1-B3-01/work: patch ancorado em hashes e trechos únicos; sintaxe Node dos dois módulos PASS antes da escrita. mail-trusted-host.mjs alterado para registro privado WeakMap da instância legítima e conexão, função consultiva de identidade; SHA-256 posterior a943b478b2a791eeb36c6cf4f993857aecbe3be4655ef3a95dfb2a03537244df. mail-durable.mjs alterado para exigir vínculo, fence obrigatório (default true, rejeição de false e ausência), sem retorno permissivo e preservação de retorno estritamente true; SHA-256 posterior ad4084a2f4e5060040c1b8eb64b2188cda78e6611e99d0995aedde445162e035. Três chamadas lockedEffect preservadas. mail-access.mjs e mail-auth-schema.mjs inalterados. Originais pertinentes e evidências baseline verificadas PASS; STATUS_EXECUCAO=0. Escrita somente nos dois módulos work, originais de bancada disponíveis para rollback; não houve teste formal de reversão.
+
+Estado: patch APLICADO/INSTALADO NA BANCADA, validação funcional PENDENTE. Não promove segurança produtiva. Hosts legados não registrados e configuração fence=false passam a ser rejeitados deliberadamente; compatibilidade precisa ser avaliada. Sem alteração de schema/guarda produtiva, abertura de banco produtivo ou instalação de ferramentas. Registro privado pressupõe runtime confiável; não prova proteção contra processo comprometido.
+
+Próxima ação única: teste comparativo dos cinco casos baseline com mesmos runner e SQL, configuração de hashes atualizada, novas evidências exclusivas e fronteira Bubblewrap conferida antes da importação; controles e testemunha SQLite independente, negativas sem persistência. Depois testar revogação efetiva entre concessão e efeito, configuração false, vínculo falso e retorno/erro fence conforme viabilidade do contrato, cobertura resposta/encaminhamento, integridade e rollback. Demais bloqueios preservados; não reabrir M-B/LAB/Desktop/Tunnel. Histórico abaixo preservado.
+
 ## ADENDO CHAT 4 — COR-MAIL B1/B3 REPRODUZIDOS / BASELINE-01 CONCLUÍDO — 28/11/2026
 
 Mandato bf0cdff266ab871429c7e8f5e2138d49bfa14d0e vigente; transição c4310e973d753c8e7267b5071e41e77519014b84 e recuperação pré-baseline 6f41c62f591c94e7e1c2598b519c4d6b913e0d77 preservadas. Baseline documental anterior: blob 5cd5458184e2a77e481e59eb7c4eb13138fdd22b. Fonte: saídas sanitizadas apresentadas pelo operador, não execução independente do assistente.
