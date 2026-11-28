@@ -1,5 +1,17 @@
 # Índice de continuidade — DEVS
 
+## ESTADO VIGENTE — MANDATO B4 AUTORIZADO / SEM ALTERAÇÃO DE SCHEMA — 28/11/2026
+
+**Baseline anterior:** blob 5fd0f10712a2d0a9038ebfd8be06123cf1a6fc93.
+
+**Autorização expressa do responsável:** “Autorizo especificamente o Chat 4 a preparar e executar a bancada isolada COR-MAIL B4, utilizando uma cópia derivada da bancada B1/B3 aprovada, preservando os originais e as evidências, respeitando a política B4, os onze cenários de validação, as restrições de segurança e o rollback registrados pela coordenação. Não autorizo alteração de schema nem da aplicação produtiva.”
+
+**Estado:** autorização operacional B4 CONCEDIDA exclusivamente para a mesma política e critérios aprovados no commit cffd5b23755c189e70882b97f4759da9fe8defb1; parecer integral no COR-MAIL-01/ESTADO.md, commit 9f22841b6b1d7e60822007fcd7112bc4a7739f98. Mandato preparado; encaminhamento manual e execução pendentes. B1/B3 aceitos na bancada, 8/8 critérios e 25/25 testes preservados, autorização anterior consumida. B2/B5 pendentes; produção não homologada.
+
+**Limites:** nenhuma alteração de schema, driver ou aplicação produtiva, abertura de SQLite produtivo, modificação da guarda MAIL_VERIFIED_AUTHORITY_REQUIRED, instalação, geração de credenciais produtivas, acesso Drive/corpus, integração externa ou retomada Desktop/Tunnel. Não promover candidato B1/B3 ou B4. Não armazenar código operacional, banco ou log bruto no GitHub. G07/D05/D06/D07, F1/V102-C/P3–P4 bloqueados; P2/V102-B parciais; H1–H7 não autorizados, M-C–M-H não liberadas em bloco; demais aceites preservados. B4 eventual aceite restrito à bancada. Nenhum comando Ubuntu ou teste executado pela coordenação nesta rodada.
+
+**Próxima ação única:** responsável encaminhar mandato ao Chat 4 sucessor; este inicia precheck focalizado em leitura, conduz a bancada até evidência suficiente ou impedimento real e retorna matriz de testes, integridade, rollback e commit/releitura. Não solicitar novamente autorização dentro do escopo. Histórico abaixo preservado; autorização pendente nos registros anteriores é histórica.
+
 ## ESTADO VIGENTE — POLÍTICA B4 APROVADA / BANCADA PENDENTE DE AUTORIZAÇÃO — 28/11/2026
 
 **Baseline anterior:** blob f7938cbfd73925f7950c04c343a9e80f632346bc.
