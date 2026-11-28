@@ -1,5 +1,15 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — D07 P1 CONCLUÍDA no escopo estático / bancada PREPARADA — 28/11/2026
+
+**Entrega:** [Relatório Chat 4 D07 P1 v1.0](RELATORIO-CHAT4-D07-P1-v1.0-2026-11-28.md), commit 7c87b00d5123c95617f3ac4965342b28b1c3e671, blob 6713b3217cc9a4e30a49db6735fec66c15ae3b3f, commit e releitura integral idêntica no commit/main verificados. Autorização exclusivamente P1 no commit 80186deb7d9cff615ce3b5b37924e4e764f7a34c. Plano D07 v1.0, P0 aceito e LAB-G07-01 preservados, sem reteste.
+
+**Evidência do operador:** destino /home/gomes/.local/state/corvo-devs-labs/D07-PROVA-MINIMA-01, 0700, precondições OK, 13 baselines SHA-256 intactas antes/depois; metadados marketplace pessoal e config.toml iguais, sem leitura de conteúdo. Node --check e AST Python OK, estrutura JSON relida, uma tool corvo_d07_probe com entrada fechada, MCP candidato 2025-11-25 stdio, fixture aleatória 128 bits não exibida, ativação ausente, ledger vazio, sete arquivos inventariados com hashes no relatório. Inventário local SHA-256 4f4dea00e380979ad61cc4aef89920cdf1d5a7811cebafa971c7442772595c49. Resultado P1 PREPARADA. Não confundir preparação com instalação, execução ou homologação de isolamento. Nenhuma chamada MCP, servidor, sandbox, plugin instalado, túnel, contratação ou P2–P4. Nenhuma alteração deliberada fora da bancada. Evidência colada pelo operador, não execução remota independente.
+
+**Parecer:** aceite técnico favorável de P1 estática, decisão de coordenação pendente. Launcher com gate temporário ausente, política de revisão conservadora, limites de processamento e auditoria preparados, não exercitados; gate não prova ACL de persona, retirada isolada não garante revogação instantânea de subprocesso. Manifestos verificados estruturalmente, não contra schema externo integral ou cliente. Direitos privados, Work efetivamente local, compatibilidade MCP e isolamento em execução pendentes. Tunnel condicionado, sem fallback automático.
+
+**PRÓXIMA AÇÃO ÚNICA:** encaminhar manualmente ao Chat 1 para aceite P1 e autorização específica P2 (inspeção estrutural mínima do marketplace, registro privado da única entrada com backup/integridade, conexão e descoberta controladas, parada de segurança), conforme operações, destinos, impacto e rollback no relatório. Não avançar em P2, P3 ou P4 sem respectivas autorizações; nenhum novo comando Ubuntu nesta rodada. G07/D05–D07 bloqueantes, B1/B3 críticos e B2/B4/B5 pendentes, D01 arquitetural, D02/03/04/08 propostas, G01/G12/G02/M-B nos escopos aceitos, demais G/H/V/AG e IDs preservados; H1–H7 não autorizados, M-C–M-H não liberadas em bloco. Não alterar índice ou checkpoint global neste Chat 4. Histórico abaixo preservado.
+
 ## ADENDO DE COORDENAÇÃO — D07 P1 AUTORIZADA / ENCAMINHAMENTO CHAT 4 — 28/11/2026
 
 **Autorização expressa do responsável neste Chat 1:**
