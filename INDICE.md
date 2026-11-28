@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — D07 P1 AUTORIZADA / CHAT 4 (28/11/2026)
+## ESTADO VIGENTE — D07 P1 ACEITA / P2 AGUARDA AUTORIZAÇÃO (28/11/2026)
+
+- [Relatório D07 P1](atividades/CORVO-DEVS/RELATORIO-CHAT4-D07-P1-v1.0-2026-11-28.md), commit `7c87b00d5123c95617f3ac4965342b28b1c3e671` e checkpoint `0de2230d3b40d5fbab8b1ff8e5a3ee0d56811f57` conferidos. P1 aceita no escopo estático; bancada preparada, não instalada/conectada/validada em execução.
+- [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica P2 neste Chat 1, depois Chat 4. Registro privado único, backup, conexão/descoberta e parada de segurança conforme limites; P3–P4 bloqueadas. Sem tool funcional, túnel, contratação ou implantação.
+- LAB-G07-01 encerrado localmente; G07/D05–D07 bloqueantes, B1–B5 e demais G/H/V/AG preservados, M-C–M-H não liberadas em bloco, H1–H7 não autorizados. G01/G12/G02 e M-B nos escopos aceitos. Histórico não constitui ordem vigente.
+
+## HISTÓRICO — D07 P1 AUTORIZADA / CHAT 4 (28/11/2026)
 
 - [Parecer D07 P0](atividades/CORVO-DEVS/PARECER-CHAT4-D07-P0-v1.0-2026-11-28.md): P0 aceito; Work Desktop cliente candidato aprovado expressamente. P1 isolada autorizada, não executada; direitos de instalação privada e comunicação pendentes.
 - [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, encaminhar manualmente ao Chat 4 para preparar D07-PROVA-MINIMA-01 e devolver relatório. Sem alteração de marketplace existente, instalação de plugin, início do servidor, contratação, túnel ou P2–P4.
@@ -141,7 +147,7 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0 aceito, Work Desktop candidato aprovado, P1 isolada autorizada para Chat 4; P2–P4 bloqueados. Seguir checkpoint vigente. Sem implantação.
+**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0 e P1 aceitos nos escopos delimitados; P2 aguarda autorização específica; P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
