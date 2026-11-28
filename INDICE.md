@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — DIAGNÓSTICO DE CARREGAMENTO MCP AUTORIZADO / CHAT 4 (28/11/2026)
+## ESTADO VIGENTE — DIAGNÓSTICO MCP ACEITO INCONCLUSIVO / INSPEÇÃO INSTALADA AGUARDA AUTORIZAÇÃO (28/11/2026)
+
+- [Parecer diagnóstico MCP](atividades/CORVO-DEVS/PARECER-CHAT4-D07-DIAGNOSTICO-MCP-v1.0-2026-11-28.md), commit `d0d91e83a89bbc0a603527eb829cfeda6898e390` e checkpoint `d8ca1eb145453c140b707b01a62aeaaddd19debc` conferidos. Diagnóstico aceito na coleta, causa indeterminada; P2 parcial, descoberta/isolamento pendentes.
+- [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica de inspeção no estado instalado neste Chat 1, depois Chat 4. Derivado 1.0.1 intacto, gates ausentes, bloqueio pré-verificado de servidor, registro/reinstalação temporários, comparação imediata de cache e manifestos, reversão. Sem tarefa Work, servidor, P3–P4, contratação ou túnel.
+- G07/D05–D07 bloqueantes, B1–B5 e demais G/H/V/AG preservados, M-C–M-H não liberadas em bloco, H1–H7 não autorizados. G01/G12/G02, M-B, LAB e P0/P1 nos escopos aceitos. Histórico não constitui ordem vigente.
+
+## HISTÓRICO — DIAGNÓSTICO DE CARREGAMENTO MCP AUTORIZADO / CHAT 4 (28/11/2026)
 
 - [Relatório P2-DESCOBERTA](atividades/CORVO-DEVS/RELATORIO-CHAT4-D07-P2-DESCOBERTA-v1.0-2026-11-28.md): P2 parcial, encerramento/reversão aceitos; descoberta e isolamento não validados. Causa indeterminada.
 - [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): diagnóstico não invasivo autorizado expressamente, ainda não executado. Próxima ação única: encaminhar manualmente ao Chat 4 para leitura restrita do cache residual do probe e indicadores sanitizados de carregamento. Sem reinstalação, alteração de arquivos, servidor, nova tarefa, contratação, túnel ou P3–P4.
@@ -165,7 +171,7 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 aceitos, P2 parcial; complemento encerrado sem validação de descoberta. Diagnóstico somente leitura autorizado para Chat 4; P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
+**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 aceitos, P2 parcial; diagnóstico concluído com causa indeterminada. Inspeção no estado instalado aguarda autorização específica; P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
