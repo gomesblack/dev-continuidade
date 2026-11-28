@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — LAB-G07-01 ACEITE TÉCNICO FINAL DELIMITADO / D07 (28/11/2026)
+## ESTADO VIGENTE — D07 PLANO FAVORÁVEL / P0 AGUARDA AUTORIZAÇÃO (28/11/2026)
+
+- [Plano consultivo Chat 4 D07 v1.0](atividades/CORVO-DEVS/PLANO-CHAT4-D07-PROVA-MINIMA-MCP-v1.0-2026-11-28.md), commit `004f1be0fa66e3120e94c97806517c0532140cd6` e checkpoint `113f8a6bdf6bc4180090fd48283d360c98f3f923` conferidos. Preferência condicional Desktop + MCP stdio local; Tunnel condicionado, não fallback automático.
+- [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): **próxima ação única** autorização específica do responsável neste Chat 1 para P0 somente leitura, depois Chat 4. Compatibilidade Ubuntu/cliente, direitos e custos ainda não comprovados. P1–P4 bloqueados até autorização do caminho confirmado; nenhuma instalação, configuração, túnel ou nova operação.
+- LAB-G07-01 encerrado no escopo local aceito; G07/D05–D07 bloqueantes, B1–B5 e demais G/H/V/AG preservados, M-C–M-H não liberadas em bloco, H1–H7 não autorizados. G01/G12/G02 e M-B nos escopos aceitos. Histórico não constitui ordem vigente.
+
+## HISTÓRICO — LAB-G07-01 ACEITE TÉCNICO FINAL DELIMITADO / D07 (28/11/2026)
 
 - [Complemento LAB-G07-01](atividades/CORVO-DEVS/RELATORIO-CHAT4-LAB-G07-01-COMPLEMENTO-v1.0-2026-11-28.md), commit `a02e61748cf9c21923c69cf9e62f8e05a1ce5298`, e checkpoint `9ad64d860868471b87fe5241984a93528ac08c3d` conferidos. Aceite técnico final da bancada local no alcance delimitado; L0–L6 e complemento aceitos nos respectivos escopos. Sem repetir testes.
 - [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): **próxima ação única** Chat 4 preparar plano consultivo de prova mínima D07 ChatGPT↔MCP, sem execução ou configuração; retorno ao Chat 1 para autorização específica. Tunnel condicionado, fallback manual não aprovado.
@@ -117,7 +123,7 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita. D01 arquitetural; G07/D05–D07 bloqueantes. LAB-G07-01 aceite técnico final local delimitado; próximo portão D07, plano consultivo Chat 4 sem execução; seguir checkpoint vigente. Sem implantação.
+**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. Plano D07 favorável, P0 aguarda autorização específica; seguir checkpoint vigente. Sem implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
