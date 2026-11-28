@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — V102-A ACEITA / V102-B COM REVERSÃO DELIMITADA AGUARDA AUTORIZAÇÃO (28/11/2026)
+## ESTADO VIGENTE — V102-B INTERROMPIDA / REVERSÃO ACEITA / FRONTEIRA DE CACHE AGUARDA INSPEÇÃO (28/11/2026)
+
+- [Relatório V102-B/D](atividades/CORVO-DEVS/RELATORIO-CHAT4-D07-V102-B-D-v1.0-2026-11-28.md), commit `397fbc73b68d03ce96983c2b0a58e3ee90eee8a9` e checkpoint `b9cc3fb7ea90cd9d3d225fcf2dc364c4cfd3f798` conferidos. V102-B parcial, cache 0775 incompatível com guard; reversão delimitada aceita, 22 arquivos preservados.
+- [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica de inspeção somente leitura de ancestrais e permissões efetivas pertinentes no Chat 1, depois Chat 4. Não reinstalar, alterar guard/permissões, iniciar servidor ou enviar tarefa. V102-C e P3–P4 bloqueadas.
+- G07/D05–D07 bloqueantes, B1–B5 e demais G/H/V/AG preservados, M-C–M-H não liberadas em bloco, H1–H7 não autorizados. G01/G12/G02, M-B, LAB, P0/P1 e V102-A nos escopos aceitos. Nenhum túnel, contratação ou implantação. Histórico não constitui ordem vigente.
+
+## HISTÓRICO — V102-A ACEITA / V102-B COM REVERSÃO DELIMITADA AGUARDA AUTORIZAÇÃO (28/11/2026)
 
 - [Relatório V102-A](atividades/CORVO-DEVS/RELATORIO-CHAT4-D07-V102-A-v1.0-2026-11-28.md), commit `181aa1301fdbf14325d939b35b98601b3ea5988a` e checkpoint `1921a7563070603b1a95b561495f91953fcc7f1b` conferidos. Aceita estaticamente, derivado preparado, não instalado ou validado em execução.
 - [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica V102-B com V102-D delimitada à reversão de B neste Chat 1, depois Chat 4. Instalação privada única 1.0.2, inspeção imediata dos cinco arquivos/cache, três gates ausentes, reversão obrigatória. Sem tarefa Work, servidor ou alteração de código; V102-C e P3–P4 bloqueadas.
@@ -195,7 +201,7 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 aceitos, P2 parcial; V102-A aceita estaticamente, V102-B com reversão delimitada aguarda autorização específica, V102-C e P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
+**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 e V102-A aceitos, P2 parcial; V102-B interrompida, reversão aceita; inspeção de fronteira somente leitura aguarda autorização específica; V102-C e P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
