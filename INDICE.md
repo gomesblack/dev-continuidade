@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## ESTADO VIGENTE — D07 P2 ACEITE PARCIAL / P2-DESCOBERTA AGUARDA AUTORIZAÇÃO (28/11/2026)
+## ESTADO VIGENTE — P2-DESCOBERTA ENCERRADO SEM VALIDAÇÃO / DIAGNÓSTICO AGUARDA AUTORIZAÇÃO (28/11/2026)
+
+- [Relatório P2-DESCOBERTA](atividades/CORVO-DEVS/RELATORIO-CHAT4-D07-P2-DESCOBERTA-v1.0-2026-11-28.md), commit `0c28844d6982bb59f8a32d274c8fdf6bba707c5a` e checkpoint `3c14c02dee483fd35c730322e6057bc1e2b6c2ef` conferidos. Encerramento/reversão aceitos; descoberta/isolamento não validados, P2 parcial.
+- [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica de diagnóstico de carregamento somente leitura neste Chat 1, depois Chat 4. Cache residual do probe e indicadores sanitizados específicos; hipótese, não causa comprovada. Sem reinstalação, nova tarefa, servidor ou mutação. P3–P4 bloqueadas.
+- G07/D05–D07 bloqueantes, B1–B5 e demais G/H/V/AG preservados, M-C–M-H não liberadas em bloco, H1–H7 não autorizados. G01/G12/G02, M-B, LAB e P0/P1 nos escopos aceitos. Nenhum túnel, contratação ou implantação. Histórico não constitui ordem vigente.
+
+## HISTÓRICO — D07 P2 ACEITE PARCIAL / P2-DESCOBERTA AGUARDA AUTORIZAÇÃO (28/11/2026)
 
 - [Relatório D07 P2](atividades/CORVO-DEVS/RELATORIO-CHAT4-D07-P2-v1.0-2026-11-28.md), commit `ad44a7bff14a7c9832bb78ca81ac2dd29a2fe356` e checkpoint `07f0a30aff8a593c9a45318c945e356469ec9566` conferidos. P2 aceita parcialmente: instalação privada/seleção e reversão comprovadas; comunicação, descoberta e isolamento pendentes.
 - [Checkpoint CORVO](atividades/CORVO-DEVS/ESTADO.md) e [checkpoint DEVS NEXO](atividades/DEVS-NEXO/ESTADO.md): próxima ação única, autorização específica P2-DESCOBERTA neste Chat 1, depois Chat 4. Derivado sem fixture acessível, bloqueio técnico funcional, tarefa Work somente descoberta, encerramento/reversão. P3–P4 bloqueadas; não repetir testes suficientes.
@@ -153,7 +159,7 @@
 
 ## CONTINUIDADE DOCUMENTAL — ARQUITETURA CORVO DEVS (25/11/2026)
 
-**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 aceitos, P2 aceite parcial e reversão delimitada; P2-DESCOBERTA aguarda autorização específica, P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
+**[Checkpoint atual — Chat 1](atividades/CORVO-DEVS/ESTADO.md).** PROPOSTA — NÃO HOMOLOGADA. G01/G12 fechados no escopo aceito; M-B parcial aceita; LAB-G07-01 encerrado localmente. D01 arquitetural; G07/D05–D07 bloqueantes. P0/P1 aceitos, P2 parcial; complemento encerrado sem validação de descoberta. Diagnóstico somente leitura aguarda autorização específica; P3–P4 bloqueadas. Seguir checkpoint vigente. Sem implantação.
 
 - **[Entrega técnica integral Chat 3 v0.1 — 25/11/2026](atividades/CORVO-DEVS/CORVO-DEVS-PACOTE-CHAT3-CHAT1-v0.1.md).** Gravação autorizada, commit `6995b4d50d1aa0f3c6ca3232d2d27a55cb4ae9bc`, releitura integral e blob conferidos. 26 AG, 8 D e 23 V; proposta não homologada, sem novos testes. Consultar o ESTADO.md v1.10 para decisões e próxima ação vigentes; não reiniciar o estudo nem autorizar implantação por inferência.
 
