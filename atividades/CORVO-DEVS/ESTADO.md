@@ -1,5 +1,17 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO CHAT 4 — Inspeção instalada 1.0.1 concluída e revertida — 28/11/2026
+
+**Entrega:** [Parecer Chat 4 — inspeção instalada D07 v1.0](PARECER-CHAT4-D07-INSPECAO-INSTALADA-v1.0-2026-11-28.md), commit 5c3adbf76b2786946b5ea5836093c03db96771e2, blob b5974d5b27c49ec1db4240257814a57441760348; commit e releitura no commit/main conferidos. Autorização 9135b5746bfec26c94f701b20ef291b50a4c7625.
+
+**Evidências:** 14 hashes e backup intactos antes/depois; bloqueio estático do launcher sem gate conferido; gates ausentes durante as verificações, três ledgers vazios, zero processos D07 identificados. Instalação privada confirmada 04h22 BRT. Cache previsto local ausente; nome interno personal correto; inspeção delimitada ao diretório exclusivo do probe identificou cache real ~/.codex/plugins/cache/personal/corvo-d07-probe/1.0.1. Dois diretórios, zero links, quatro arquivos com hashes idênticos à origem. plugin.json sem declaração explícita mcpServers; mcp.json presente, um servidor, type/command/args/cwd/env idênticos. Manifestos de compatibilidade candidatos não encontrados. Nenhuma prova de carregamento MCP; ausência de declaração explícita não prova defeito. Erro anterior de caminho corrigido; extensão mínima de leitura ao pai exclusivo do probe, sem inspeção de outros plugins.
+
+**Reversão:** desinstalação confirmada 05h31 BRT, saída final 05h35 BRT: REVERSAO INSPECAO OK, marketplace restaurado byte a byte ao SHA256 ff92f592aefac7cd69e3f2fc59a58a1f74758b7a7379fa5d87b8f2c1e7c727b5, entrada anterior e permissões preservadas, registro CORVO e cache versionado ausentes, P1 e derivado intactos. Nenhuma nova tarefa Work, servidor executado pelos comandos, alteração de código, gate criado, contratação ou túnel. Não equivale a auditoria global nem P4. Evidência do operador, não inspeção independente do host.
+
+**Parecer:** inspeção e reversão concluídas no escopo; causa raiz indeterminada. P2 parcial, D07 não homologado; descoberta e isolamento em execução pendentes. Não reinstalar novamente 1.0.1 nas mesmas condições. Recomendo comparação documental/estática dos formatos portátil e compatibilidade, configuração oficial recomendada pelo criador de plugins e mecanismos de resolução MCP do cliente instalado, sem criação de plugin ou nova operação local. Se houver divergência concreta, proposta focalizada com impacto, critério de teste e rollback, sujeita a autorização posterior. Não presumir que formato legado seja solução.
+
+**PRÓXIMA AÇÃO ÚNICA:** encaminhar manualmente ao Chat 1 para aceite e decisão sobre comparação documental/estática. Nenhum comando Ubuntu adicional. P3–P4 bloqueadas; G07/D05–D07 bloqueantes, B1/B3 críticos e B2/B4/B5 pendentes, D01 arquitetural, D02/03/04/08 propostas, G01/G12/G02/M-B/LAB/P0/P1 nos escopos aceitos; demais G/H/V/AG e IDs preservados, H1–H7 não autorizados, M-C–M-H não liberadas em bloco. Work candidato, Tunnel condicionado, fallback não aprovado. Índice e checkpoint global permanecem sob coordenação. Histórico abaixo preservado.
+
 ## ADENDO DE COORDENAÇÃO — INSPEÇÃO DO PROBE 1.0.1 INSTALADO AUTORIZADA / CHAT 4 — 28/11/2026
 
 **Autorização expressa do responsável neste Chat 1:**
