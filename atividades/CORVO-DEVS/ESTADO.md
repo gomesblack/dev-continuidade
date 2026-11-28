@@ -1,5 +1,11 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ADENDO DE COORDENAÇÃO — INSPEÇÃO DELIMITADA DA FRONTEIRA CACHE AUTORIZADA — 28/11/2026
+
+Responsável autorizou expressamente neste Chat 1 de continuidade: “AUTORIZO LITERALMENTE”, em resposta à solicitação específica de inspeção não invasiva pelo Chat 4. Autorização restrita ao escopo do adendo de coordenação anterior (V102-B interrompida/reversão aceita): somente leitura dos metadados existentes dos ancestrais de /home/gomes até ~/.codex/plugins/cache/personal e pai exclusivo corvo-d07-probe se existente, modos, propriedade, ACL, montagem, grupos e credenciais efetivas pertinentes, com saída sanitizada e sem enumeração de outros plugins ou consulta externa de identidade. Não reinstalar, modificar guard, permissões, cache, marketplace, código ou gates, iniciar servidor/Desktop, enviar tarefa Work, contratar ou criar túnel. Preservar 22 arquivos e backup; V102-C e P3–P4 bloqueadas, D07 não homologado, G07/D05–D07 bloqueantes, demais aceites e bloqueios anteriores preservados. Inspeção AUTORIZADA, NÃO EXECUTADA. Próxima ação única: encaminhamento manual ao Chat 4 para inspeção conforme adendo anterior e retorno de parecer sanitizado à coordenação; sem nova implementação. Não inferir ACL do cache removido ou segurança futura.
+
+**Registro anterior abaixo é histórico quanto à autorização; seus limites técnicos permanecem vigentes.**
+
 ## ADENDO DE COORDENAÇÃO — V102-B INTERROMPIDA / REVERSÃO ACEITA / FRONTEIRA DE CACHE AGUARDA INSPEÇÃO DELIMITADA — 28/11/2026
 
 **Recebimento verificado:** [relatório V102-B/D](RELATORIO-CHAT4-D07-V102-B-D-v1.0-2026-11-28.md), commit 397fbc73b68d03ce96983c2b0a58e3ee90eee8a9, blob 7762d4c71999808da433575c4a379d10fb39b1d5; checkpoint b9cc3fb7ea90cd9d3d225fcf2dc364c4cfd3f798, blob a98a4c9c5577f3bd5a22653af6d3de54963f1849; ambos iguais nos commits indicados e main. Autorização expressa B/D recebida diretamente no Chat 4, transcrita no relatório; e964d5699daf5b09ebec51e4c63d8423a2469cbd era parecer aguardando autorização. Coordenação avaliou evidência relatada, sem inspeção independente do Ubuntu, código ou saídas originais.

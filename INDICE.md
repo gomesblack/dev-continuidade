@@ -1,5 +1,11 @@
 # Índice de continuidade — DEVS
 
+## ESTADO VIGENTE — INSPEÇÃO DELIMITADA DA FRONTEIRA CACHE AUTORIZADA — 28/11/2026
+
+Responsável autorizou expressamente neste Chat 1 de continuidade: “AUTORIZO LITERALMENTE”, em resposta à solicitação específica de inspeção não invasiva pelo Chat 4. Autorização restrita ao escopo do adendo de coordenação anterior (V102-B interrompida/reversão aceita): somente leitura dos metadados existentes dos ancestrais de /home/gomes até ~/.codex/plugins/cache/personal e pai exclusivo corvo-d07-probe se existente, modos, propriedade, ACL, montagem, grupos e credenciais efetivas pertinentes, com saída sanitizada e sem enumeração de outros plugins ou consulta externa de identidade. Não reinstalar, modificar guard, permissões, cache, marketplace, código ou gates, iniciar servidor/Desktop, enviar tarefa Work, contratar ou criar túnel. Preservar 22 arquivos e backup; V102-C e P3–P4 bloqueadas, D07 não homologado, G07/D05–D07 bloqueantes, demais aceites e bloqueios anteriores preservados. Inspeção AUTORIZADA, NÃO EXECUTADA. Próxima ação única: encaminhamento manual ao Chat 4 para inspeção conforme adendo anterior e retorno de parecer sanitizado à coordenação; sem nova implementação. Não inferir ACL do cache removido ou segurança futura.
+
+**Registro anterior abaixo é histórico quanto à autorização; seus limites técnicos permanecem vigentes.**
+
 ## ESTADO VIGENTE — V102-B INTERROMPIDA / REVERSÃO ACEITA / FRONTEIRA DE CACHE AGUARDA INSPEÇÃO (28/11/2026)
 
 - [Relatório V102-B/D](atividades/CORVO-DEVS/RELATORIO-CHAT4-D07-V102-B-D-v1.0-2026-11-28.md), commit `397fbc73b68d03ce96983c2b0a58e3ee90eee8a9` e checkpoint `b9cc3fb7ea90cd9d3d225fcf2dc364c4cfd3f798` conferidos. V102-B parcial, cache 0775 incompatível com guard; reversão delimitada aceita, 22 arquivos preservados.
