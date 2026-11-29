@@ -1,5 +1,19 @@
 # Índice de continuidade — DEVS
 
+## ESTADO VIGENTE — B2 FIREFOX OFICIAL AUTORIZADO / PORTÃO WEB PENDENTE — 29/11/2026
+
+**Baseline anterior:** commit 7a790d150ad9a46f96dca4bdd1754a5610ad2ecf; blob 3865739615097e801bd7bf7c60d6464339a394e5.
+
+**Autorização expressa do responsável (Chat 1 sucessor):** “Autorização adicional B2 — aprovo integralmente a proposta registrada em atividades/CORVO-DEVS/ESTADO.md em 29/11/2026, exclusivamente para o Firefox oficial na bancada COR-MAIL-B2-01, mantendo todas as restrições e portões de segurança descritos.”
+
+**Deliberação:** autorização adicional CONCEDIDA integralmente para a proposta de 29/11/2026 em atividades/CORVO-DEVS/ESTADO.md, commit 7a790d150ad9a46f96dca4bdd1754a5610ad2ecf. Resolve apenas a pendência de autorização específica de aquisição externa delimitada, verificação, extração e ensaio do Firefox oficial Mozilla na bancada COR-MAIL-B2-01; não é aprovação do portão web nem instalação sistêmica. Diagnóstico 7f84b29f14ae6972b2b0bdaeab3b697bfe872ada e aceites anteriores mantidos. Mandato complementar 19450125456357b2cccf1a178c2de2f73d452e9d e decisão 081490f882342685dce1b04b066004fb5ef5329a permanecem vinculantes. Nenhuma versão, assinatura, compatibilidade ou proteção efetiva foi verificada localmente nesta rodada.
+
+**Escopo vinculante:** consultar a proposta integral aprovada e o mandato no checkpoint de CORVO-DEVS/ESTADO.md e COR-MAIL-01/ESTADO.md. Obter uma única distribuição oficial mantida apenas se necessária, verificar origem, assinatura/chave vigente, hash e dependências com ferramentas existentes; extrair somente em nova pasta da bancada, executar apenas na fronteira WEB_BOUNDARY com sandbox efetivo, página e HTTP sintéticos, sem rede externa durante o ensaio. Preservar ambientes irmãos, integridade B4, evidências, e comprovar GET/POST JS real; parar se qualquer portão falhar. Se PASS, prosseguir com o mandato de engenharia vigente sem autorização redundante dentro do escopo.
+
+**Estado:** B1/B3 (8/8,25/25) e B4 (11/11) VALIDADOS NA BANCADA e encerrados; cinco ambientes irmãos aceitos somente no alcance sintético. B2 autorizado para novo portão web, tecnicamente BLOQUEADO antes de implementação até PASS; T01–T12 0/12. B5 pendente; produção NÃO HOMOLOGADA. Não alterar B4, guarda MAIL_VERIFIED_AUTHORITY_REQUIRED, driver/SQLite produtivos, segurança/contas do Ubuntu, AppArmor/kernel/SUID, instalar ferramentas ou serviços permanentes, migrar bancos reais, promover patches, usar credenciais reais, acessar Drive/corpus ou retomar Desktop/Tunnel. Demais bloqueios e limites anteriores integralmente preservados. Nenhuma operação Ubuntu realizada pela coordenação nesta rodada.
+
+**Próxima ação única:** responsável encaminhar manualmente ao Chat 4 o mandato adicional ora autorizado. Chat 4 deve executar somente o novo portão web; se PASS, seguir o mandato complementar já autorizado, com especificação prévia, implementação e T01–T12, regressão focalizada, integridade, compatibilidade e rollback. Se FAIL, preservar evidências e retornar impedimento concreto à coordenação sem ampliar escopo. Retornar matriz, evidências sanitizadas, commit e releitura. Nenhuma comunicação automática entre chats. Histórico anterior preservado integralmente abaixo; a pendência anterior de autorização adicional é histórica.
+
 ## ESTADO VIGENTE — B2 PORTÃO WEB BLOQUEADO / FIREFOX OFICIAL CANDIDATO — 29/11/2026
 
 **Baseline anterior:** blob 52efc892d951bf6a18ca2923649b153e79645ac8.
