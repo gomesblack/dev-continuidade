@@ -1,5 +1,17 @@
 ## PARECER CHAT 3 — B2 v1.0 — ASSINATURA ED25519 INDIVIDUAL NA INTERFACE WEB — 29/11/2026
 
+## CHECKPOINT ATUAL — CHAT 4 / RECUPERAÇÃO 10 F2 FAIL / RETORNO À COORDENAÇÃO — 29/11/2026
+
+**Baseline:** commit 8da14a3d327b0b5cb9c1bf8b643802d5b94e19c5; blob anterior b5419a9e1c88f02298060b4d5d638ac5ff14cddc. Mandato b973feb48cdff4ced22ad6579076af53b86b506a; engenharia condicionada 19450125456357b2cccf1a178c2de2f73d452e9d.
+
+**Resultado reportado pelo operador:** B4_FIREFOX_E_EVIDENCIAS_PRE/POS=PASS; FASE_1_PRESERVADA=PASS; SINTAXE_RUNNER=PASS; WEB_BOUNDARY_6_DE_6=PASS; CAPACIDADES_E_NNP=PASS; REDE_LOOPBACK_EXCLUSIVA=PASS; TMPFS_PRIVADO=PASS; IDENTIDADE_NSS_SINTETICA=PASS; HOST_E_SESSAO_PESSOAL_INACESSIVEIS=PASS; DBUS_PRIVADO_F2=PASS; PROCESSOS_RESIDUAIS_ATIVOS=0. DIAGNOSTICO_DBUS=DBUS; DIAGNOSTICO_GNOME_SHELL=DBUS; IMPEDIMENTO_INTERNO=GNOME_WAYLAND_PROCESSO_ENCERROU; SANDBOX_EXIT_CODE=1; FASE_3=INTERROMPIDA; STATUS_EXECUCAO=1. FIREFOX_EXECUTADO=NAO; BANCO_CORMAIL_ABERTO=NAO; CHAVES_CORMAIL_GERADAS=NAO. Evidência fornecida na conversa, sem acesso direto ao Ubuntu ou verificação independente local pelo Chat 4.
+
+**Proveniência:** executor F2 preparado no checkpoint anterior; destino local previsto ~/.local/state/corvo-devs-labs/COR-MAIL-B2-01/evidence/recuperacao-10-f2/resultado.json; SHA-256 reportado ca253a5b7073fffdf4438b092a6f380998753f3b5191812c034666639790e95a. Preservar arquivos e evidências; não sobrescrever ou repetir. Classificação sanitizada DBUS é insuficiente para identificar causa raiz. Não prova negativa específica de política, falha do Ubuntu, inviabilidade de compositor ou sandbox Firefox. F2 FAIL no aceite funcional; Xwayland e Wayland não comprovados. F1 permanece aceita no alcance reportado. Sem novo teste de identidades COR-MAIL. B1/B3/B4 e guarda MAIL_VERIFIED_AUTHORITY_REQUIRED preservados no alcance anterior; B2 T01–T12 0/12; produção não homologada.
+
+**Decisão:** interrupção obrigatória conforme mandato. Não executar F3, engenharia B2, novo ensaio F2, relaxamento de política, instalação, download, VM ou alteração de segurança/produção. Retornar à coordenação Chat 1 para deliberar sobre análise estática focalizada dos artefatos existentes e eventual próximo mandato, sem prometer resultado. Nenhuma alteração de código operacional no GitHub.
+
+**Próxima ação única:** responsável encaminhar manualmente à coordenação Chat 1 este checkpoint e solicitar deliberação técnica sobre o impedimento F2. A comunicação entre chats não é automática. Histórico preservado abaixo.
+
 ## CHECKPOINT ATUAL — CHAT 4 / RUNNER F1 RECUPERADO / F2 PREPARADA — 29/11/2026
 
 **Baseline:** commit 620ebd92a07ce1d36e67ae8f051137eebf84f2a8; blob anterior 5b3f287bd62c6012cab42adc4b3004203f559f3e. Índice consultado (blob a1f88073834b04dcbed5f38fee5cb1de5a413d04).
