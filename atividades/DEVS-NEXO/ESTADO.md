@@ -1,5 +1,19 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — B2 SUSPENSO / PARECER HEADLESS ACEITO / REVISÃO ARQUITETURAL CHAT 3 — 29/11/2026
+
+**Base de coordenação:** 884146ae197ecdac7ea59c21d07194b2f298fe45; parecer Chat 4 em atividades/COR-MAIL-01/ESTADO.md, blob 4a5be51b528267d4ee1e0ef2b50bf6123c86253c, relido em main. Chat 4 concluiu avaliação estática Gecko Profiler: equivalência integral NÃO DEMONSTRADA, sem execução Ubuntu; candidato encerrado no alcance anterior. Coordenação aceita o resultado documental, sem afirmar impossibilidade universal. GET/POST JS/DOM e fronteira de bancada aceitos historicamente; dois -contentproc observados, um seccomp=0/filtros=0, role/remoteType e PID da página não comprovados; nível efetivo, ausência de redução e custódia individual ainda não demonstrados.
+
+**Alinhamento do responsável em voz:** não existe segundo computador; Chat 3 não criou notebook próprio NotebookLM e dispõe dos registros GitHub e fontes públicas pertinentes; não reconstruir a estrutura de notebooks nem pressupor acesso aos originais privados. Chat 5 já existe e será acionado manualmente pelo responsável quando um chat atingir seu limite, usando checkpoint e PDF da conversa quando necessário. Cada chat preserva etapas concluídas, validações, decisões, autorizações, pendências, evidências e próxima ação em GitHub. Não criar ou modificar Chat 5, não alegar sincronização automática. Responsável autorizou continuidade da resolução B2, não nova execução operacional.
+
+**Deliberação da coordenação:** substituir o próximo encaminhamento histórico ao Chat 4 por revisão consultiva focalizada Chat 3 (Pesquisa e Tecnologia). Reusar arquitetura Ed25519 no Executor titular, Trusted Host, B1/B3/B4 e provas existentes. Compositor não é requisito; segurança do navegador, UI web real, HTTP/JS/DOM, autenticação, isolamento individual, proteção efetiva e T01–T12 permanecem obrigatórios. Não reduzir critérios nem reabrir candidato encerrado sem evidência material nova. Sem aquisição, instalação, comandos Ubuntu, execução de navegador/serviço, alteração produtiva, Drive/corpus, Desktop/Tunnel, GNOME, Xvfb ou VM. Preservar MAIL_VERIFIED_AUTHORITY_REQUIRED. O mandato operacional 19450125456357b2cccf1a178c2de2f73d452e9d continua condicionado e suspenso quanto à execução bloqueada.
+
+**Estado:** B1/B3 (8/8,25/25) e B4 (11/11) validados apenas em bancada; F1 no alcance aceito, F2 GNOME FAIL histórico, cinco ambientes irmãos e Firefox autenticado preservados nos registros anteriores; Xvfb suspenso; A/B não executados; B2 suspenso, T01–T12 0/12; B5 pendente. G07/D05–D07 e transporte Desktop/Tunnel permanecem bloqueados conforme decisões anteriores. Produção NÃO HOMOLOGADA. Nenhuma operação Ubuntu ou revalidação local nesta rodada.
+
+**Próxima ação única:** encaminhamento manual do mandato consultivo integral do checkpoint CORVO-DEVS ao Chat 3; retorno conclusivo à coordenação antes de novo mandato ao Chat 4. Não repetir pesquisas/testes já suficientes nem criar documentação paralela.
+
+**Histórico integral abaixo; próximas ações conflitantes são históricas.**
+
 ## CHECKPOINT ATUAL — B2 BLOQUEADO / SEM SEGUNDO COMPUTADOR / DIAGNÓSTICO NATIVO FIREFOX CANDIDATO CONSULTIVO — 29/11/2026
 
 **Baseline:** commit 654d048962ddd1444ca89c681120e9928a458542; blob anterior d24f832fae1a50c58c30db1437301c38caaeef57.
