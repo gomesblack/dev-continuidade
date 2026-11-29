@@ -1,5 +1,19 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — B2 BLOQUEADO / SEM SEGUNDO COMPUTADOR / DIAGNÓSTICO NATIVO FIREFOX CANDIDATO CONSULTIVO — 29/11/2026
+
+**Baseline:** commit 654d048962ddd1444ca89c681120e9928a458542; blob anterior d24f832fae1a50c58c30db1437301c38caaeef57.
+
+**Deliberação:** Responsável informou expressamente neste Chat 1: “Não tenho outro computador disponível. Reavalie a estratégia B2 considerando exclusivamente os recursos existentes, sem reduzir os requisitos de segurança.” Bancada física independente indisponível; não comprar, contratar, instalar ou retomar virtualização/GNOME/Xvfb/Desktop/Tunnel. Preservar decisão Xvfb suspenso e mandato 19450125456357b2cccf1a178c2de2f73d452e9d condicionado. Revisão dos commits 081490f882342685dce1b04b066004fb5ef5329a e 19450125456357b2cccf1a178c2de2f73d452e9d: navegador real, HTTP, UI, custódia, isolamento, proteção interna, integração autenticada e testes são requisitos; compositor não é requisito. Não substituir evidência do nível efetivo por nível configurado, presença de seccomp ou mero log de negativa.
+
+**Pesquisa e estratégia:** Consulta 29/11/2026: https://firefox-source-docs.mozilla.org/tools/profiler/sandbox.html descreve profiler nativo com feature Sandbox, marcadores de política, solicitações e decisões de auditoria/negação, inclusive modo permissivo, PID e pareamento child/FSBroker; pilhas podem exigir builds especiais. https://firefox-source-docs.mozilla.org/tools/profiler/code-overview.html descreve inicialização e exportação JSON via MOZ_PROFILER_SHUTDOWN; https://firefox-source-docs.mozilla.org/remote/Security.html confirma que acesso sistêmico remoto concede privilégios amplos e não possui autenticação própria; permanece proibido. Tentativa de abrir fonte exata https://hg.mozilla.org/releases/mozilla-esr153/raw-file/44242c0bf7eef0918a458568730d8e36022e0743/security/sandbox/linux/Sandbox.cpp indisponível via pesquisa. Documentação corrente não comprova feature, marcadores, nível efetivo, proteção, possibilidade de coleta segura nem equivalência na build 153.8.0 ESR. Novo candidato consultivo: diagnóstico nativo de Firefox headless já autenticado via profiler/telemetria local de diagnóstico suportada e observação independente /proc, sem servidor gráfico. Nenhuma prova nova de execução. Profiler sozinho não prova nível efetivo, papel/remoteType, PID da página, ausência de redução ou todos os mecanismos esperados. Não flexibilizar exigência de diagnóstico do fabricante; eventual substituição do meio gráfico requer equivalência integral demonstrada e nova deliberação/autorização de ensaio.
+
+**Mandato consultivo Chat 1 → Chat 4 (PREPARADO; somente leitura):** Consultar mandato integral em atividades/CORVO-DEVS/ESTADO.md no checkpoint deste mesmo commit; avaliação estática única, nenhuma execução, nenhuma flexibilização, retorno conclusivo ou suspensão.
+
+**Estado e próxima ação:** B1/B3 (8/8,25/25), B4 (11/11) aceites preservados; F1 PASS no alcance reportado; F2 GNOME FAIL histórico; Firefox autenticado e cinco ambientes irmãos preservados. Xvfb suspenso; portões A/B não executados; B2 bloqueado, T01–T12 0/12; B5 pendente; produção NÃO HOMOLOGADA. Preservar MAIL_VERIFIED_AUTHORITY_REQUIRED, nenhuma alteração local, aquisição, chave, instalação, serviço ou acesso Drive/corpus. Próxima ação única: responsável encaminhar manualmente ao Chat 4 o mandato consultivo de avaliação estática do diagnóstico nativo de Firefox registrado neste checkpoint, para retorno conclusivo ou encerramento do candidato. Nenhuma comunicação automática.
+
+**Histórico integral abaixo preservado.** Próximas ações anteriores conflitantes são históricas.
+
 ## CHECKPOINT ATUAL — B2 XVFB SUSPENSO / PRÉ-CONDIÇÃO SEGURANÇA INCONCLUSIVA / INFRAESTRUTURA INDEPENDENTE A AVALIAR — 29/11/2026
 
 **Baseline:** commit a34f8b6c8c61e9288f49696084b97c37e88a1e89; blob anterior a14b5bfd47b3389b92a175275f72dd9482fa11ad.
