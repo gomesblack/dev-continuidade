@@ -1,5 +1,15 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — B2 BANCADA CONDICIONADA AUTORIZADA — 29/11/2026
+
+**Baseline anterior:** blob 9423644c64845ffe65325fb735c14717ce862944.
+
+**Autorização expressa do responsável:** “Autorizo especificamente o Chat 4 a realizar a inspeção focalizada, preparar e executar a bancada isolada COR-MAIL B2, derivada da versão B4 aprovada, conforme a decisão registrada no commit fcddce3fe48b4cb078a39d13e95a394770922248. Autorizo a geração e o cadastro de chaves exclusivamente sintéticas, o serviço HTTP de teste isolado, a implementação condicionada à suficiência dos contratos existentes, os testes T01–T12, regressão focalizada, integridade e rollback. Não autorizo alterações de schema, formato de assinatura, instalação de ferramentas, novos serviços permanentes, alterações produtivas ou promoção de patches.”
+
+**Estado:** autorização B2 CONCEDIDA no escopo condicionado; parecer b6b7ccbaac995a96c43f2f7b729460331ed7005c, entrega final faa653eae1e6dca48efb9fa5269c553560e749a0, deliberação fcddce3fe48b4cb078a39d13e95a394770922248 e aceite B4 ad2e5dde16e1e23f99a3ec135515cd791fa67f52 são referências vinculantes. Mandato PREPARADO, encaminhamento manual e execução pendentes. B1/B3 (8/8,25/25) e B4 (11/11) VALIDADOS NA BANCADA e encerrados; autorizações anteriores consumidas. B2 não implementado nem validado.
+
+**Limites e continuidade:** nenhuma alteração de schema, formato de assinatura, instalação, novos serviços permanentes, driver/SQLite produtivos, migração real, promoção de patch, credencial produtiva, modificação de MAIL_VERIFIED_AUTHORITY_REQUIRED, Drive/corpus, integração externa ou retomada Desktop/Tunnel. B5 pendente, produção NÃO HOMOLOGADA, G07/D05/D06/D07 e F1/V102-C/P3–P4 bloqueados, P2/V102-B parciais, H1–H7 não autorizados, M-C–M-H não liberadas em bloco, demais aceites preservados. Nenhuma operação Ubuntu, chave ou teste executado pela coordenação nesta rodada. **Próxima ação única:** responsável encaminhar mandato ao Chat 4 sucessor para inspeção focalizada e execução condicionada; Chat 4 retorna matriz, evidências, integridade, rollback, limites e commit/releitura para aceite em bancada, ou impedimento concreto antes de ultrapassar autorização. Não solicitar novamente autorizações abrangidas. Histórico abaixo preservado integralmente; autorização pendente anterior é histórica.
+
 ## CHECKPOINT ATUAL — B2 ARQUITETURA APROVADA CONDICIONALMENTE / BANCADA PENDENTE — 29/11/2026
 
 **Baseline anterior:** blob 2c5b5ec8efbf28e0b91cf6a8ca92b6c37c5447f6.
