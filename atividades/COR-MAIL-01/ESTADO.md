@@ -1,5 +1,15 @@
 ## PARECER CHAT 3 — B2 v1.0 — ASSINATURA ED25519 INDIVIDUAL NA INTERFACE WEB — 29/11/2026
 
+## CHECKPOINT ATUAL — CHAT 4 SUCESSOR / FASE 2 PREPARAÇÃO GRÁFICA / RECUPERAÇÃO DO RUNNER PENDENTE — 29/11/2026
+
+**Baseline:** checkpoint b3ba9485f630f7d082921d5748f1051e789d7f6b; blob anterior 85c9d15252714c9de3f62506d97af9e5a7d8e90f. Mandatos b973feb48cdff4ced22ad6579076af53b86b506a e 19450125456357b2cccf1a178c2de2f73d452e9d preservados.
+
+**Evidência reportada pelo operador:** três hashes da fase 1 conferidos com sucesso; oito executáveis localizados. ELF GNOME Shell/Xwayland sem dependências ausentes na saída do host; RUNPATH e bibliotecas privadas Mutter 14/GNOME localizados, NSS sintético e política D-Bus conferidos. Opções headless/virtual-monitor confirmadas pelo help local; módulos Mesa e recursos gráficos localizados, dependências dinâmicas inspecionadas sem ausências. Não constitui prova de execução dentro da fronteira. Inventários de fixtures/evidence e tools não localizaram definição do runner anterior no alcance inspecionado; relatórios contêm runner_sha256, não o executor recuperado. Hipótese de runner temporário/incorporado ao comando original não confirmada.
+
+**Decisão:** preservar fase 1 sem repetir ensaio; interromper varreduras repetitivas e recuperar do Chat 4 anterior a especificação/comando original da recuperação 10 fase 1 para revisão somente leitura e derivação da fronteira F2. Não executar o comando antigo. Se fonte indisponível, retornar à coordenação com lacuna; não presumir equivalência de montagens. F2 ainda não executada, F3 pendente, B2 T01–T12 0/12; B1/B3/B4 e guarda MAIL_VERIFIED_AUTHORITY_REQUIRED preservados no alcance registrado. Nenhuma instalação, download, VM, alteração do Ubuntu ou produção nesta rodada. Nenhuma nova autorização requerida dentro do mandato.
+
+**Próxima ação única:** operador fornecer o comando original completo da F1 do Chat 4 anterior, sem executá-lo e sem segredos. Preservar histórico abaixo.
+
 ## CHECKPOINT ATUAL — CHAT 4 SUCESSOR / RECUPERAÇÃO B2 FASE 1 PASS REPORTADO / FASE 2 LIBERADA — 29/11/2026
 
 **Baseline anterior:** commit b973feb48cdff4ced22ad6579076af53b86b506a; blob 022bb6f9026cfc67b6fc4c1d5c6536c6d0a1e6eb. Mandato integral autorizado em b973feb48cdff4ced22ad6579076af53b86b506a; proposta 5eb67ce16122a741787747cc0b5e91aad7df877b; parecer c217fe9c5d35899b541e2767693eae2924d79c49; mandato de engenharia 19450125456357b2cccf1a178c2de2f73d452e9d. Nenhuma nova autorização necessária dentro do escopo.
