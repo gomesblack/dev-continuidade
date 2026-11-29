@@ -1,5 +1,15 @@
 # Índice de continuidade — DEVS
 
+## ESTADO VIGENTE — EXTENSÃO MÍNIMA B2 AUTORIZADA EXCLUSIVAMENTE EM BANCADA — 29/11/2026
+
+**Baseline anterior:** blob 041a799f3e36ccbfd0553c81c0ea97ed7d00d095.
+
+**Autorização expressa do responsável:** “Autorizo especificamente o Chat 4 a projetar, implementar e validar a extensão mínima COR-MAIL B2 conforme a decisão registrada no commit 081490f882342685dce1b04b066004fb5ef5329a, exclusivamente em cópia isolada derivada de B4 e bancos sintéticos. Autorizo a integração autenticada web–Executor, adaptador local temporário indispensável, cadastro, rotação e revogação de chaves sintéticas, compatibilidade B4 e extensão mínima versionada de schema e envelope somente quando a necessidade for demonstrada. Autorizo T01–T12, regressão focalizada, integridade e rollback. Não autorizo instalação de ferramentas, alterações de contas ou segurança do Ubuntu, serviços permanentes, alterações produtivas, migração de bancos reais ou promoção de patches.”
+
+**Estado:** autorização complementar B2 CONCEDIDA no escopo expresso, superando a proibição anterior de extensão de schema/envelope apenas na bancada e sob necessidade demonstrada. Referências vinculantes: decisão 081490f882342685dce1b04b066004fb5ef5329a, diagnóstico 4d493fa65e093e0767eb9d04f6dcda376c2fa08b, mandato anterior 468c507864d576f3817acfb3d7f9471be7ee450a, arquitetura fcddce3fe48b4cb078a39d13e95a394770922248, parecer b6b7ccbaac995a96c43f2f7b729460331ed7005c e aceite B4 ad2e5dde16e1e23f99a3ec135515cd791fa67f52. Inspeção focalizada concluída; não repetir as duas rodadas nem os testes já aceitos por rotina. B2 ainda não implementado, T01–T12 0/12 executados conforme diagnóstico. Mandato complementar PREPARADO; encaminhamento manual e execução pendentes.
+
+**Limites e continuidade:** B1/B3 (8/8,25/25) e B4 (11/11) VALIDADOS NA BANCADA, aceites preservados. B2 extensão autorizada, implementação/validação pendentes; B5 pendente e produção NÃO HOMOLOGADA. Proibidos alterações de contas/segurança do Ubuntu, instalação, serviços permanentes, driver/SQLite produtivos, migração real, promoção de patches, credenciais reais, modificação da guarda MAIL_VERIFIED_AUTHORITY_REQUIRED, Drive/corpus, integração externa e retomada Desktop/Tunnel. G07/D05/D06/D07 e F1/V102-C/P3–P4 bloqueados, P2/V102-B parciais, H1–H7 não autorizados, M-C–M-H não liberadas em bloco, demais aceites preservados. Nenhuma operação Ubuntu, chave ou teste executado pela coordenação nesta rodada. **Próxima ação única:** responsável encaminhar mandato complementar ao Chat 4 sucessor; este retoma o diagnóstico aceito e executa dentro do novo escopo, retornando matriz, evidências, integridade, compatibilidade, rollback e commit/releitura para aceite limitado à bancada, ou impedimento concreto que exceda autorização. Histórico abaixo preservado integralmente; a pendência anterior de autorização complementar é histórica.
+
 ## ESTADO VIGENTE — B2 BLOQUEIO ACEITO / EXTENSÃO MÍNIMA PROPOSTA — 29/11/2026
 
 **Baseline anterior:** blob c2259557b38603d092d0b5891c6db2183eb638c9.
