@@ -1,5 +1,15 @@
 ## PARECER CHAT 3 — B2 v1.0 — ASSINATURA ED25519 INDIVIDUAL NA INTERFACE WEB — 29/11/2026
 
+## CHECKPOINT ATUAL — CHAT 4 / RUNNER F1 RECUPERADO / F2 PREPARADA — 29/11/2026
+
+**Baseline:** commit 620ebd92a07ce1d36e67ae8f051137eebf84f2a8; blob anterior 5b3f287bd62c6012cab42adc4b3004203f559f3e. Índice consultado (blob a1f88073834b04dcbed5f38fee5cb1de5a413d04).
+
+**Recuperação documental:** operador forneceu o comando integral original F1. Fronteira recuperada: namespaces privados, ambiente limpo, capacidades zeradas, raiz e montagens de sistema somente leitura, tmpfs e NSS sintéticos, sem sessão host. Operador reportou tentativa de executar novamente F1: integridade inicial PASS, DESTINO_JA_EXISTE, STATUS_EXECUCAO=1. A guarda interrompeu antes da criação de destinos e antes de iniciar o sandbox; não invalida o PASS original. Não apagar nem repetir F1.
+
+**F2 PREPARADA, não executada:** arquivo entregue na conversa cormail-recuperacao-10-f2.sh SHA-256 aeead21790f4be20df12500124cd380872482622fef0491617aaf2970cb32a5b; sintaxe Bash e Python externa/interna conferida no ambiente de preparação, sem validação de execução Ubuntu. Derivação do comando original; novos destinos exclusivos fixtures/recuperacao-10-f2 e evidence/recuperacao-10-f2; preservação da integridade F1/B4/Firefox pré/pós, D-Bus privado com nomes e métodos delimitados, sem ativação externa, GNOME headless monitor 1280x720, Wayland registry/sync e credencial de peer, Xwayland real e teste xdpyinfo com/sem autorização sintética, verificação de namespaces/privilégios e encerramento. Sem montagem de sessão host, GPU física, rede externa ou execução Firefox. Se FAIL/inconclusivo, interromper e preservar evidências. F3 e engenharia B2 continuam condicionadas. Nenhum código operacional armazenado neste repositório.
+
+**Próxima ação única:** operador executar arquivo F2 entregue após verificação SHA-256 e retornar saída sanitizada via xclip. Autorizações anteriores preservadas.
+
 ## CHECKPOINT ATUAL — CHAT 4 SUCESSOR / FASE 2 PREPARAÇÃO GRÁFICA / RECUPERAÇÃO DO RUNNER PENDENTE — 29/11/2026
 
 **Baseline:** checkpoint b3ba9485f630f7d082921d5748f1051e789d7f6b; blob anterior 85c9d15252714c9de3f62506d97af9e5a7d8e90f. Mandatos b973feb48cdff4ced22ad6579076af53b86b506a e 19450125456357b2cccf1a178c2de2f73d452e9d preservados.
