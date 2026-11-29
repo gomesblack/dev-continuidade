@@ -1,5 +1,15 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — EXTENSÃO MÍNIMA B4 AUTORIZADA EXCLUSIVAMENTE EM BANCADA — 29/11/2026
+
+**Baseline anterior:** blob e1b30702d3fdff1c064d0e4b860e6f7bb2b6ac59.
+
+**Autorização expressa do responsável:** “Autorizo especificamente o Chat 4 a projetar, implementar e validar a extensão mínima de schema, proveniência e contratos de consentimento COR-MAIL B4, exclusivamente em cópia isolada e bancos sintéticos, conforme a decisão registrada no commit f5bd8daea3f1d207a50e58fb94ffc5fbc0f4eb31. Autorizo os testes T01–T11, regressão focalizada, compatibilidade e rollback. Não autorizo alterações produtivas, migração de bancos reais nem promoção de patches.”
+
+**Estado:** autorização complementar de schema/proveniência B4 CONCEDIDA exclusivamente no laboratório isolado; a proibição anterior de mudança de schema em banco sintético fica superada somente nesse escopo. Demais restrições do mandato db5894e12ccdb20e9c89f2be7ff16bca8c329cfe preservadas. Decisão arquitetural f5bd8daea3f1d207a50e58fb94ffc5fbc0f4eb31, política cffd5b23755c189e70882b97f4759da9fe8defb1, parecer 9f22841b6b1d7e60822007fcd7112bc4a7739f98 e diagnóstico 37f070563e320ba3b486267e37cbd3f1c9981ee4 permanecem referências. Inspeção focalizada concluída; não repetir 47 arquivos e nove mutações por rotina. Nenhuma implementação B4 ou T01–T11 comprovada até aqui.
+
+**Limites e continuidade:** nenhum driver/SQLite produtivo, migração de banco real, promoção de patch, modificação da guarda MAIL_VERIFIED_AUTHORITY_REQUIRED, instalação, credencial produtiva, Drive/corpus ou integração externa. Desktop/Tunnel suspensos. B1/B3 continuam VALIDADOS NA BANCADA e encerrados (8/8,25/25); B2/B5, produção, G07/D05/D06/D07 e demais portões conservam estados anteriores, H1–H7 não autorizados e M-C–M-H não liberadas em bloco. Nenhuma operação Ubuntu executada por esta coordenação. Mandato complementar PREPARADO, encaminhamento manual e execução PENDENTES; autorização concedida não é implementação. **Próxima ação única:** responsável encaminhar o mandato complementar ao Chat 4 sucessor; este retoma do diagnóstico já aceito, projeta e implementa no escopo autorizado, valida e retorna evidências e commit/releitura para aceite limitado à bancada. Não solicitar nova autorização para ações abrangidas. Histórico anterior preservado integralmente; a pendência de autorização de schema sintético nos registros anteriores é histórica.
+
 ## CHECKPOINT ATUAL — B4 BLOQUEIO ACEITO / EXTENSÃO MÍNIMA PROPOSTA — 29/11/2026
 
 **Baseline anterior:** blob 83ec658184b1b5dabe043b21a7a7c4251001936d.
