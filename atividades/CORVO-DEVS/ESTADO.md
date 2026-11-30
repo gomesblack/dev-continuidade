@@ -1,5 +1,64 @@
 # CORVO DEVS — Estado e continuidade da coordenação
 
+## ENTREGA CHAT 3 → CHAT 1 — PARECER FOCALIZADO B5 v1.1 — 30/11/2026
+
+**Estado:** parecer consultivo PREPARADO, sem engenharia/ensaio/Ubuntu; Grupo I NÃO HOMOLOGADO. Fonte: mandato eb07c8d34186fcee2eee6fddeef6e741e0b0678e, parecer base dcc17a678cde32a0d794ad408e77f350b580b607, devolutiva 350e8d043563de01a00da83fb8efe6b23283eb9d, autorização histórica e6a66f380078ce5b34929c70202e3fb899567523. Documentos gerais e COR-MAIL-01 lidos na main em 30/11/2026; sem leitura de código local, relatórios ou bancos.
+
+**Decisão:** conservar SQLite autoritativo e serviço durável existentes. Nenhum novo SGBD, serviço externo, DDL ou política temporal sem inspeção focalizada e deliberação. O critério prioritário é ausência de reativação após restart ou rollback, não a simples integridade do backup. Cinco PASS I01/I04/I05/I07/I08 permanecem exclusivamente sintéticos; três parciais I09/I10/I12, FAIL I11, três pendentes I02/I03/I06. Preservar FAIL I07-01 instrumental; não repetir PASS por rotina.
+
+### P1 — I11/I06: tempo, atualidade e anti-rollback
+
+**Evidência reportada:** I11 retrocesso intra-instância negado; em nova instância, com mesmo banco e relógio sintético retrocedido, consentimento expirado autorizou leitura derivada: RETROCESSO_RESTART=ALLOW_OBSERVADO e B5_I11=FAIL. **Hipótese não confirmada:** referência temporal somente em memória ou reconstruída inadequadamente. Nenhuma evidência de exposição produtiva ou alteração de relógio real.
+
+**Propriedades normativas:** (a) tempo confiável suficiente para comparar validade/expiração; (b) continuidade de limites entre instâncias, inclusive processo reiniciado e host reboot; (c) prova de atualidade do estado restaurado fora do domínio de rollback; (d) proibição de ressuscitar revogações, grants antigos, consentimentos terminais, epochs, nonce, operação e ledger; (e) leitura e escrita bloqueadas até verificação completa e revalidação de autoridade/escopo; (f) restauração positiva apenas com prova independente íntegra e completa ou estado atual demonstrado, jamais apenas checksum de snapshot. Monotonicidade em processo não prova UTC nem continuidade após reboot; assinatura autentica conteúdo, não prova frescor. O relógio local retrocedível, mtime ou watermark no próprio snapshot não satisfazem atualidade independente.
+
+**Modelo de ameaça:** restart, regressão de tempo, restauração de snapshot anterior, indisponibilidade, perda/adulteração ou rollback conjunto de referência e banco; delimitar separadamente host/kernel/admin comprometido, que não é coberto sem raiz de confiança apropriada. Se tempo ou prova externa é inconclusivo, DENY/quarentena, sem efeitos nem divulgação protegida; não falsificar caminho positivo de I06.
+
+**Régua e alternativas:** (1) mecanismo existente comprovadamente fora do domínio de rollback e durável: prioridade por compatibilidade/custo/recuperação; conferir confiança, atomicidade ou protocolo de vínculo, isolamento, disponibilidade e reversão. (2) extensão mínima de referência independente e protegida com estado/ordem suficiente para verificar frescor: candidata somente se lacuna comprovada; exige sincronização durável e análise de falha entre commits. Marcador de alto nível detecta antigo mas não reconstrói histórico. (3) autoridade externa: tecnicamente possível, porém acrescenta dependência, custo e disponibilidade; somente se necessária e aprovada. (4) só watermark no DB/snapshot ou relógio local: rejeitados como prova de I06; (5) novo SGBD: rejeitado nesta fase, não resolve anti-rollback automaticamente.
+
+**Contrato de recuperação:** bloquear operações; preservar fonte/artefatos; verificar integridade, versão e compatibilidade em cópia; consultar estado e evidência posterior independente; reconciliar integralmente eventos/revogações/nonce/ledger na ordem, sem replay de efeitos; reestabelecer tempo e autoridade; reconstruir host/guards; revalidar acesso; só então liberar sob aceite. Fonte posterior incompleta, indisponível ou não comprovada implica DENY. Ancoragem sem ledger completo pode detectar atraso, mas não recuperar efeitos perdidos.
+
+### P2 — I09/I10: resultado incerto, concorrência e idempotência
+
+**Contrato:** MAIL_COMMIT_UNKNOWN permanece em quarentena durável após restart/restore, sem retry de efeito incerto; leitura autoritativa coerente e estado de transação precisam distinguir COMMIT confirmado, rollback comprovado e indeterminado. Identificador/digest/operação/resultado/nonce/auditoria necessários devem ter unidade transacional comprovada ou protocolo equivalente que nunca autorize duplicação. Conflito de identificador/digest: DENY. Registro de resultado confirmado: consultar/devolver sem repetir. Comprovação de não efetivação: eventual tentativa nova somente com autorização/nonce válidos e contrato específico. Indisponibilidade, conflito de escritores, lacuna do ledger ou snapshot antigo sem I06: DENY. O fence/writer único e concorrência entre instâncias exigem validação de serialização e do resultado autoritativo, não flags em memória. COMMIT BUSY pode deixar transação ativa; não confundir exceção com rollback.
+
+### P3 — I02/I03: migrador explícito
+
+Migrador não é inicializador: validar versões auth/store/DDL de origem/destino e compatibilidade do código; usar cópia sintética exclusiva, backup validado e serviço quiescente sem escritor/efeitos; converter preservando autoridades, consentimentos, revogações, proveniência DIRECT/FORWARD, ledger, nonce e auditoria sem inventar dados legados. Usar transação SQLite para etapas compatíveis, incluindo versionamento, com publicação somente após validação, ou mecanismo de staging por etapa não transacional. Interrupção antes do commit: origem intacta; depois do commit: estado completo ou quarentena se confirmação incerta; versão futura, falha, incompatibilidade, reexecução indevida e corrupção: DENY e rollback não destrutivo em cópia. Código antigo só pode voltar se compatibilidade com schema resultante for provada. Sem DDL executável ou banco real nesta fase.
+
+### P4 — Matriz residual e regressão
+
+| ID | Pré-condição / subcaso e prova requerida | Resultado e interrupção/rollback |
+| --- | --- | --- |
+| I01 PASS histórico | Regressão focal se writer/fence ou PRAGMAs mudarem; witness persistente | Única autoridade; divergência interrompe |
+| I02 PENDENTE | Versão origem/destino, cópia, migração integral + versão desconhecida/futura | Conversão completa ou DENY sem publicar parcial |
+| I03 PENDENTE | Falha pré/durante/pós commit e rerun; origem e manifesto pré/pós | Recuperar cópia íntegra, sem dupla migração |
+| I04 PASS histórico | Regressão se quiescência, journal, backup ou sincronização mudarem | Snapshot consistente verificável, preservar original |
+| I05 PASS histórico | Regressão se validação de atualidade/restore mudar | Integridade não implica elegibilidade; DENY sem I06 |
+| I06 PENDENTE | Snapshot atual, antigo com prova posterior completa, prova indisponível/adulterada | ALLOW só após recuperação integral; demais DENY |
+| I07 PASS histórico | Regressão se reconstrução de autoridade/tempo mudar; preservar FAIL i07-01 | Reinício com limites preservados e sem reativação |
+| I08 PASS histórico | Regressão se unidade de commit/quarentena mudar; sem chamar crash de power loss | 0/0/1 efeitos conforme corte; não duplicar |
+| I09 PARCIAL | Commit antes/depois da resposta, transação incerta, leitura indisponível, restart concorrente | Quarentena durável; sem retry do efeito incerto |
+| I10 PARCIAL | Mesmo nonce/digest, conflito, restart, restore atual e snapshot antigo | Um efeito por operação; snapshot antigo bloqueado sem I06 |
+| I11 FAIL | Expiração e retrocesso antes/depois do restart, autoridade temporal ausente | Expirado DENY entre instâncias; falha preservada até correção comprovada |
+| I12 PARCIAL | Quiescência, FS/locks/fsync, auditoria, indisponibilidade e encerramento; regressão afetada | Portões pré/pós PASS; abortar em falha comum |
+
+Ensaios negativos precisam de evidência explícita de zero divulgação/efeitos indevidos, não só código de retorno. Preservar relatório I11 e I07-01, base e instrumentação. Distinguir queda de processo de interrupção elétrica/power loss; esta não foi demonstrada. Não repetir os cinco PASS sem dependência alterada. Bancada sintética não é produção; Grupo II permanece bloqueado por B2 final (0/12) e não autorizado (0/6). B1/B3, B4 e MAIL_VERIFIED_AUTHORITY_REQUIRED preservados; G01/G12/G07 e Desktop/Tunnel intocados.
+
+### Inspeção estritamente somente leitura a propor ao Chat 4 (sem executar nesta entrega)
+
+Verificar pontos reais de decisão temporal/expiração no mail-b4-policy, mail-access, mail-durable, mail-trusted-host, schema e composição app; origem do relógio e estado em memória versus persistência antes/depois do restart; referência independente de atualidade, cobertura/atomicidade e proteção de rollback; fluxo MAIL_COMMIT_UNKNOWN, commit, nonce, ledger, concorrência e auditoria; mecanismo de migração/versão/inicialização e tabelas/consumidores afetados; runtime SQLite efetivo, journal_mode, synchronous, foreign_keys, recursive_triggers, arquivos WAL/journal, quiescência e storage/fsync. Não abrir DB real. Confirmar especificamente vulnerabilidade WAL-reset apenas se WAL/concorrência e versão efetiva a tornarem aplicável; não inferir pelo Node. Delimitar arquivos e consumidores, proveniência, antes de propor mudança; retornar achados COMPROVADO/HIPÓTESE/NÃO VERIFICADO.
+
+### Menor proposta de engenharia futura, condicionada à autorização específica
+
+**Sequência técnica:** 1) inspeção focalizada só leitura e diagnóstico de causa I11; 2) contrato tempo/atualidade com extensão mínima apenas se comprovadamente necessária; 3) transições duráveis de quarentena/idempotência e reconciliação; 4) migrador explícito e recuperação de interrupção; 5) ensaios residuais e regressões dependentes. Não iniciar correções nem novos testes sob mandato documental. **Riscos:** descompasso entre estado/âncora, perda de disponibilidade em fail-closed, quebra de compatibilidade, perda de evento e replay, falso positivo de teste, fsync/FS inadequados; mitigação com cópia isolada, fonte preservada, corte e rollback não destrutivo, sem publicação antecipada. **Aceite de engenharia:** I11 nega expirado após restart/retrocesso; I06 demonstra recuperação atual com prova externa e bloqueia passado/incompleto; I09 sem duplicação e com indisponibilidade DENY; I10 sem replay pós-restore antigo; I02/I03 migração/rollback consistentes; I12 portões pertinentes fechados; B5 Grupo I integral somente após evidência por subcaso. Validação produtiva, RPO/RTO, retenção, autoridade/backup físico e B2 exigem decisão própria.
+
+**Fontes técnicas:** SQLite Transaction https://www.sqlite.org/lang_transaction.html; Backup API https://www.sqlite.org/backup.html; WAL https://www.sqlite.org/wal.html (bug WAL-reset corrigido em SQLite 3.51.3 de 13/03/2026; backports 3.44.6 e 3.50.7); Linux clock_gettime https://man7.org/linux/man-pages/man3/clock_gettime.3.html. Consultadas 30/11/2026; vigência do runtime local NÃO VERIFICADA. Referência técnica primária abrangente continua sendo parecer B5 v1.0, sem duplicar pesquisa geral.
+
+**Devolutiva ao Chat 1:** recomendo aprovar este parecer como especificação consultiva, sem alterar estado de homologação; decidir eventual proposta específica de inspeção/engenharia e autorização do responsável. Não encaminhar execução ao Chat 4 por este parecer. Nenhuma ação operacional, produção, Drive ou corpus foi acessada. O registro é histórico documental consultivo e não notifica outro chat.
+
+
+
 ## CHECKPOINT ATUAL — CHAT 1 SUCESSOR / B5 GRUPO I DEVOLUTIVA ACEITA NO ALCANCE / REVISÃO CONSULTIVA FOCALIZADA — 30/11/2026
 
 **Retomada:** Chat 1 sucessor assume Coordenação Geral, sem acumular Chat 3 (Pesquisa e Tecnologia), Chat 4 (Engenharia e Validação) ou Chat 5 (recuperação e transferência). Aplicação existente: /home/gomes/Documentos/Estudio/app/driver. Repositório privado gomesblack/dev-continuidade, branch main. Base verificada: commit 350e8d043563de01a00da83fb8efe6b23283eb9d; blobs INDICE.md 7a7757fc3e1d068d2016a3e64868843f30b55873, DEVS-NEXO/ESTADO.md dbbbabd268db154611b82689fd3a7c0635d478a5, CORVO-DEVS/ESTADO.md 375c780f8c10bd91831603f24f1a1485f1bfd3a6, COR-MAIL-01/ESTADO.md 34f90467b13f86736905a996a66ee0826fe019d5. COR-MAIL relido no commit e main com igualdade integral. Os checkpoints gerais anteriores (0/12 e diagnóstico pendente) são históricos, superados quanto ao avanço B5, não quanto às restrições preservadas.
