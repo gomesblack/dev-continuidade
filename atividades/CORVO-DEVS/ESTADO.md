@@ -1,3 +1,11 @@
+## CHECKPOINT — CHAT 4 / Q1 FP32 INTERROMPIDO ANTES DA CARGA — 30/11/2026
+
+**Evidência reportada:** q1-fp32-v2.py SHA256 esperado 95e2adf1be6b5d2b3095ce4a939eecf29507d10e24544cf88552d412a8ff9764, INTEGRIDADE_SCRIPT=PASS, RAM_HOST_PREVIA_BYTES=12884430848. Supervisor externo iniciou unidade temporária; amostras iniciais swap=0, OOM=0, OOM_KILL=0. FASE=IMPORTACAO, ERRO=RuntimeError, PROCESSO_DE_INFERENCIA_1; nenhum marcador de carga FP32. VOLUME_OFFLINE_AUDITADO=PASS, agregado estável 52612976640 bytes, folga 1074114560. Recuperação adicional RECUPERACAO_LIMITADA_FALHOU, STATUS_FP32=1, STATUS_CONTROLADOR=1. Não presumir causa do RuntimeError, OOM ou corrupção. Nenhuma prova de carregamento real ou treinamento.
+
+**Revisão:** código v2 inspecionado por hash no ambiente de análise; RuntimeError genérico ocultava causa e fallback desnecessário após auditoria positiva. Ambiente mínimo do fallback excluía variáveis de conexão com systemd de usuário, hipótese para falha adicional, não comprovada. Patch v3 preparado e compilado sem executar, SHA256 esperado 9749d5c02813978173e385ec679a113f3c384d7f4d613160e9938dc3deacaf3d: separar imports/threads/tokenizer, diagnóstico limitado à exceção e frames sanitizados, preservar XDG_RUNTIME_DIR/DBUS_SESSION_BUS_ADDRESS apenas para recuperação, evitar fallback redundante após auditoria. Limites e isolamento mantidos, v2 preservado. Próxima ação única aplicar patch local verificado e retomar ensaio supervisionado; sem novo download. Q1 PARCIAL, Q2/Q3 não iniciados, demais bloqueios preservados.
+
+**Organização operacional:** responsável solicitou limpeza posterior de Downloads, hoje acumulando duplicatas dos scripts transferidos. Priorizar correções locais sem novos downloads; inventariar e conferir identidade de arquivos do DEVS antes de qualquer limpeza, preservar materiais alheios, não apagar indiscriminadamente. Limpeza não executada. Histórico integral abaixo.
+
 ## CHECKPOINT — CHAT 4 / Q1 AQUISIÇÃO MODELO-BASE PASS / CARGA FP32 PENDENTE — 30/11/2026
 
 **Mandato e baseline:** bad5a25f4fc2947806212f3bfc8fd5d9c4664a9a; main 5e8df7366be037d1ceb4e3fb8be4c2b584bbdaba; blob e9227e24894fa54a12113a4ed6262eb7656f36a9. Registro exclusivo neste documento.
