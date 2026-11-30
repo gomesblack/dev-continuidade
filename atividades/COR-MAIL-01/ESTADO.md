@@ -1,3 +1,30 @@
+## CHECKPOINT ATUAL — CHAT 4 / B5 GRUPO I / I12 SUBCASOS PASS / DEVOLUTIVA À COORDENAÇÃO — 30/11/2026
+
+**Base:** commit 4ac2f0f17184b2e0f7a3761ca30a88885e901850, blob anterior 588f15c5ab1b7012b8758d262cefa5e1829ee0ac; índice, DEVS-NEXO, CORVO-DEVS e COR-MAIL relidos. Matriz dcc17a678cde32a0d794ad408e77f350b580b607 e autorização e6a66f380078ce5b34929c70202e3fb899567523 preservadas.
+
+**I12 validação parcial reportada pelo operador:** SELFTEST_COLETA, INTEGRIDADE_PRE, FRONTEIRA_I12, SCHEMA_I12, FK_DENY, ROLLBACK_FIXTURE, AUDIT_APPEND_ONLY, SEED_FECHADO, STORAGE_READONLY_DENY, BACKUP_DESTINO_INVALIDO_DENY, BACKUP_CONTROLE, ORIGEM_PRESERVADA, TESTEMUNHA_I12, PROCESSOS_DISTINTOS, I12_SUBCASOS, FSYNC_I12, ENCERRAMENTO_INTERNO, INTEGRIDADE_POS e B5_I12_SUBCASOS PASS. B5_I12=PENDING. NODE_RETURN, SEED_RC, COPY_RC, WITNESS_RC, SANDBOX_EXIT_CODE e STATUS_EXECUCAO zero; stderr Node/seed/copy/witness/bwrap/externo, linhas não classificadas, resíduos identificáveis pré/pós e proc inacessíveis pós zero; TIMEOUT=NAO. SHA-256 reportado de evidence/i12-closure-01.json: f0b4ac47973889304f57f90c9abd8de2aa48345912f535daf6e2fdeb46061db1. Sem acesso independente ao Ubuntu nem leitura direta do relatório nesta rodada; não inferir hashes individuais dos bancos. Cobertura estrutural em nova fixture, sem executar serviço/Trusted Host, sem relógio temporal, sem falha física de mídia, sem comprovar quiescência produtiva ou proteção integral contra downgrade/reativação. Falha de auditoria de serviço já exercitada parcialmente no I09, não repetida. Regressão temporal suspensa. Guardas pré/pós reportadas preservam inclusive FAIL I11 e I07-01.
+
+**Devolutiva consolidada à coordenação (Chat 1), no alcance dos checkpoints e evidências reportadas:**
+
+| ID | Estado técnico | Relatório local / impedimento |
+|---|---|---|
+| I01 | PASS | i01-baseline-01.json — c9c7cc9566ddfc3b7168ced3b3cd67c2bebd134114bc2bcb6091f7d2d5b0f942; baseline DELETE/FULL, fence e controles negativos; não valida WAL ou produção. |
+| I02 | PENDENTE | Migrador completo de base legada não demonstrado; inicializador não substitui migração. |
+| I03 | PENDENTE | Depende de migrador explícito e recuperação de migração interrompida; não executado. |
+| I04 | PASS | i04-backup-01.json — 4b11abf39821c2580966ea6181243127639415e6ea9b57b0db31ae554665d597; backup/corte congelado e recusa de cópias inválidas no harness; sem WAL/power loss. |
+| I05 | PASS | i05-restore-01.json — cc45e486c643ef02aac20b02aed2f45043328184b066f6941c3ccaea8e566656; restore atual isolado, negativos de versão/journal/corrupção; sem liberar serviço. |
+| I06 | PENDENTE | Fonte posterior independente e completa e mecanismo autoritativo anti-rollback não demonstrados; não simular positivo. |
+| I07 | PASS | i07-restart-02.json — 533fe76ce13632c10b29063b23be0e19830826ad8f34cee2c9c13999dc91f2a8; reinício limpo e revogação persistida, preservado FAIL instrumental i07-restart-01.json — e11fc93049316b4c4e6b9ff1f07a60693c4450940955fdac33a63aec610dff86. |
+| I08 | PASS | i08-crash-01.json — b0054ecb3dfeeb5bc179dfc341a8766eda5f2c29d72feb4ecfd2d8ad9a229921; três quedas de processo com 0/0/1 efeitos esperados, não power loss. |
+| I09 | PARCIAL/PENDENTE | i09-uncertain-01.json — 6341c5655bb566532a3410d70a3169b1123c5b5adbd9a564a9c3568ef6cd8c04; cinco subcasos aprovados; quarentena entre instâncias, indisponibilidade de leitura autoritativa e resolução produtiva sem retry pendentes. |
+| I10 | PARCIAL/PENDENTE | i10-replay-01.json — 2964609dac2f9cbbf5a94720d144a7db4848a0e42662a2e4db0d6f701b027593; retry, nonce, conflito, revogação e ledger após restart/restore atual; snapshot antigo depende de I06. |
+| I11 | FAIL | i11-clock-01.json — 0e49ddac7dc629390f967ea30295c888f76665db1c01a4d8b3c5ef25e06cc4d0; ALLOW indevido de leitura após restart com retrocesso sintético; controles intra-instância e limite de expiração aprovados; causa exata e fonte temporal independente pendentes. |
+| I12 | PARCIAL/PENDENTE | i12-closure-01.json — f0b4ac47973889304f57f90c9abd8de2aa48345912f535daf6e2fdeb46061db1; armazenamento/backup/constraints/auditoria estrutural/encerramento aprovados; dependências de tempo, quiescência produtiva e regressão integral pendentes. |
+
+**Balanço:** 5/12 PASS técnicos no alcance exercitado (I01/I04/I05/I07/I08), 3 parciais (I09/I10/I12), 1 FAIL (I11), 3 pendentes sem execução integral (I02/I03/I06). Aceite da coordenação ainda pendente. A fase de ensaios independentes identificados no mandato atual está encerrada para devolutiva, não B5 integral nem aplicação homologada. Nenhum novo ensaio ou reexecução dos aprovados justificado nesta rodada; não corrigir unilateralmente. Preservar originais e evidências locais, sem rollback destrutivo, sem promover snapshots, sem liberar serviço. B2 suspenso, Grupo II 0/6 não autorizado, B1/B3/B4 aceites históricos no alcance original preservados, MAIL_VERIFIED_AUTHORITY_REQUIRED mantida, produção não homologada.
+
+**Próxima ação única:** responsável encaminhar manualmente este checkpoint consolidado ao Chat 1 para aceite do alcance técnico e deliberação das lacunas de migração, atualidade/anti-rollback, reconciliação incerta e autoridade temporal (I11 FAIL), com critérios de regressão e autorização específica de eventual correção. Chat 4 não assume coordenação nem altera B4, DDL, política ou ambiente. Nenhuma comunicação automática entre chats. Histórico integral abaixo.
+
 ## CHECKPOINT ATUAL — CHAT 4 / B5 GRUPO I / I12 CLOSURE-01 PARCIAL PREPARADO — 30/11/2026
 
 **Base:** commit 8deebcae8e04d78ac775f3e91dd6db18a156a7e2, blob anterior 8b0ea5996d7e3b19487848317e764e0acfb424ca; índice, DEVS-NEXO, CORVO-DEVS e COR-MAIL consultados. Responsável solicitou preparação, teste e registro I12 independente de autoridade temporal, preservando cinco PASS, I09/I10 parciais e FAIL I11. Matriz e autorização original preservadas.
