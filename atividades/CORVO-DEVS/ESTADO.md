@@ -1,3 +1,11 @@
+## CHECKPOINT — CHAT 4 / Q3 MERGE V2 INSTALADO / PORTÃO RAM — 01/12/2026
+
+**Baseline:** main f1ce6fa77aa830352285a8240136329bea6d3bc2, blob 9cc751d15efa9d7acc34c14c4fd932002cfed135 conferidos. Q1/Q2 concluídos, toolchain validada, merge numérico V1 demonstrado; exportação persistente pendente.
+
+**Evidência reportada:** SHA256 origem e destino q3-merge-v2.py OK; ERRO_Q3_MERGE=RAM_HOST_PREVIA_12_GIB, STATUS_CONTROLADOR=1. Arquivo V2 recebido autenticado diretamente no ambiente de análise (SHA256 4319baed1efbda5c0c15f90909e5c850326b381353fde4d7975023cb2c33926a); supervise linha312 exige RAM host >=12 GiB antes de gerar unidade ou iniciar subprocesso, após autenticação preliminar. Não houve início do merge V2 nesta tentativa; valor exato de RAM não reportado. V2 INSTALADO, correção ainda não validada no Ubuntu. Sem nova falha de exportação demonstrada. 
+
+**Próxima ação única:** após salvar trabalho, fechar normalmente Chrome e aplicativos dispensáveis (usar celular para conversa, se conveniente), executar V2 já instalado uma vez sob condição MemAvailable >=12582912 KiB e SHA confirmado. Se insuficiente, apenas informar RAM e RSS/nomes dos maiores processos, sem encerrar serviços. Preservar portões internos, limites e controles existentes; não redownload, não modificar código, não repetir Q1/Q2/toolchain. Em nova falha parar e analisar. Q3 conversão/quantização/Ollama aguardam aceite de merge. Mandato e bloqueios anteriores preservados.
+
 ## CHECKPOINT — CHAT 4 / Q3 MERGE NUMÉRICO PASS / EXPORTAÇÃO V1 FAIL / V2 PREPARADO — 01/12/2026
 
 **Baseline:** main 25f4573eb1f0ac3d257b9989fc164111f79ed53e, blob de7bf032c3095116d7436a3177125b7ca993b9b3 conferidos; índice e DEVS-NEXO relidos no alcance do mandato bad5a25f4fc2947806212f3bfc8fd5d9c4664a9a. Histórico integral preservado. Q1 e Q2 CONCLUÍDOS; toolchain Q3 VALIDADA no alcance anterior.
