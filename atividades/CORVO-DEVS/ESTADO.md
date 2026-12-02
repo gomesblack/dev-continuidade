@@ -1,3 +1,11 @@
+## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 BLOQUEIO PRELIMINAR / DIAGNÓSTICO PENDENTE — 02/12/2026
+
+**Baseline:** main ee2c672787933a2c3d9c8c253c3e072888daf3f7, blob 88bb0c308a4d763e00329d893e2d9e3915e6e1f5. Q1/Q2 concluídos; toolchain, merge V2, autenticação offline, instalação e probe BPE real V2 aprovados e preservados. Mandato Q1–Q3 e requisito funcional anteriores preservados.
+
+**Evidência reportada:** CONTROLADOR_INTEGRIDADE=PASS; DIAG phase=supervisor class=ValueError cause=validation status=1; STATUS_CONVERSAO=1. Sem linha UNIDADE, PROBE_VOCAB ou RECIBO nesta tentativa. Falha preliminar anterior à emissão do identificador de unidade; não há evidência de montagem, escrita ou conversão. Hipótese prioritária: portão RAM 12 GiB em supervise linha 1010, mensagem initial RAM classificada genericamente como validation. Não comprovada. Outros pontos preliminares incluem controllers, digest, construção Manager e verificação de colisão. Não repetir automaticamente.
+
+**Próxima ação única:** diagnóstico de leitura da RAM efetiva pelo controlador Q2 autenticado e /proc/meminfo, e dos portões preliminares sem chamar supervise, worker, montar volume ou iniciar unidade. Se RAM insuficiente, manter 12 GiB e avaliar condições do host; se suficiente, discriminar demais portões. Não alterar limites, dependências, originais, produção, serviços, Drive, Downloads, Guardião, Executor, ACL ou iniciar Q4–Q7. Quantização/Ollama continuam pendentes. Nenhum código operacional no GitHub.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 PROBE BPE PASS / CONVERSÃO F16 PENDENTE — 02/12/2026
 
 **Baseline:** main e73b53180823996047501324da31d8bf62b1fb4a, blob c5541b58779c84aabae4fd0ae93c7b7d12b554c9, mandato Q1–Q3 bad5a25f4fc2947806212f3bfc8fd5d9c4664a9a. Q1/Q2 concluídos; toolchain, merge V2, autenticação offline, revisão e instalação F16 V2 preservados. Requisito funcional 01/12/2026 e histórico integral abaixo.
