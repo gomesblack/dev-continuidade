@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / CONTROLADOR F16 V3 PREPARADO NO WORK — 02/12/2026
+
+V2 original autenticada (50720 bytes). Pacote CORVO-Q3-F16-V3.zip SHA256 af26def3ff5c3258fc76ab790f3cd3b0d7fbba4ee89d30acf473a49f60a7506b; controlador V3 SHA256 38bfc8076cfac1457fb925e05f79831247fd6b1449512ef95c4790f8a771954f. Recibo separado vinculado à reautenticação focal ab44da166d963ab308e497a3d264f107fc06e323. 24 testes de lógica/regressão aprovados no Work, diff reaplicado sem fuzz e comparado byte a byte. Preparação concluída. Integração e validação real no Ubuntu pendentes. Q1/Q2 preservados; Q3 parcial. Próxima ação: revisar entrega V3 e decidir sobre integração controlada, antes de conversão. Nenhum código operacional neste registro.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 GGUF F16 TRUNCADO CONFIRMADO / REVISÃO FOCAL V3 PENDENTE — 02/12/2026
 
 **Baseline:** main a1a26636ff4257337db34bf5bb88f46736913ea0, blob 5d7cbd0c396db3a0cf120df63a3b5a1579555b3d. Q1/Q2, toolchain, merge FP32, probe BPE e reautenticação focal anterior preservados.
