@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / INSPEÇÃO APÓS STATUS 31 E REVISÃO DIAGNÓSTICA V3.1 PREPARADA — 02/12/2026
+
+Operador reportou recibo final e pending ausentes, volume offline, stamp igual ao baseline e folga agregada 1045041152 bytes para reserva externa 1048576. Inspeção PASS. Causa histórica indeterminada. V3.1 preparada no Work: medições efetivas de RAM inicial/pós-probe e orçamento externo e categorias específicas de rejeição. 26 testes de lógica/regressão aprovados no Work. Controlador SHA256 fb932767f37cf1f9c8bd0ae63aa440dc88e4ac376fbb428eb9b80cb1ef6c5aae. Próxima ação: obter autorização para instalar a revisão ao lado da V3 e realizar uma única tentativa supervisionada. Q3 parcial.
+
 ## CHECKPOINT — CHAT 4 / SEGUNDA TENTATIVA F16 V3 / FALHA DO WORKER APÓS PROBE — 02/12/2026
 
 Unidade corvoq3f16be7d93f7798f2206a9b3084e.service. Operador reportou RAM inicial 12948508672 bytes (mínimo 12884901888), PROBE_VOCAB=PASS, DIAG phase=worker class=ValueError cause=validation status=1, FALHA_VOLUME_OFFLINE=PASS e STATUS_CONVERSAO=31. Sem recibo na saída. RAM pós-probe não registrada. Causa específica e existência de candidato novo não demonstradas. Próxima ação: inspeção offline somente leitura das pré-condições e dos recibos desta unidade sob lock, sem repetir conversão ou probe. Q3 permanece parcial.
