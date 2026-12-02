@@ -1,3 +1,11 @@
+## CHECKPOINT — CHAT 4 SUCESSOR / Q3 STAMP TEMPORAL DIVERGENTE / INVESTIGAÇÃO OFFLINE — 02/12/2026
+
+**Baseline:** main c85a0026223a5f12768f0dbcf30999ef883c981d, blob 9cb659810f2c9486492701c04f01d61932a10391. Q1/Q2 concluídos, toolchain, merge V2, autenticação offline histórica, F16 V2 instalado e probe BPE anterior aceitos; mandato Q1–Q3 e requisito funcional preservados.
+
+**Evidência reportada pelo operador:** controlador e auxiliares, lock comum, volume offline, UUID b743e33f-c9df-4873-8fbe-7fbd2e98732f e recibo merge PASS. Stamp atual [2050,20205874,51195674624,1796224132613730003,1796224132613730003,99991600]; constante V2 e recibo [2050,20205874,51195674624,1796111808703947756,1796111808703947756,99991600]. Campos 0,1,2,5 iguais; 3,4 divergentes. STAMP_IDENTIDADE=FAIL, CONVERSAO=NAO_AUTORIZADA, STATUS_DIAGNOSTICO=2. Valores temporais convertidos no ambiente de análise: 01/12/2026 04:56:48 e 02/12/2026 12:08:52 UTC-03; confirmar semântica exata via implementação autenticada image_stamp e stat local. Divergência temporal não prova corrupção nem alteração meramente cosmética. Nenhuma conversão aceita; não trocar constante ou recibo.
+
+**Próxima ação única:** inspeção somente leitura sob lock comum, verificar implementação image_stamp, stat mtime/ctime, metadados superbloco ext4 (estado, última montagem/escrita, contagem de montagens, última checagem e escrita acumulada quando disponíveis), auditoria v.audit(m) e estabilidade do stamp atual; não montar, reparar, iniciar unidade, converter ou alterar arquivos. Obter causa provável e decidir reautenticação offline integral de entradas relevantes e candidato antes de qualquer novo baseline formal. Não pressupor que causa seja identificável pelos timestamps. Preservar recibos/originais, limites, sem sudo, Drive, produção, Downloads, Guardião, Executor, ACL, Q4–Q7 ou treinos definitivos. Nenhum código operacional no GitHub.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 PORTÃO RAM SUPERADO / IDENTIDADE PENDENTE — 02/12/2026
 
 **Baseline:** main aa3459262d151e93a64431f1996d05d0a2530092, blob e30a89257e9add7eff0aea574739386e5bd18078. Mandato Q1–Q3 e requisito funcional preservados. Q1/Q2 concluídos; toolchain, merge V2, autenticação offline histórica, instalação F16 V2 e probe BPE real anterior aceitos.
