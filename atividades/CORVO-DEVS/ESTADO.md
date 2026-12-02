@@ -1,3 +1,13 @@
+## CHECKPOINT — CHAT 4 SUCESSOR / Q3 REAUTENTICAÇÃO OFFLINE PASS / CANDIDATO F16 A INVESTIGAR — 02/12/2026
+
+**Baseline:** main 8579f65da728e33066c9c4340defa4b602c9960e, blob 587be92b71b636c3ebedc221cef1910dfed4c8c0. Mandato Q1–Q3, requisito funcional e aceites históricos preservados.
+
+**Evidência reportada pelo operador:** CONTROLADORES, LOCK_COMUM, IDENTIDADE_ATUAL, FILESYSTEM (e2fsck -fn rc0), RECIBO_MERGE, INVENTARIO_MERGE PASS. 8/8 artefatos merge SHA/bytes PASS, 8142888516 bytes, MANIFESTO_MERGE, RECIBO_Q2, 2/2 hashes adaptador PASS. Externo 1446281216, imagem cobrada 51195699200, agregado 52641980416, folga 1045110784 bytes. Stamp final estável [2050,20205874,51195674624,1796224132613730003,1796224132613730003,99991600]. REAUTENTICACAO_OFFLINE=PASS, RECIBOS_ORIGINAIS=PRESERVADOS, CONVERSAO=NAO_EXECUTADA, STATUS_REAUTENTICACAO=0. Escopo focal merge/adaptador, não imagem inteira nem autor da montagem.
+
+**Descoberta:** inventário /checkpoints contém q2-76ad54febf0338d6e7ed9ede, q2-b5c7c88eaf62373c9d4c144d, q2-c3556783da2a0d59922f816b, q3-f16-00f685eed75c7e8e5b728348, q3-merge-33deda4b671b01056b15806d e q3-merge-d2ec989d142a1057bf69bd51. Candidato F16 não qualificado nesta sequência; existência de diretório não comprova arquivo completo, sucesso, autoria ou recibo. Não atribuir a montagem anterior a ele sem evidências. 
+
+**Próxima ação única:** inspeção focal somente leitura sob lock comum, stamp estável e offline, inventário e stat debugfs do candidato F16 conhecido e presença/ausência de recibo final/pending correspondente na bancada, sem publicar, apagar, montar, executar unidades ou converter. Se houver recibo, verificar procedência, SHA, identidade, telemetria e artefato em etapa própria; se não houver, candidato permanece sem aceite, não inferir sucesso mesmo se tamanho plausível. Reavaliar baseline formal e eventual nova conversão após evidência; não alterar STAMP/recibos originais nem repetir merge/Q1/Q2/probe manual. Sem sudo, Drive, produção, Downloads, Guardião, Executor, ACL, Q4–Q7 ou treinos definitivos. Quantização/Ollama pendentes. Nenhum código operacional no GitHub.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 STAMP ALTERADO APÓS MONTAGEM REGISTRADA / REAUTENTICAÇÃO PENDENTE — 02/12/2026
 
 **Baseline:** main cdc97483c44cca8b1cf55dc044dc3ed65d8de0d5, blob 805ebf6276112d7f3f02f2aee238a1ff3d7e4576. Mandato Q1–Q3, requisito funcional e aceites históricos Q1/Q2, toolchain, merge V2, instalação F16 V2 e probe BPE preservados.
