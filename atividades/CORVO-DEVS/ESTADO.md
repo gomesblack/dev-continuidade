@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / TENTATIVA F16 V3 ENCERRADA COM STATUS 28 — 02/12/2026
+
+Uma tentativa autorizada. Operador reportou DIAG phase=supervisor class=ValueError cause=validation status=1 e STATUS_CONVERSAO=28. Saída fornecida sem UNIDADE ou RECIBO. Causa específica indeterminada. Q3 parcial. Próxima ação: diagnóstico local somente leitura das pré-condições do supervisor, incluindo controladores e RAM inicial de 12 GiB. Sem nova tentativa automática.
+
 ## CHECKPOINT — CHAT 4 / F16 V3 INSTALADA NA BANCADA — 02/12/2026
 
 O responsável autorizou a instalação do controlador e do recibo e apresentou INSTALACAO=PASS. SHA-256 locais reportados: q3-convert-f16-v3.py 38bfc8076cfac1457fb925e05f79831247fd6b1449512ef95c4790f8a771954f e q3-reauth-ab44da166d96.json 9eb71f7731e5f9e8b594278d3efea9fe7c4b2796afe80dfa0361e50c3b5f4265. Ambos conferem com a entrega. Q3 parcial. Próxima ação: decidir sobre execução supervisionada da conversão experimental V3 com os controles vigentes e probe interno. Conversão V3 e aceite GGUF pendentes.
