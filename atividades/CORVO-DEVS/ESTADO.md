@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / SEGUNDA TENTATIVA F16 V3 / FALHA DO WORKER APÓS PROBE — 02/12/2026
+
+Unidade corvoq3f16be7d93f7798f2206a9b3084e.service. Operador reportou RAM inicial 12948508672 bytes (mínimo 12884901888), PROBE_VOCAB=PASS, DIAG phase=worker class=ValueError cause=validation status=1, FALHA_VOLUME_OFFLINE=PASS e STATUS_CONVERSAO=31. Sem recibo na saída. RAM pós-probe não registrada. Causa específica e existência de candidato novo não demonstradas. Próxima ação: inspeção offline somente leitura das pré-condições e dos recibos desta unidade sob lock, sem repetir conversão ou probe. Q3 permanece parcial.
+
 ## CHECKPOINT — CHAT 4 / TENTATIVA F16 V3 ENCERRADA COM STATUS 28 — 02/12/2026
 
 Uma tentativa autorizada. Operador reportou DIAG phase=supervisor class=ValueError cause=validation status=1 e STATUS_CONVERSAO=28. Saída fornecida sem UNIDADE ou RECIBO. Causa específica indeterminada. Q3 parcial. Próxima ação: diagnóstico local somente leitura das pré-condições do supervisor, incluindo controladores e RAM inicial de 12 GiB. Sem nova tentativa automática.
