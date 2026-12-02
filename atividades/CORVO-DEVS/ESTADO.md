@@ -1,3 +1,11 @@
+## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 RAM INSUFICIENTE / LIBERAÇÃO VOLUNTÁRIA — 02/12/2026
+
+**Baseline:** main c644b05bc778b369af7f0fae60fe62d4bbe5e435, blob 9d52aa6c74827864c924751622fd01e8bb581ae4. Q1/Q2, toolchain, merge V2, autenticação offline, F16 V2 instalado e probe BPE real aceitos e preservados.
+
+**Evidência reportada pelo operador:** inventário somente leitura, MemAvailable 11,746 GiB (free -m disponível 12028 MiB), PORTAO_RAM=FAIL. PSI some/full avg10/60/300=0,00 na coleta. Maiores RSS: Chrome 1346,93 e 464,18 MiB, GNOME Shell 285,79 MiB, Codex 256,21 MiB, outros Chrome; Python3 173,28 MiB com função não identificada. RSS não equivale à memória liberável e não deve ser somado como ganho garantido. Déficit aproximado 260 MiB até 12 GiB. Nenhuma intervenção ou nova conversão reportada.
+
+**Próxima ação única:** operador fechar voluntariamente abas/aplicações Chrome próprias ociosas, preservando esta conversa e trabalho não salvo; encerrar Codex somente se ocioso e com trabalho preservado, se necessário. Reaferir MemAvailable, meta recomendada 12,5 GiB (portão obrigatório permanece 12 GiB). Sem kill, sudo, drop_caches, swapoff, reinício ou intervenção em serviços/produção, Python3 desconhecido ou ambiente gráfico. Não executar --run até aferição e avaliação. Preservar mandato Q1–Q3 e demais bloqueios, quantização/Ollama pendentes. Nenhum código operacional gravado no GitHub.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 PORTÃO RAM FAIL CONFIRMADO NA COLETA — 02/12/2026
 
 **Baseline:** main 30b343ef0ccb9c1c4aa4057dd6bbfedc5cb0687f, blob 6249b6aa971b172e70860061b6be69ad7ad712b9. Mandato Q1–Q3 e requisito funcional anteriores preservados. Q1/Q2 concluídos; toolchain, merge V2, autenticação offline, instalação F16 V2 e probe BPE real aceitos.
