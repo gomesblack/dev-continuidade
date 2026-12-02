@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / F16 V3 INSTALADA NA BANCADA — 02/12/2026
+
+O responsável autorizou a instalação do controlador e do recibo e apresentou INSTALACAO=PASS. SHA-256 locais reportados: q3-convert-f16-v3.py 38bfc8076cfac1457fb925e05f79831247fd6b1449512ef95c4790f8a771954f e q3-reauth-ab44da166d96.json 9eb71f7731e5f9e8b594278d3efea9fe7c4b2796afe80dfa0361e50c3b5f4265. Ambos conferem com a entrega. Q3 parcial. Próxima ação: decidir sobre execução supervisionada da conversão experimental V3 com os controles vigentes e probe interno. Conversão V3 e aceite GGUF pendentes.
+
 ## CHECKPOINT — CHAT 4 / CONTROLADOR F16 V3 PREPARADO NO WORK — 02/12/2026
 
 V2 original autenticada (50720 bytes). Pacote CORVO-Q3-F16-V3.zip SHA256 af26def3ff5c3258fc76ab790f3cd3b0d7fbba4ee89d30acf473a49f60a7506b; controlador V3 SHA256 38bfc8076cfac1457fb925e05f79831247fd6b1449512ef95c4790f8a771954f. Recibo separado vinculado à reautenticação focal ab44da166d963ab308e497a3d264f107fc06e323. 24 testes de lógica/regressão aprovados no Work, diff reaplicado sem fuzz e comparado byte a byte. Preparação concluída. Integração e validação real no Ubuntu pendentes. Q1/Q2 preservados; Q3 parcial. Próxima ação: revisar entrega V3 e decidir sobre integração controlada, antes de conversão. Nenhum código operacional neste registro.
