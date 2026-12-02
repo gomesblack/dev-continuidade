@@ -1,3 +1,11 @@
+## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 PORTÃO RAM FAIL CONFIRMADO NA COLETA — 02/12/2026
+
+**Baseline:** main 30b343ef0ccb9c1c4aa4057dd6bbfedc5cb0687f, blob 6249b6aa971b172e70860061b6be69ad7ad712b9. Mandato Q1–Q3 e requisito funcional anteriores preservados. Q1/Q2 concluídos; toolchain, merge V2, autenticação offline, instalação F16 V2 e probe BPE real aceitos.
+
+**Evidência reportada pelo operador:** CONTROLADOR_INTEGRIDADE=PASS, CONTROLADORES=PASS, DIGEST=PASS, RAM_DISPONIVEL_BYTES=12749881344 (11,874 GiB), RAM_MINIMA_GIB=12 (12884901888 bytes), DEFICIT_MIB=128 truncado (déficit exato 135020544 bytes, ~128,77 MiB), PORTAO_RAM=FAIL, MemTotal=15788232 KiB, MemAvailable=12451056 KiB, SwapTotal=4194300 KiB, SwapFree=4193968 KiB, DIAGNOSTICO=PASS, STATUS_DIAGNOSTICO=0. Portão de RAM bloqueado na coleta, compatível com falha preliminar anterior à unidade; não prova disponibilidade no instante daquela tentativa. Swap global do host usado 332 KiB, distinto do limite zero swap da unidade experimental. Não desativar swap, limpar caches, matar processos ou alterar controlador/limites. Sem nova conversão, montagem ou unidade reportada.
+
+**Próxima ação única:** inventário de leitura de processos com maior RSS, PID/nome sem argumentos ou segredos, RAM disponível e pressão atual; avaliar com operador quais aplicações próprias ociosas podem ser encerradas voluntariamente, sem intervenção em produção/serviços. Meta de folga recomendada 12,5 GiB disponíveis, não alteração do portão obrigatório de 12 GiB. Não repetir --run nesta rodada. Manter demais restrições, sem sudo, Drive, Downloads, Guardião, Executor, ACL, Q4–Q7 ou treinos definitivos. Quantização e Ollama pendentes. Nenhum código operacional gravado no GitHub.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 BLOQUEIO PRELIMINAR / DIAGNÓSTICO PENDENTE — 02/12/2026
 
 **Baseline:** main ee2c672787933a2c3d9c8c253c3e072888daf3f7, blob 88bb0c308a4d763e00329d893e2d9e3915e6e1f5. Q1/Q2 concluídos; toolchain, merge V2, autenticação offline, instalação e probe BPE real V2 aprovados e preservados. Mandato Q1–Q3 e requisito funcional anteriores preservados.
