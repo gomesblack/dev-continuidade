@@ -1,3 +1,13 @@
+## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 PORTÃO RAM SUPERADO / IDENTIDADE PENDENTE — 02/12/2026
+
+**Baseline:** main aa3459262d151e93a64431f1996d05d0a2530092, blob e30a89257e9add7eff0aea574739386e5bd18078. Mandato Q1–Q3 e requisito funcional preservados. Q1/Q2 concluídos; toolchain, merge V2, autenticação offline histórica, instalação F16 V2 e probe BPE real anterior aceitos.
+
+**Evidência reportada pelo operador:** RAM_DISPONIVEL_GIB=13,501; FOLGA_RECOMENDADA=PASS; CONTROLADOR_INTEGRIDADE=PASS; UNIDADE=corvoq3f16ec04eb9e5b81cadc279db9c2.service; DIAG phase=worker class=ValueError cause=identity status=1; FALHA_VOLUME_OFFLINE=PASS; diagnóstico repetido; STATUS_CONVERSAO=1. Sem marcador PROBE_VOCAB ou RECIBO nesta tentativa. RAM deixou de bloquear a partida. Supervisor reportou verificação offline pós-falha; não prova recuperação residual ou integridade atual dos pesos. Não inferir conversão realizada.
+
+**Análise direta:** arquivo V2 anexado relido, SHA256 9a303deb49175c00d7ab5d9eb3df415f201abc8c6668ee767cd8e429205d237a confirmado. diagnostic linhas 204–223 mapeia substring stamp para identity; worker verifica stamp em inputs linha 112, após metadata linha 619 e após probe linha 622; também podem existir exceções de interfaces herdadas. Hipótese prioritária divergência do stamp; campo e origem não comprovados. Não alterar STAMP, recibos, imagem ou limites.
+
+**Próxima ação única:** diagnóstico local somente leitura sob lock comum com interfaces autenticadas, comparar stamp de seis campos atual, constante V2 e recibo merge; verificar offline/UUID/recibo e estabilidade; se divergir parar sem rehash integral nesta rodada. Se igual, discriminar inputs/source_files/metadata e stamp pós-leitura, sem chamar invoke/supervise/worker, montar ou iniciar unidade. Retornar apenas evidência sanitizada. Nenhuma retentativa automática, nenhum reparo ou alteração de stamp. Preservar originais, sem sudo, Drive, produção, Downloads, Guardião, Executor, ACL, Q4–Q7 ou treinos definitivos. Quantização/Ollama pendentes. Nenhum código operacional no GitHub.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 RAM AINDA INSUFICIENTE / RETENTATIVA CONDICIONAL — 02/12/2026
 
 **Baseline:** main e2d9fcc8dfa5b01bb3b3088cfabfdcbe5926deb2, blob e5df4c4ef7bdd2656530f90fb941d4c512552a63. Q1/Q2, toolchain, merge V2, autenticação offline, F16 V2 instalado e probe BPE real aceitos e preservados.
