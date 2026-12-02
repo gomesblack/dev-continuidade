@@ -1,3 +1,11 @@
+## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 RAM AINDA INSUFICIENTE / RETENTATIVA CONDICIONAL — 02/12/2026
+
+**Baseline:** main e2d9fcc8dfa5b01bb3b3088cfabfdcbe5926deb2, blob e5df4c4ef7bdd2656530f90fb941d4c512552a63. Q1/Q2, toolchain, merge V2, autenticação offline, F16 V2 instalado e probe BPE real aceitos e preservados.
+
+**Evidência reportada pelo operador:** RAM_DISPONIVEL_MIB=12166, RAM_DISPONIVEL_GIB=11,881, PORTAO_RAM=FAIL, FOLGA_RECOMENDADA=FAIL. Déficit aproximado 122 MiB até 12 GiB. Disponibilidade anterior 11,746 GiB. Não comprovado quais aplicações foram encerradas; nenhuma nova conversão, montagem ou unidade reportada.
+
+**Próxima ação única:** responsável preservar trabalho e encerrar voluntariamente Chrome e Codex se ocioso, sem matar processos ou alterar serviços; executar uma única tentativa consciente do controlador F16 V2 autenticado exclusivamente se aferição imediata MemAvailable >=12,5 GiB (folga recomendada adicional, portão interno obrigatório de 12 GiB inalterado). Se insuficiente, comando somente leitura encerra sem unidade. Reutilizar --run, probe interno obrigatório, limites e recibo existentes; sem repetição automática; saída final e SHA do recibo exigidos. Preservar originais, sem sudo, drop_caches, swapoff, reinício, Drive, produção, Downloads, Guardião, Executor, ACL, Q4–Q7 ou treinos definitivos. Quantização/Ollama pendentes. Nenhum código operacional no GitHub.
+
 ## CHECKPOINT — CHAT 4 SUCESSOR / Q3 F16 RAM INSUFICIENTE / LIBERAÇÃO VOLUNTÁRIA — 02/12/2026
 
 **Baseline:** main c644b05bc778b369af7f0fae60fe62d4bbe5e435, blob 9d52aa6c74827864c924751622fd01e8bb581ae4. Q1/Q2, toolchain, merge V2, autenticação offline, F16 V2 instalado e probe BPE real aceitos e preservados.
