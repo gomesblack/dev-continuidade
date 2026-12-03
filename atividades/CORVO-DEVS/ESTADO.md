@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / Q3 GGUF F16 V3.1 CONCLUÍDO NA BANCADA — 03/12/2026
+
+Evidência do operador: INSTALACAO_V31=PASS, unidade corvoq3f16a027cd232b39f15c508a17a0.service, PROBE_VOCAB=PASS, STATUS_FINAL=0. RAM inicial/pós-probe 13593104384/13298446336 bytes (mínimo 12884901888), orçamento externo 1044979712 bytes (mínimo 1048576). Última amostra aos 366 s: GGUF 4069678752 bytes, livres internos 27238088704, pico de memória 8590667776 e 15759 eventos memory.high. Publicação de q3-f16-a027cd232b39f15c508a17a0.aceite.json, SHA-256 do recibo 9ba0fd5fa9daab71ad80bce3d5db21a10c89591a1d260ed5b9598911ac52ec87. Hash do próprio GGUF a recuperar do recibo. Próxima ação: autenticar a cópia do recibo e extrair a identidade do GGUF para preparar Q4_K_M na sequência de Q3. Quantização, importação experimental e inferência pendentes.
+
 ## CHECKPOINT — CHAT 4 / INSPEÇÃO APÓS STATUS 31 E REVISÃO DIAGNÓSTICA V3.1 PREPARADA — 02/12/2026
 
 Operador reportou recibo final e pending ausentes, volume offline, stamp igual ao baseline e folga agregada 1045041152 bytes para reserva externa 1048576. Inspeção PASS. Causa histórica indeterminada. V3.1 preparada no Work: medições efetivas de RAM inicial/pós-probe e orçamento externo e categorias específicas de rejeição. 26 testes de lógica/regressão aprovados no Work. Controlador SHA256 fb932767f37cf1f9c8bd0ae63aa440dc88e4ac376fbb428eb9b80cb1ef6c5aae. Próxima ação: obter autorização para instalar a revisão ao lado da V3 e realizar uma única tentativa supervisionada. Q3 parcial.
