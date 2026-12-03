@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / CONTROLADOR Q4_K_M INSTALADO / RAM INICIAL INSUFICIENTE — 03/12/2026
+
+Operador reportou INSTALACAO_Q4KM=PASS, ram_inicial 11410403328 bytes para mínimo 12884901888, DIAG phase=supervisor class=ValueError cause=ram_inicial status=1 e STATUS_FINAL=28. Faltaram 1474498560 bytes no instante da decisão. O supervisor encerrou antes da unidade e da quantização. F16 aceito preservado. Próxima ação: liberar RAM de aplicações dispensáveis e conferir MemAvailable antes de nova tentativa. Q3 parcial.
+
 ## CHECKPOINT — CHAT 4 / QUANTIZAÇÃO Q4_K_M PREPARADA — 03/12/2026
 
 Pacote CORVO-Q3-Q4KM-v1.zip SHA256 ee5a1f116ab91b27bf563a0301f0190e069707ad7c401b7d2d7db0bc98fd6f73. Controlador SHA256 52795020340775fec7e94e3646afda7de315e0db2c7eff15d6f0c48b675c2ba5. Preparado no Work para o F16 aceito e quantizador b6000 autenticado. 21 testes passaram, incluindo leitura de GGUF sintético com leitor da revisão oficial e cenários de supervisão; instalação testada separadamente em diretório temporário. Execução real, aceite do Q4_K_M e Ollama pendentes. Próxima ação: operador instalar e executar uma tentativa supervisionada na bancada experimental.
