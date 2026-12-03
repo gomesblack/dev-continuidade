@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / QUANTIZAÇÃO Q4_K_M PREPARADA — 03/12/2026
+
+Pacote CORVO-Q3-Q4KM-v1.zip SHA256 ee5a1f116ab91b27bf563a0301f0190e069707ad7c401b7d2d7db0bc98fd6f73. Controlador SHA256 52795020340775fec7e94e3646afda7de315e0db2c7eff15d6f0c48b675c2ba5. Preparado no Work para o F16 aceito e quantizador b6000 autenticado. 21 testes passaram, incluindo leitura de GGUF sintético com leitor da revisão oficial e cenários de supervisão; instalação testada separadamente em diretório temporário. Execução real, aceite do Q4_K_M e Ollama pendentes. Próxima ação: operador instalar e executar uma tentativa supervisionada na bancada experimental.
+
 ## CHECKPOINT — CHAT 4 / ANEXO NO UBUNTU E IDENTIDADE DO GGUF F16 — 03/12/2026
 
 Procedimento confirmado por Cristiano para anexar arquivos locais ao chat: fornecer o caminho absoluto completo, incluindo o nome e a extensão, em uma linha pronta para copiar. No chat, clicar em + → Adicionar arquivos. Na janela de seleção do Ubuntu, pressionar Ctrl+L, colar o caminho completo e pressionar Enter. Conferir o nome anexado e enviar. Usar essa orientação nos próximos pedidos de arquivo, inclusive em pastas ocultas como .local.
