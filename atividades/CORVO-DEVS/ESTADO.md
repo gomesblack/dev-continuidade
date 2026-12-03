@@ -1,3 +1,9 @@
+## CHECKPOINT — CHAT 4 / ANEXO NO UBUNTU E IDENTIDADE DO GGUF F16 — 03/12/2026
+
+Procedimento confirmado por Cristiano para anexar arquivos locais ao chat: fornecer o caminho absoluto completo, incluindo o nome e a extensão, em uma linha pronta para copiar. No chat, clicar em + → Adicionar arquivos. Na janela de seleção do Ubuntu, pressionar Ctrl+L, colar o caminho completo e pressionar Enter. Conferir o nome anexado e enviar. Usar essa orientação nos próximos pedidos de arquivo, inclusive em pastas ocultas como .local.
+
+Recibo F16 anexado por esse método e autenticado no Work pelo SHA-256 9ba0fd5fa9daab71ad80bce3d5db21a10c89591a1d260ed5b9598911ac52ec87. O recibo PASS identifica /checkpoints/q3-f16-a027cd232b39f15c508a17a0/model-f16.gguf no volume experimental, 4069678752 bytes, SHA-256 7f54b9a64e72060b3551147d2b7de2cf2aa90f381cc1b2a4b0b19167f48c051b. Próxima etapa técnica de Q3: preparar quantização Q4_K_M sobre essa entrada.
+
 ## CHECKPOINT — CHAT 4 / Q3 GGUF F16 V3.1 CONCLUÍDO NA BANCADA — 03/12/2026
 
 Evidência do operador: INSTALACAO_V31=PASS, unidade corvoq3f16a027cd232b39f15c508a17a0.service, PROBE_VOCAB=PASS, STATUS_FINAL=0. RAM inicial/pós-probe 13593104384/13298446336 bytes (mínimo 12884901888), orçamento externo 1044979712 bytes (mínimo 1048576). Última amostra aos 366 s: GGUF 4069678752 bytes, livres internos 27238088704, pico de memória 8590667776 e 15759 eventos memory.high. Publicação de q3-f16-a027cd232b39f15c508a17a0.aceite.json, SHA-256 do recibo 9ba0fd5fa9daab71ad80bce3d5db21a10c89591a1d260ed5b9598911ac52ec87. Hash do próprio GGUF a recuperar do recibo. Próxima ação: autenticar a cópia do recibo e extrair a identidade do GGUF para preparar Q4_K_M na sequência de Q3. Quantização, importação experimental e inferência pendentes.
