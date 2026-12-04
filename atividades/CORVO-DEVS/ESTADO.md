@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / Q3 OLLAMA CPU VALIDADO NA BANCADA — 04/12/2026
+
+O operador apresentou o resultado da unidade corvoq3ollamaa1608c479357bbbe55ddac09.service. O controlador registrou PREFLIGHT_OLLAMA=PASS, INFERENCIA_CPU=PASS TOKENS=4 e STATUS_FINAL=0. GGUF Q4_K_M com 1282438816 bytes. Última amostra aos 162 s, pico de memória de 7316893696 bytes e zero eventos memory.high. Recibo publicado q3-ollama-a1608c479357bbbe55ddac09.aceite.json, SHA-256 informado 1124d45f86fe44b37933722c3d764c17198b264cb33160b624d28f7f74288e3e. Próximo passo: conferir os bytes e o conteúdo do recibo original para encaminhar Q3 ao aceite do Chat 1.
+
 ## CHECKPOINT — CHAT 4 / OLLAMA LAB INSTALADO / RAM INICIAL INSUFICIENTE — 04/12/2026
 
 Saída do operador: INSTALACAO_OLLAMA_LAB=PASS; RAM inicial 11732193280 bytes, mínimo 12884901888. Supervisor encerrou com ram_inicial, STATUS_FINAL=28, antes de iniciar o serviço experimental, importar ou inferir. Faltaram 1152708608 bytes. Q4_K_M aceito preservado. Próxima ação: liberar memória de aplicativos dispensáveis e conferir MemAvailable no Ubuntu; manter o mínimo de 12 GiB.
