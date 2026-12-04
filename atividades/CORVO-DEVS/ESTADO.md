@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / QUANTIZAÇÃO Q4_K_M CONCLUÍDA NA BANCADA — 04/12/2026
+
+Saída do operador: unidade corvoq3q4km8666ad0a47bcdc6a0cc7fa50.service, INSTALACAO_Q4KM=PASS, PREFLIGHT_Q4KM=PASS, STATUS_FINAL=0. Recibo q3-q4km-8666ad0a47bcdc6a0cc7fa50.aceite.json SHA256 443691fe3f9caa85a603b2b48bf758bb9c3930693cf5d1d77c253e368dfc7560. GGUF Q4_K_M: 1282438816 bytes, SHA256 4f46daca9bdfcdb42cfa8d38fe33748daebe485eaa3380a01d999caeba9ef8fd. Última amostra aos 172 s com 25955639296 bytes livres internos. Orçamento externo informado antes da quantização: 1044922368 bytes, inferior ao tamanho do GGUF. Usar armazenamento experimental contabilizado para Ollama. Q3 parcial: importação isolada e inferência real pendentes. Próxima ação: autenticar o recibo Q4_K_M para vincular caminho e stamp ao preparo da importação. Sem reexecução da quantização.
+
 ## CHECKPOINT — CHAT 4 / CONTROLADOR Q4_K_M INSTALADO / RAM INICIAL INSUFICIENTE — 03/12/2026
 
 Operador reportou INSTALACAO_Q4KM=PASS, ram_inicial 11410403328 bytes para mínimo 12884901888, DIAG phase=supervisor class=ValueError cause=ram_inicial status=1 e STATUS_FINAL=28. Faltaram 1474498560 bytes no instante da decisão. O supervisor encerrou antes da unidade e da quantização. F16 aceito preservado. Próxima ação: liberar RAM de aplicações dispensáveis e conferir MemAvailable antes de nova tentativa. Q3 parcial.
