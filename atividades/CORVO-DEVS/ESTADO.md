@@ -1,3 +1,7 @@
+## CHECKPOINT — CHAT 4 / OLLAMA LAB INSTALADO / RAM INICIAL INSUFICIENTE — 04/12/2026
+
+Saída do operador: INSTALACAO_OLLAMA_LAB=PASS; RAM inicial 11732193280 bytes, mínimo 12884901888. Supervisor encerrou com ram_inicial, STATUS_FINAL=28, antes de iniciar o serviço experimental, importar ou inferir. Faltaram 1152708608 bytes. Q4_K_M aceito preservado. Próxima ação: liberar memória de aplicativos dispensáveis e conferir MemAvailable no Ubuntu; manter o mínimo de 12 GiB.
+
 ## CHECKPOINT — CHAT 4 / OLLAMA CPU EXPERIMENTAL PREPARADO — 04/12/2026
 
 Operador verificou Ollama cliente 0.32.5, rc0, SHA-256 do binário 83b45dfdaa750e7ca00fc4ecb90c6bca4e1cdb3ce177e6622cec49cb68fa6c3e, bibliotecas CPU incluindo Ivy Bridge e SSE4.2. Pacote CORVO-Q3-OLLAMA-CPU-v1.zip SHA256 e38590c777a9e16c05062cc7cd923c3789c96bb3bd713fec84e4742c0f2e2f1c. Controlador 419eb907a7829d974a2c06fd1653bf1fa43a92b8ce617ccbc32193b63c698969. 19 testes sintéticos/regressão e ensaio do instalador no Work. Modelo Q4 aceito como entrada somente leitura, store próprio em volume experimental, loopback isolado, inferência curta e conferência offline. Próxima ação: execução local expressamente autorizada de instalação, servidor temporário, importação e uma inferência. Importação e inferência reais seguem pendentes.
