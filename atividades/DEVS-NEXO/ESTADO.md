@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — COMPLEMENTO 03-A — 05/12/2026
+
+Impedimento da Deliberação 03 constatado pelo Chat 4: processo sem CAP_SYS_ADMIN nem acesso direto ao controle loop; ferramenta FUSE ext4 indisponível no PATH; UDisks ativo, porém autorização efetiva e opções seguras não demonstradas. Lock e identidade da imagem PASS; nenhuma montagem, associação loop, elevação ou escrita ocorreu.
+
+Deliberação técnica complementar 03-A: aprovada a utilização pontual de privilégios administrativos exclusivamente para associação da imagem autenticada a loop somente leitura, montagem ext4 ro,noload,nodev,nosuid,noexec, conferência da proteção contra escrita e desmontagem/liberação controlada no rollback. Depende de autorização operacional expressa de Cristiano. Supervisor não privilegiado mantém lock comum durante o ciclo. Proibido executar CORVO DEVS/Ollama como root ou alterar sudoers, Polkit, UDisks, ACL ou configurações persistentes. Interromper diante de divergência. Ollama e inferência permanecem bloqueados. Aceites e bloqueios anteriores preservados.
+
+Próxima ação única: Chat 4 conduz autorização operacional e resolução delimitada, retorna evidências e proposta formal. Chat 1 aguarda.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 03 — 05/12/2026
 
 Deliberação 02 concluída e aceita formalmente. Conforme saída do Ubuntu e parecer do Chat 4, autorização operacional expressa concedida pelo responsável; autenticação integral offline dos três componentes do modelo experimental PASS (3/3, 1.282.439.497 bytes), lock, identidade, UUID, stamp e estado offline inicial/final conferidos, sem escrita na imagem, montagem, cópia de pesos, serviço ou inferência. F01 comprovado no escopo offline; preservar identidade até uso.
