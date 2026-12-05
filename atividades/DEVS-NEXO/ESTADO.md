@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.2 — REVISÃO DA ENTREGA 07 — 05/12/2026
+
+Chat 4 entregou pacote v0.2 com 44/44 testes sintéticos reportados. Chat 1 conferiu diretamente ZIP, tamanho 20.178 bytes, SHA-256 4d1ad0d2f9dfaa28917d388d7ea270289f972d498dcc1c565499e987d5cea271, integridade dos dez arquivos e código. Observabilidade e validação estruturada implementadas; compatibilidade real JSON Schema permanece pendente. Testes reportados não repetidos pelo Chat 1.
+
+Ressalva material constatada: README declara raiz operacional exclusiva v0.2, mas pilot.mjs usa a raiz histórica v0.1. Instalação não aprovada até correção focal no ambiente de engenharia. Corrigir raiz, comprovar por teste de integração da entrada CLI em ambiente descartável que init/status/revoke/run não acessam a base histórica, preservar histórico e fornecer pacote corrigido autenticado com resultados de regressão pertinentes. Não instalar, inicializar estado Ubuntu, inferir, alterar pesos ou treinar. Aceites e bloqueios anteriores preservados.
+
+Próxima ação única: Chat 4 corrige a divergência focal e retorna pacote e evidências para revisão da Coordenação. Chat 1 aguarda.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — ROLLBACK 06 E DELIBERAÇÃO DE ENGENHARIA 07 — 05/12/2026
 
 Rollback 06 aceito conforme parecer Chat 4: 10/10 critérios reportados, Ollama experimental encerrado, endpoint liberado, volume desmontado, loop liberado, identidade da imagem preservada, supervisor encerrado e lock liberado. SQLite íntegro, delegação histórica BLOCKED e cinco eventos preservados, código e amostra preservados. F12 validado no escopo exercitado. Nenhuma nova inferência, reinicialização, exclusão, alteração de modelo ou treinamento. Primeiro ciclo v0.1 permanece NÃO APROVADO.
