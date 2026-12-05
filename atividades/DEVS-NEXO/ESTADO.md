@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — INTERCORRÊNCIA 04 E COMPLEMENTO 04-A — 05/12/2026
+
+Chat 4 identificou supervisor ausente na pré-verificação; ativação interrompida corretamente. Identidade da imagem PASS; lock ausente, zero loops e montagens associados, diretório temporário ausente, nenhuma ativação ou inferência. Estado compatível com rollback completo, mas causa do encerramento e execução formal do rollback não comprovadas. Aceite histórico 03-A preservado.
+
+Deliberação complementar 04-A: aprovada tecnicamente a recuperação da montagem protegida com supervisão independente da sessão interativa, condicionada à autorização operacional expressa de Cristiano. Manter supervisor não privilegiado, lock comum, proteção do dispositivo loop e opções de montagem aprovadas, identificação, continuidade e encerramento verificáveis, rollback. Não criar serviços permanentes, ampliar privilégios ou alterar configurações produtivas. Não repetir autenticação integral salvo divergência de identidade. Deliberação 04 suspensa até comprovação do restabelecimento; inferência bloqueada. Todos os aceites e bloqueios anteriores preservados.
+
+Próxima ação única: Chat 4 conduz recuperação autorizada e retorna evidências à Coordenação. Chat 1 aguarda.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 04 — 05/12/2026
 
 Montagem protegida 03-A concluída e aceita a partir da evidência Ubuntu e parecer Chat 4. Identidade, UUID, estado ext4, proteção efetiva do dispositivo e montagem somente leitura sem recuperação de journal, manifesto e stamp PASS. Supervisor não privilegiado ativo e lock mantido no momento da evidência; rollback previsto mas não exercitado. Nenhum serviço iniciado, inferência executada ou alteração no Estúdio. Não presumir que o processo e a montagem permaneçam ativos sem conferência focal antes do uso.
