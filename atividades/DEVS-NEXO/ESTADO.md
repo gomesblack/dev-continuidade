@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — ROLLBACK 06 E DELIBERAÇÃO DE ENGENHARIA 07 — 05/12/2026
+
+Rollback 06 aceito conforme parecer Chat 4: 10/10 critérios reportados, Ollama experimental encerrado, endpoint liberado, volume desmontado, loop liberado, identidade da imagem preservada, supervisor encerrado e lock liberado. SQLite íntegro, delegação histórica BLOCKED e cinco eventos preservados, código e amostra preservados. F12 validado no escopo exercitado. Nenhuma nova inferência, reinicialização, exclusão, alteração de modelo ou treinamento. Primeiro ciclo v0.1 permanece NÃO APROVADO.
+
+Deliberação de engenharia 07: aprovada preparação versionada Féron v0.2 exclusivamente no ambiente de engenharia, usando respostas sintéticas, sem instalação Ubuntu, inferência ou treinamento. Observabilidade: resposta original limitada, indicação explícita de truncamento, hash, tentativa, versão do contrato, classificação determinística de rejeição distinguindo transporte, formato, estrutura e violação de política, persistência protegida; tratar conteúdo como dados não confiáveis. Planejamento: revisar instruções derivadas da formação original, avaliar JSON Schema no transporte e validação independente da ordem das chaves, sem flexibilizar validação externa, rejeição de duplicatas, campos desconhecidos, operações e caminhos não autorizados. Testes sintéticos de regressão, limite de reformulação, persistência e idempotência. Preservar integralmente v0.1, SQLite e delegação histórica. Causa anterior indeterminada; não presumir falha do modelo ou necessidade de treinamento. Todos os aceites e bloqueios históricos preservados.
+
+Próxima ação única: Chat 4 prepara pacote versionado com integridade, testes, riscos residuais e critérios de aceite, retorna proposta formal. Chat 1 aguarda sem antecipar mandatos.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — RESULTADO 05 E DELIBERAÇÃO 06 — 05/12/2026
 
 Primeiro ciclo funcional NÃO APROVADO, conforme parecer Chat 4. Delegação única consumida: duas inferências concluídas, zero planos aceitos, estado BLOCKED/INVALID_PLAN, autorização restante zero, cinco eventos persistidos, SQLite íntegro. Ferramenta SHA-256 não executada, nenhuma retentativa automática, Estúdio preservado. Controles de rejeição, autorização, reformulação limitada e bloqueio aceitos no escopo observado; nenhuma competência individual homologada. Planos rejeitados não registrados; causa específica indeterminada. Não presumir necessidade de treinamento ou falha exclusiva do modelo.
