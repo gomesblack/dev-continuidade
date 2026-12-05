@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 02 — 05/12/2026
+
+Inicialização Operacional 01 aceita formalmente pela Coordenação Geral a partir da saída do Ubuntu e parecer do Chat 4. Autorização expressa do responsável reportada. Quatro módulos operacionais autenticados, runtime e inicialização PASS, SQLite independente e amostra sintética criados e verificados, integridade e permissões PASS, schema com delegação única e triggers append-only presentes, zero tarefas e eventos. Nenhum volume montado, servidor iniciado, inferência realizada ou alteração no Estúdio. Não equivale a homologação de segurança produtiva. Não repetir a inicialização.
+
+Deliberação Operacional 02: autorização exclusivamente técnica para autenticar offline integralmente os três componentes do modelo experimental (manifesto, configuração e GGUF), sob lock comum, identidade do volume antes/depois, fluxo limitado e sem escrita. Execução exclusivamente mediante autorização operacional expressa de Cristiano; interromper diante de divergência sem reparar, substituir ou repetir automaticamente. Montagem, ativação Ollama e inferência permanecem bloqueadas. Preservar todos os aceites e bloqueios anteriores.
+
+Próxima ação única: Chat 4 conduz a etapa autorizada com Cristiano e retorna evidências e proposta formal à Coordenação. Chat 1 aguarda, sem antecipar mandatos. Aplicar regra de coordenação registrada no checkpoint imediatamente abaixo.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FLUXO DE COORDENAÇÃO E PILOTO FÉRON V0.1 — 05/12/2026
 
 **Regra de coordenação determinada expressamente pelo responsável:** Chat 4 conduz a engenharia, interpreta evidências, formula a próxima proposta e solicita ao Chat 1 somente as decisões, autorizações técnicas, encaminhamentos e aceites necessários. Chat 1 acompanha e consolida evidências, sem antecipar ordens, atropelar etapas ou emitir mandatos concorrentes. Intervir excepcionalmente diante de risco relevante. A autorização operacional de Cristiano continua indispensável para efeitos sensíveis. Não presumir comunicação automática. Chat 5 recupera o checkpoint e prepara a instrução de retomada do chat que atingir o limite, sem assumir sua função.
