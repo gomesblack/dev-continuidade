@@ -1,5 +1,14 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT — COORDENAÇÃO / EXECUÇÃO LOCAL ORIENTADA POR TAREFAS — 05/12/2026
+
+Direção funcional expressa pelo responsável: substituir a intermediação manual de comandos por tarefas delegadas ao CORVO local na aplicação existente. Preservar as quatro especialidades, isolamento individual, modelo local, permissões externas ao modelo e decisões históricas. Supervisores ChatGPT e Gemini temporários recebem o mesmo objetivo, inventário autorizado de capacidades e evidências; divergências são resolvidas por teste focal verificável, não por votação. O executor local planeja, executa ferramentas delimitadas, valida, registra procedimento/condições/evidência e apresenta resultado. Memória local versionada por especialista, sem promoção automática de alterações de segurança ou formação.
+
+Navegação externa é capacidade opcional, não comprovada: somente destinos e contas explicitamente autorizados; verificar identidade e destino antes de leitura ou envio, sessões isoladas, sem credenciais acessíveis ao modelo, negar fora do escopo, conteúdo externo tratado como dados não confiáveis. Drive, e-mail e outros projetos excluídos. Interromper diante de risco, permissão ausente, identidade incerta ou impossibilidade segura. Autonomia offline permanece meta; a navegação não é dependência do núcleo.
+
+Estado: qualificação experimental anterior preservada; piloto de transporte reportado parcialmente comprovado, recuperação sem resultado final disponível à Coordenação. Nenhum novo aceite de segurança ou integração produtiva; MARCO 01, G07/D07, B2, B5-E03, Grupo II e limites Q4–Q7 preservados. Próxima ação: Chat 4 preparar exame focal somente leitura dos pontos de acoplamento e capacidades existentes, reconciliar estado do piloto e propor menor executor de tarefa local com critérios de aceite e rollback, antes de qualquer alteração. Registro de direção, não autorização de instalação, execução sensível ou navegação autenticada.
+
+
 ## CHECKPOINT ATUAL — QUALIFICAÇÃO LOCAL Q1–Q3 DOS QUATRO CORVOS — 30/11/2026
 
 **Decisão e autorização expressas do responsável:** aceito o parecer consultivo do Chat 3 de viabilidade condicionada; autorizado o Chat 4 a qualificar Q1–Q3 em bancada isolada, com dependências indispensáveis, downloads oficiais gratuitos e ensaio mínimo exclusivamente sintético, após conferência de compatibilidade, licenças, espaço, backup e limites de recursos. Objetivo: concluir a aplicação existente para uso próprio, reduzir intermediação manual, não criar aplicação paralela. Não iniciar os quatro treinamentos definitivos.
