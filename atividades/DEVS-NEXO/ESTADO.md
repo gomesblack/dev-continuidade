@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 04 — 05/12/2026
+
+Montagem protegida 03-A concluída e aceita a partir da evidência Ubuntu e parecer Chat 4. Identidade, UUID, estado ext4, proteção efetiva do dispositivo e montagem somente leitura sem recuperação de journal, manifesto e stamp PASS. Supervisor não privilegiado ativo e lock mantido no momento da evidência; rollback previsto mas não exercitado. Nenhum serviço iniciado, inferência executada ou alteração no Estúdio. Não presumir que o processo e a montagem permaneçam ativos sem conferência focal antes do uso.
+
+Deliberação 04: autorização exclusivamente técnica para ativar instância experimental Ollama independente, sem inferência, condicionada à autorização operacional expressa de Cristiano. Executável autenticado, usuário não privilegiado, vinculação efetiva ao armazenamento autenticado somente leitura, endpoint loopback exclusivo, verificar colisões, confinamento e limites verificáveis de recursos, identidade do processo/modelo, ausência de modelos carregados, supervisor e lock mantidos, encerramento reversível. Consultas de identificação e estado somente; proibir geração, chat, embeddings, importação e carregamento. Não usar armazenamento produtivo, nem flexibilizar proteção contra escrita em caso de incompatibilidade; interromper e reportar. Todos os aceites e bloqueios anteriores preservados.
+
+Próxima ação única: Chat 4 conduz autorização operacional e ativação delimitada; retorna evidências e proposta formal. Chat 1 aguarda.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — COMPLEMENTO 03-A — 05/12/2026
 
 Impedimento da Deliberação 03 constatado pelo Chat 4: processo sem CAP_SYS_ADMIN nem acesso direto ao controle loop; ferramenta FUSE ext4 indisponível no PATH; UDisks ativo, porém autorização efetiva e opções seguras não demonstradas. Lock e identidade da imagem PASS; nenhuma montagem, associação loop, elevação ou escrita ocorreu.
