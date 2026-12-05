@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — RESULTADO 05 E DELIBERAÇÃO 06 — 05/12/2026
+
+Primeiro ciclo funcional NÃO APROVADO, conforme parecer Chat 4. Delegação única consumida: duas inferências concluídas, zero planos aceitos, estado BLOCKED/INVALID_PLAN, autorização restante zero, cinco eventos persistidos, SQLite íntegro. Ferramenta SHA-256 não executada, nenhuma retentativa automática, Estúdio preservado. Controles de rejeição, autorização, reformulação limitada e bloqueio aceitos no escopo observado; nenhuma competência individual homologada. Planos rejeitados não registrados; causa específica indeterminada. Não presumir necessidade de treinamento ou falha exclusiva do modelo.
+
+Deliberação 06: autorização técnica exclusivamente para encerramento controlado e validação do rollback, condicionada à autorização operacional expressa de Cristiano. Conferir unidade transitória e encerrar somente instância experimental se ativa, desmontar volume protegido, liberar loop e encerrar supervisor após estado seguro. Preservar código, SQLite, delegação e evidências. Proibido apagar registros, reinicializar base, repetir inferência, modificar modelo ou treinar. Após encerramento, Chat 4 propõe melhoria focal de observabilidade dos planos rejeitados, sem execução adicional. Todos os aceites e bloqueios históricos preservados.
+
+Próxima ação única: Chat 4 conduz encerramento autorizado e apresenta evidências e proposta formal; Chat 1 aguarda sem antecipar mandatos.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 05 — 05/12/2026
 
 Deliberação 04 aceita: parecer Chat 4 comprova ativação experimental Ollama 0.32.5, executável autenticado, processo não privilegiado em unidade transitória, confinamento Bubblewrap, armazenamento protegido somente leitura, modelo identificado pelo digest esperado, zero modelos carregados e nenhuma inferência. Limites reportados: RAM 6 GiB, CPU 200%, swap zero, 128 tarefas, unidade com duração máxima 30 minutos. Supervisor e lock PASS; Estúdio preservado. Isolamento integral de rede e autenticação individual de clientes locais não comprovados; encerramento controlado pendente. Não presumir continuidade da unidade sem conferência.
