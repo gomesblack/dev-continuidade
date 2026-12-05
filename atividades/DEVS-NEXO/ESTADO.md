@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.2-R1 — DELIBERAÇÃO OPERACIONAL 09 — 05/12/2026
+
+Instalação 08 aceita quanto ao estado dos arquivos: Chat 4 reportou pacote autenticado, 12/12 arquivos correspondentes, zero adicionais, permissões PASS, raiz SQLite v0.2 ausente. Tentativa de instalação interrompida por proteção contra sobrescrita, saída original não recuperada; inspeção posterior comprovou estado final. Não reinstalar.
+
+Deliberação 09: aprovação técnica exclusiva para validação local dos componentes instalados e integração CLI, independência da persistência, utilizando amostras sintéticas e SQLite temporário, condicionada à autorização operacional expressa de Cristiano. Preservar v0.1, SQLite e delegação histórica. Proibido inicializar base operacional v0.2, montar volume, ativar serviços, inferir ou treinar. Todos os aceites e bloqueios anteriores preservados.
+
+Próxima ação única: Chat 4 conduz validação local autorizada e retorna evidências e proposta formal. Chat 1 aguarda.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.2-R1 — DELIBERAÇÃO DE INSTALAÇÃO 08 — 05/12/2026
 
 Correção r1 aceita: Chat 1 conferiu diretamente ZIP, SHA-256 c79c32a8585c738f87b3f68b9804a2d4bf6b229b2be0fcbcc335948a476c3766, 24.683 bytes, 12 arquivos íntegros, raiz CLI corrigida para estado independente v0.2, core/model/policy idênticos à entrega anterior e hashes dos pacotes anteriores preservados. Teste CLI e respectivos registros examinados: 11 invocações sintéticas, controle positivo inotify e zero eventos históricos reportados, integridade preservada, controle negativo da CLI antiga reportado. Total 45/45 testes reportados pelo Chat 4, não reexecutados pelo Chat 1. Não comprova isolamento adversarial nem compatibilidade real JSON Schema.
