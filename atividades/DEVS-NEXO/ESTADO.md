@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 05 — 05/12/2026
+
+Deliberação 04 aceita: parecer Chat 4 comprova ativação experimental Ollama 0.32.5, executável autenticado, processo não privilegiado em unidade transitória, confinamento Bubblewrap, armazenamento protegido somente leitura, modelo identificado pelo digest esperado, zero modelos carregados e nenhuma inferência. Limites reportados: RAM 6 GiB, CPU 200%, swap zero, 128 tarefas, unidade com duração máxima 30 minutos. Supervisor e lock PASS; Estúdio preservado. Isolamento integral de rede e autenticação individual de clientes locais não comprovados; encerramento controlado pendente. Não presumir continuidade da unidade sem conferência.
+
+Deliberação 05: aprovação técnica exclusivamente para uma delegação lógica real SHA-256 do piloto Féron, mediante autorização operacional expressa de Cristiano. Modelo experimental autenticado, plano estruturado, autorização externa, execução e verificação determinísticas, SQLite e auditoria independentes, uma reformulação máxima, 300 segundos por geração, bloqueio de duplicatas e retentativas indevidas, avaliação observacional das seis competências e de F01–F12 aplicáveis. Antes de executar, confirmar supervisor, lock, montagem, unidade e tempo restante suficiente. Respeitar limites de recursos; consumo histórico Q3 superior ao limite atual é ressalva, não ampliar automaticamente nem retentar após estado incerto. Interromper diante de insuficiência ou atividade concorrente inesperada. Um sucesso isolado não homologa competências nem segurança produtiva. Todos os aceites e bloqueios preservados.
+
+Próxima ação única: Chat 4 conduz autorização operacional e primeiro ciclo funcional real delimitado, retorna evidências e proposta formal; Chat 1 aguarda sem antecipar mandatos.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — RECUPERAÇÃO 04-A E RESTABELECIMENTO 04 — 05/12/2026
 
 Recuperação 04-A aceita no escopo comprovado pelo parecer Chat 4: supervisor temporário não privilegiado em sessão independente, lock comum e exclusão de concorrência efetivos, identidade da imagem, dispositivo e montagem protegidos, manifesto conferido. Nenhum serviço ou inferência, nenhuma alteração na imagem ou Estúdio reportada. Encerramento controlado ainda não exercitado; resistência a logout, reinicialização ou encerramento forçado não comprovada.
