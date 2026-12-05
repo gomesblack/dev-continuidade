@@ -1,5 +1,11 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — RECUPERAÇÃO 04-A E RESTABELECIMENTO 04 — 05/12/2026
+
+Recuperação 04-A aceita no escopo comprovado pelo parecer Chat 4: supervisor temporário não privilegiado em sessão independente, lock comum e exclusão de concorrência efetivos, identidade da imagem, dispositivo e montagem protegidos, manifesto conferido. Nenhum serviço ou inferência, nenhuma alteração na imagem ou Estúdio reportada. Encerramento controlado ainda não exercitado; resistência a logout, reinicialização ou encerramento forçado não comprovada.
+
+Deliberação 04 restabelecida exclusivamente para ativação experimental do Ollama sem inferência, mantendo autorização operacional expressa do responsável e todos os controles anteriores. Conferir continuidade efetiva do supervisor, lock e montagem imediatamente antes de ativar; não repetir testes históricos sem causa técnica. Preservar todos os aceites e bloqueios. Próxima ação única: Chat 4 conduz ativação delimitada e retorna evidências e proposta formal; Chat 1 aguarda.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — INTERCORRÊNCIA 04 E COMPLEMENTO 04-A — 05/12/2026
 
 Chat 4 identificou supervisor ausente na pré-verificação; ativação interrompida corretamente. Identidade da imagem PASS; lock ausente, zero loops e montagens associados, diretório temporário ausente, nenhuma ativação ou inferência. Estado compatível com rollback completo, mas causa do encerramento e execução formal do rollback não comprovadas. Aceite histórico 03-A preservado.
