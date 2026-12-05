@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.2-R1 — DELIBERAÇÃO DE INSTALAÇÃO 08 — 05/12/2026
+
+Correção r1 aceita: Chat 1 conferiu diretamente ZIP, SHA-256 c79c32a8585c738f87b3f68b9804a2d4bf6b229b2be0fcbcc335948a476c3766, 24.683 bytes, 12 arquivos íntegros, raiz CLI corrigida para estado independente v0.2, core/model/policy idênticos à entrega anterior e hashes dos pacotes anteriores preservados. Teste CLI e respectivos registros examinados: 11 invocações sintéticas, controle positivo inotify e zero eventos históricos reportados, integridade preservada, controle negativo da CLI antiga reportado. Total 45/45 testes reportados pelo Chat 4, não reexecutados pelo Chat 1. Não comprova isolamento adversarial nem compatibilidade real JSON Schema.
+
+Deliberação 08: autorização técnica exclusiva para autenticação e instalação dos arquivos r1 em diretório novo, sem sobrescrita, condicionada à autorização operacional expressa de Cristiano. Preservar v0.1, SQLite histórico, delegação FERON-SHA256-001, auditoria e Estúdio. Proibido inicializar SQLite v0.2, montar volume, ativar serviços, inferir ou treinar nesta etapa. Todos os aceites e bloqueios anteriores preservados.
+
+Próxima ação única: Chat 4 conduz instalação delimitada com Cristiano e retorna evidências e proposta formal. Chat 1 aguarda sem antecipar mandatos.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.2 — REVISÃO DA ENTREGA 07 — 05/12/2026
 
 Chat 4 entregou pacote v0.2 com 44/44 testes sintéticos reportados. Chat 1 conferiu diretamente ZIP, tamanho 20.178 bytes, SHA-256 4d1ad0d2f9dfaa28917d388d7ea270289f972d498dcc1c565499e987d5cea271, integridade dos dez arquivos e código. Observabilidade e validação estruturada implementadas; compatibilidade real JSON Schema permanece pendente. Testes reportados não repetidos pelo Chat 1.
