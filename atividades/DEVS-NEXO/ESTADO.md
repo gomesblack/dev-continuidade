@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 03 — 05/12/2026
+
+Deliberação 02 concluída e aceita formalmente. Conforme saída do Ubuntu e parecer do Chat 4, autorização operacional expressa concedida pelo responsável; autenticação integral offline dos três componentes do modelo experimental PASS (3/3, 1.282.439.497 bytes), lock, identidade, UUID, stamp e estado offline inicial/final conferidos, sem escrita na imagem, montagem, cópia de pesos, serviço ou inferência. F01 comprovado no escopo offline; preservar identidade até uso.
+
+Deliberação 03: autorização técnica à proposta do Chat 4 de disponibilização do volume original somente leitura, condicionada à autorização operacional expressa de Cristiano. Lock comum durante ciclo, identidade/UUID/dispositivo, proteção contra escrita também no dispositivo de suporte, montagem sem recuperação de journal que escreva, caminho canônico experimental, isolamento do armazenamento produtivo, desmontagem/rollback e verificação posterior. Interromper se segurança ou compatibilidade não demonstrável. Não repetir autenticação aceita sem motivo técnico. Ollama e inferência permanecem bloqueados. Todos os aceites e bloqueios históricos preservados.
+
+Próxima ação única: Chat 4 conduz a montagem controlada com Cristiano e retorna evidências e proposta formal. Chat 1 aguarda, sem antecipar mandatos.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.1 — DELIBERAÇÃO OPERACIONAL 02 — 05/12/2026
 
 Inicialização Operacional 01 aceita formalmente pela Coordenação Geral a partir da saída do Ubuntu e parecer do Chat 4. Autorização expressa do responsável reportada. Quatro módulos operacionais autenticados, runtime e inicialização PASS, SQLite independente e amostra sintética criados e verificados, integridade e permissões PASS, schema com delegação única e triggers append-only presentes, zero tarefas e eventos. Nenhum volume montado, servidor iniciado, inferência realizada ou alteração no Estúdio. Não equivale a homologação de segurança produtiva. Não repetir a inicialização.
