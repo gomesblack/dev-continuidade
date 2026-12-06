@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## CHECKPOINT ATUAL — F05 v0.5-r2 PREPARADO — 06/12/2026
+## CHECKPOINT ATUAL — F05 v0.5-r2 BLOQUEADA / F05-r3 AUTORIZADA — 06/12/2026
+
+FERON-F05-01 BLOCKED após uma reformulação; instalação 13/13, 41/41 testes preparatórios locais, localização inicial correta, parâmetros rejeitados e etapas B/C/D não executadas. Sem correção aplicada; integridade, recursos e rollback aprovados no escopo reportado. Coordenação Geral autoriza apenas revisão focal F05-r3 em cenário sintético inédito: enumeração derivada das assinaturas públicas, seleção independente da localização e parâmetros, validação exata, feedback sem revelar solução. Preservar limites, gramática, uma reformulação global, etapas A–D, evidências históricas e bloqueios. **Estado detalhado e critérios:** [atividades/DEVS-NEXO/ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) — commit 1c789adad2e899afba6f7485859e0993992acb26, blob a0ddc2eff077fa409f6b46250d4207b07234b211. Próxima ação única: Chat 4 prepara, verifica e conduz F05-r3 sob mandato contínuo, retorna parecer. Homologação e formação pendentes.
+
+---
+
+## CHECKPOINT HISTÓRICO — F05 v0.5-r2 PREPARADO — 06/12/2026
 
 Complementação F05 A/B/C/D incorporada em pacote operacional separado, sem código no repositório. ZIP `CORVO-DEVS-CONTROLLER-v0.5-r2.zip`, SHA-256 `c25df30d8d713c01d08eecaf8a3ace4556831ed8d8457b6cd3a1f56f5bf51e06`; instalador externo SHA-256 `33b8ceb8d7c58aa00fbbcd49db879d848f0686600a241cce7112a08ce68bf910`. Preparatórios: 38/38 lógica + 3/3 instalador, simulação de instalação 13/13 e autenticação do manifesto PASS. Nenhuma inferência Ollama ou execução real no Ubuntu nesta sessão; instalação, ensaio e homologação continuam PENDENTES. Modelo experimental qwen3.5:4b, limites preservados. **Estado detalhado e critérios:** [atividades/DEVS-NEXO/ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) — blob após atualização `c85befa0cab56aac75a1dade16ffa618f23f0318`. Próxima ação: instalar e revisar a saída antes de iniciar o deploy.
 
