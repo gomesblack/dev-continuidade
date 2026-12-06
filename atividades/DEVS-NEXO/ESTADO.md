@@ -1,5 +1,13 @@
 # DEVS NEXO — Estado principal de continuidade
 
+## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.2-R1 — DELIBERAÇÃO OPERACIONAL 10 — 06/12/2026
+
+Parecer Operacional 09 de 05/12/2026 aceito no escopo reportado pelo Chat 4: Node.js v24.22.3, Python 3.14.4, integridade da instalação 12/12, núcleo 41/41, instalador 3/3, integração CLI 1/1 (11 invocações), total 45/45. Zero eventos históricos sintéticos observados, controle positivo inotify, independência CLI e preservação do código PASS. Testes com amostras sintéticas e SQLite temporário; não reexecutados pelo Chat 1. Banco histórico real não aberto segundo parecer; estado operacional v0.2 não inicializado. Nenhuma montagem, serviço, inferência ou treinamento. Validação local aceita; não equivale a isolamento adversarial, validação semântica ou homologação individual.
+
+Deliberação 10: autorização técnica exclusivamente para inicializar a raiz operacional independente v0.2, criar SQLite próprio e amostra sintética autorizada, condicionada à autorização operacional expressa do responsável. Conferir identidade da instalação, destino canônico exclusivo, ausência de links e sobrescrita, permissões, integridade, versão do schema, persistência inicial, tabela plan_evidence e controles append-only; confirmar zero delegações e zero registros de planejamento. Preservar v0.1, banco histórico, delegação FERON-SHA256-001 e cinco eventos, sem abrir ou migrar a base histórica. Interromper diante de divergência ou estado preexistente inesperado, preservar evidências sem exclusão automática ou reinicialização. Não repetir os 45 testes aceitos sem causa material. Não montar volumes, ativar Ollama, inferir ou treinar. Preservar MARCO 01, G07/D07, B2, B5-E03, Grupo II, Q1–Q3, Q4–Q7 e CH-0000-PING. Homologação permanece pendente.
+
+Próxima ação única: Chat 4 conduz a inicialização delimitada mediante autorização do responsável e retorna evidências e proposta formal. Chat 1 aguarda sem antecipar mandatos.
+
 ## CHECKPOINT ATUAL — CHAT 1 / FÉRON V0.2-R1 — DELIBERAÇÃO OPERACIONAL 09 — 05/12/2026
 
 Instalação 08 aceita quanto ao estado dos arquivos: Chat 4 reportou pacote autenticado, 12/12 arquivos correspondentes, zero adicionais, permissões PASS, raiz SQLite v0.2 ausente. Tentativa de instalação interrompida por proteção contra sobrescrita, saída original não recuperada; inspeção posterior comprovou estado final. Não reinstalar.
