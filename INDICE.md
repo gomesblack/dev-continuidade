@@ -1,6 +1,12 @@
 # Índice de continuidade — DEVS
 
-## CHECKPOINT ATUAL — QUALIFICAÇÃO LOCAL Q1–Q3 DOS QUATRO CORVOS — 30/11/2026
+## CHECKPOINT ATUAL — F05 v0.5-r2 PREPARADO — 06/12/2026
+
+Complementação F05 A/B/C/D incorporada em pacote operacional separado, sem código no repositório. ZIP `CORVO-DEVS-CONTROLLER-v0.5-r2.zip`, SHA-256 `c25df30d8d713c01d08eecaf8a3ace4556831ed8d8457b6cd3a1f56f5bf51e06`; instalador externo SHA-256 `33b8ceb8d7c58aa00fbbcd49db879d848f0686600a241cce7112a08ce68bf910`. Preparatórios: 38/38 lógica + 3/3 instalador, simulação de instalação 13/13 e autenticação do manifesto PASS. Nenhuma inferência Ollama ou execução real no Ubuntu nesta sessão; instalação, ensaio e homologação continuam PENDENTES. Modelo experimental qwen3.5:4b, limites preservados. **Estado detalhado e critérios:** [atividades/DEVS-NEXO/ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) — blob após atualização `c85befa0cab56aac75a1dade16ffa618f23f0318`. Próxima ação: instalar e revisar a saída antes de iniciar o deploy.
+
+---
+
+## CHECKPOINT HISTÓRICO — QUALIFICAÇÃO LOCAL Q1–Q3 DOS QUATRO CORVOS — 30/11/2026
 
 **Decisão e autorização expressas do responsável:** aceito o parecer consultivo do Chat 3 de viabilidade condicionada; autorizado o Chat 4 a qualificar Q1–Q3 em bancada isolada, com dependências indispensáveis, downloads oficiais gratuitos e ensaio mínimo exclusivamente sintético, após conferência de compatibilidade, licenças, espaço, backup e limites de recursos. Objetivo: concluir a aplicação existente para uso próprio, reduzir intermediação manual, não criar aplicação paralela. Não iniciar os quatro treinamentos definitivos.
 
