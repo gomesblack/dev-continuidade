@@ -1,5 +1,11 @@
 # Índice de continuidade — DEVS
 
+## CHECKPOINT OPERACIONAL — F05-r3 PREPARADA — 06/12/2026
+
+FERON-F05-01 permanece BLOCKED. Revisão focal F05-r3 em nova raiz, delegação FERON-F05-02, 51/51 testes preparatórios e instalação simulada 13/13; sem inferência real ou prova de sandbox no Ubuntu. Pacote SHA-256 94e47780ac3fc98a9f1bd28bdf6596ed77560a04f7a84698baafedafdc570991; lançador SHA-256 c4e23a176df35912caff699fcb99d65bbadb5d018ec4cace957b31d554e61707, fora do GitHub. Próxima ação única: autenticar e instalar, diagnóstico histórico imutável e preflight de capacidade de tokenização; **não iniciar geração antes de comprovar contexto integral**. Preservar diretriz de transferência e todos os bloqueios. [Estado detalhado](atividades/DEVS-NEXO/ESTADO.md) — commit 2c5b78cc8d469bd9d8a364f01c76d622134244f4, blob 4699df4f2a10f331281b95366fb995a032f4f637.
+
+---
+
 ## CHECKPOINT ATUAL — CORVOS DEVS / DIRETRIZ DE TRANSFERÊNCIA — 06/12/2026
 
 Preparação documental dos ambientes de supervisão proposta, sem transferência efetiva nem alteração de permissões. Preservar ADR-001 a ADR-005, prevalência ADR-005, isolamento e MARCO 01. Interface externa consultiva somente sob acesso efetivamente validado; continuidade pública restrita a sínteses sanitizadas; canal separado não confirmado nesta sessão. F05-r2 permanece BLOCKED; F05-r3 autorizada e próxima ação operacional única do Chat 4. Preparar transferência em paralelo e efetivar passagem de responsabilidade somente em checkpoint estável após parecer r3 e critérios de transferência atendidos, não exigindo aprovação funcional artificial. Sem novo treinamento, RAG, Q4–Q7 ou alteração de produção. **Estado detalhado:** [atividades/DEVS-NEXO/ESTADO.md](atividades/DEVS-NEXO/ESTADO.md) — commit 250ceb4962c547f3f424d86ef78db3c59cb7465c, blob a4334500759470a1796ec8d94ed2657c8f783038.
