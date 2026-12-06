@@ -1,6 +1,24 @@
 # DEVS NEXO — Estado principal de continuidade
 
-## CHECKPOINT ATUAL — CHAT 1 / CORVO DEVS — V0.8-F2 NÃO APROVADA E DELIBERAÇÃO PARA NOVO ENSAIO — 06/12/2026
+## CHECKPOINT ATUAL — CHAT 4 / F05 v0.5-r2 PREPARADO — 06/12/2026
+
+**Deliberação de origem:** CHAT 1 → CHAT 4 — Complementação da Deliberação F05. Ajuste metodológico A/B/C/D aprovado; preservados qwen3.5:4b experimental, 6 GiB, CPU 200%, swap zero, 128 tarefas, gramática restrita, autorização externa, uma reformulação global, testes reservados ocultos e proibições de treinamento, RAG, Q4–Q7 e mudanças no Estúdio.
+
+**Pacote operacional preparado fora deste repositório:** `CORVO-DEVS-CONTROLLER-v0.5-r2.zip`, SHA-256 `c25df30d8d713c01d08eecaf8a3ace4556831ed8d8457b6cd3a1f56f5bf51e06`; instalador externo `install_f05_v0.5-r2.py`, SHA-256 `33b8ceb8d7c58aa00fbbcd49db879d848f0686600a241cce7112a08ce68bf910`. Manifesto do pacote: 12 membros mais manifesto, com hashes individuais; referência metodológica SHA-256 `4504eeb2d6dc7c9d8357f5ad3d1bf247d3dc5ed6b65032d81d91b9d36e216584`. O código, ZIP e instalador não foram armazenados no GitHub; este repositório permanece índice/estado documental.
+
+**Fluxo implementado:** A — rastro público ordenado e seleção da primeira divergência validada independentemente; B — expressão condicionada à função/parâmetros validados e gramática aritmética restrita; C — comparação determinística original/candidato e revisão causal estruturada, incluindo impacto no imposto e total; D — aplicação somente em cópia confinada, após A/B/C passarem, com 17 testes (1 público, 4 funcionais, 8 reservados, 4 regressão), preservação do original e rollback.
+
+**Verificações preparatórias:** 38/38 testes de lógica/fluxo com executores determinísticos de fixture; 3/3 testes do instalador; total 41/41. ZIP validado, simulação de instalação de 13/13 arquivos e autenticação do manifesto no controlador PASS. Esses resultados não equivalem a inferência real nem a sandbox real no Ubuntu.
+
+**Identidade e limites fixados:** qwen3.5:4b; manifesto autenticado localmente no registro D2 pelo SHA-256 `2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd`; GGUF, família qwen35, metadados 4.7B, Q4_K_M. Revisão upstream não autenticada; indicação textual Apache 2.0 não é verificação independente da licença. Contexto 1024, predição 512, temperatura zero, think=false; 180 s por geração, máximo quatro gerações, margem mínima 780 s; serviço transitório de 30 min, memória 6 GiB, CPU 200%, swap zero, TasksMax 128. Ollama permanece em limite loopback sem alegação de namespace de rede próprio; execução do candidato JavaScript usa Bubblewrap com namespace de rede separado.
+
+**Limite de execução:** nesta sessão não houve acesso ao Ubuntu do responsável nem execução real do Bubblewrap/Ollama; o ambiente de autoria não dispunha de Bubblewrap nem do runtime Node v24.22.3. Nenhuma inferência F05, execução de candidato, alteração na aplicação, patch de produção, treinamento, RAG, Q2-4B ou mudança no Estúdio foi realizada. Portanto: **PREPARADO; instalação local PENDENTE; ensaio real PENDENTE; homologação PENDENTE**. F2/F3/F4 e v0.8-F2 permanecem evidências históricas negativas, sem reescrita.
+
+**Próxima ação única:** instalar o ZIP autenticado no diretório novo `~/Documentos/CORVO-DEVS-CONTROLLER-v0.5-r2` com o instalador externo e conferir a saída antes de iniciar o ensaio. Não executar o deploy até revisão do resultado da instalação.
+
+---
+
+## CHECKPOINT HISTÓRICO — CHAT 1 / CORVO DEVS — V0.8-F2 NÃO APROVADA E DELIBERAÇÃO PARA NOVO ENSAIO — 06/12/2026
 
 Continuidade v0.7-F1: parecer Chat 4 aceito funcionalmente COM RESSALVA NARRATIVA. FERON-F1-F01, qwen3.5:4b, localização e alteração mínima corretas em cópia sintética confinada; baseline 3/9, após correção 9/9 (funcionais 2/2, reservados 4/4, regressão 3/3), integridade SQLite, rollback de cópia e operacional PASS. Chat 4 reportou reprodução independente dos nove testes e conferência de hashes. Pico 3,75 GiB de 6 GiB, swap/OOM zero, inferência 76,67 s, ciclo 92,67 s. Diagnóstico causal correto, impacto final solicitado não explicitado; escolha restrita a funções/operadores delimitados. Autorizado avanço para expressão produzida pelo modelo, não seleção de expressão pronta, sob gramática/AST, escopo de variáveis e testes reservados independentes, com uma reformulação total, original preservado e rollback.
 
